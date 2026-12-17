@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 2: Adab Duduk dalam Majelis | Akhlak Lil Banat Juz 3</title>
+<style>
+  :root{
+    --green:#146b5c; --green-dark:#0d4f43; --gold:#c9a227;
+    --rose:#b76e79; --cream:#fbf7ef; --ink:#22302c; --line:#e5ddd0;
+    --soft:#f4efe4; --soft2:#f7f2e7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.8}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--green-dark)}
+  a{color:var(--green);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+
+  .topnav{background:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:50}
+  .topnav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 24px;gap:10px}
+  .brand{font-weight:700;color:var(--green-dark);font-size:1rem}
+  .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}
+  .navlinks a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;padding:50px 0 40px}
+  .hero .label{display:inline-block;background:var(--gold);color:#3a2c05;font-size:.75rem;font-weight:700;padding:4px 14px;border-radius:20px;letter-spacing:.5px}
+  .hero h1{color:#fff;font-size:2.1rem;margin:14px 0 6px}
+  .hero .sub{font-size:1.1rem;color:#d9efe7;font-style:italic}
+  .hero .nav-bab{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+  .hero .nav-bab a{display:inline-block;padding:9px 18px;border-radius:25px;font-weight:600;font-size:.88rem}
+  .btn-gold{background:var(--gold);color:#3a2c05}
+  .btn-outline{border:2px solid #fff;color:#fff}
+
+  section{padding:40px 0}
+  .sec-label{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;margin-bottom:4px}
+  .sec-title{font-size:1.7rem;margin-bottom:20px}
+
+  .block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-bottom:22px;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  .block h3{margin-bottom:12px;font-size:1.2rem}
+  .block p{margin-bottom:12px}
+  .arabic{font-family:'Amiri','Traditional Arabic',serif;font-size:1.5rem;text-align:center;color:var(--green-dark);line-height:2.2;padding:10px;background:var(--soft);border-radius:8px;margin:12px 0}
+  .translation{font-style:italic;color:#555;text-align:center;font-size:.92rem;margin-bottom:14px}
+  .source{font-size:.8rem;color:#888;text-align:center;margin-top:-8px;margin-bottom:14px}
+
+  .key-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .key-card{background:var(--soft);border-left:4px solid var(--gold);border-radius:8px;padding:18px}
+  .key-card strong{color:var(--green-dark);display:block;margin-bottom:6px}
+
+  .case{background:#fff8f0;border-left:4px solid var(--rose);border-radius:8px;padding:20px;margin:16px 0}
+  .case strong{color:var(--rose)}
+  .lesson{background:#eef7f2;border-left:4px solid var(--green);border-radius:8px;padding:16px;margin:14px 0;font-size:.95rem}
+  .lesson strong{color:var(--green-dark)}
+
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;margin:16px 0;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  th{background:var(--green-dark);color:#fff;padding:12px 14px;text-align:left;font-size:.92rem}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:.92rem;vertical-align:top}
+  tr:hover td{background:var(--soft2)}
+
+  .tips{background:#f7ecd4;border:1px dashed var(--gold);border-radius:10px;padding:20px;margin:16px 0}
+  .tips strong{color:#8a6d1a}
+  .tips ul{margin-left:20px}
+
+  .warn{background:#fbe9ec;border-left:4px solid var(--rose);border-radius:8px;padding:16px;margin:16px 0}
+  .warn strong{color:var(--rose)}
+
+  .video-box{background:#000;color:#fff;border-radius:10px;padding:40px 20px;text-align:center;margin:16px 0}
+  .video-box .play{font-size:3rem;margin-bottom:10px}
+
+  .refs{background:var(--soft);border-radius:10px;padding:22px;margin:16px 0}
+  .refs ol{margin-left:22px;font-size:.9rem}
+  .refs li{margin-bottom:6px}
+
+  .nav-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0;border-top:1px solid var(--line);margin-top:20px;font-size:.9rem}
+
+  .quiz{background:#fff;border:2px solid var(--green);border-radius:14px;padding:30px;margin-top:30px}
+  .quiz h2{color:var(--green-dark);margin-bottom:6px}
+  .quiz .sub{color:#666;margin-bottom:20px;font-size:.92rem}
+  .quiz .warn-form{background:#fbe9ec;border-left:4px solid var(--rose);padding:12px 16px;border-radius:6px;margin-bottom:18px;font-size:.9rem}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .form-row label{font-weight:600;font-size:.88rem;color:var(--green-dark);display:block;margin-bottom:4px}
+  .form-row input,.form-row select,.form-row textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;font-size:.92rem;font-family:inherit}
+  .form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--green)}
+
+  .q-block{background:var(--soft);border-radius:10px;padding:18px;margin-bottom:14px}
+  .q-block .q-title{font-weight:700;color:var(--green-dark);margin-bottom:10px}
+  .q-block label{display:block;padding:8px 12px;margin:4px 0;background:#fff;border-radius:6px;cursor:pointer;font-size:.9rem;border:1px solid var(--line)}
+  .q-block label:hover{background:var(--soft2)}
+  .q-block input[type="radio"]{margin-right:8px}
+  .q-block textarea{width:100%;min-height:100px;padding:10px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:.92rem;margin-top:6px}
+
+  .btn-submit{background:var(--green);color:#fff;padding:12px 26px;border:none;border-radius:30px;font-weight:700;cursor:pointer;font-size:.95rem;margin-right:8px}
+  .btn-submit:hover{background:var(--green-dark)}
+  .btn-sec{background:#fff;color:var(--green);border:2px solid var(--green);padding:10px 22px;border-radius:30px;font-weight:700;cursor:pointer;font-size:.9rem}
+
+  .result-box{background:var(--soft);border-radius:10px;padding:18px;margin-top:16px;font-weight:700;color:var(--green-dark)}
+
+  @media(max-width:700px){
+    .form-row{grid-template-columns:1fr}
+    .hero h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="topnav">
+  <div class="wrap">
+    <div class="brand">📗 Akhlak Lil Banat Juz 3</div>
+    <nav class="navlinks">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="label">BAB 2 • PERTEMUAN 5</span>
+    <h1>Adab Duduk dalam Majelis</h1>
+    <div class="sub">Memahami adab khusus ketika duduk dalam majelis ilmu, majelis dzikir, dan majelis umum — cerminan penghormatan terhadap ilmu, para ulama, dan hak-hak sesama muslim dalam kebersamaan.</div>
+    <div class="nav-bab">
+      <a class="btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+      <a class="btn-gold" href="#mulai">📖 Mulai Membaca</a>
+      <a class="btn-outline" href="6.html">Pertemuan 6 →</a>
+    </div>
+  </div>
+</section>
+
+<section id="mulai">
+  <div class="wrap">
+    <div class="sec-label">Pendahuluan</div>
+    <h2 class="sec-title">Mengapa Adab Duduk dalam Majelis Penting?</h2>
+    <div class="block">
+      <p>Pada pertemuan sebelumnya, kita telah mempelajari perbedaan antara duduk yang beradab dan tidak beradab secara umum. Pada pertemuan kelima ini, kita memasuki pembahasan yang lebih spesifik: <strong>adab duduk dalam majelis</strong> — baik majelis ilmu, majelis dzikir, maupun majelis umum.</p>
+      <p>Majelis dalam Islam memiliki kedudukan yang sangat mulia. Rasulullah ﷺ bersabda:</p>
+      <div class="arabic">مَا جَلَسَ قَوْمٌ يَذْكُرُونَ اللَّهَ إِلَّا حَفَّتْهُمُ الْمَلَائِكَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَنَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَذَكَرَهُمُ اللَّهُ فِيمَنْ عِنْدَهُ</div>
+      <div class="translation">"Tidaklah suatu kaum duduk berdzikir kepada Allah melainkan mereka akan dikelilingi oleh malaikat, diliputi rahmat, diturunkan ketenangan, dan Allah akan menyebut-nyebut mereka di hadapan malaikat yang ada di sisi-Nya."</div>
+      <div class="source">HR. Muslim no. 2700</div>
+      <p>Hadits ini menunjukkan kemuliaan majelis dzikir dan ilmu. Oleh karena itu, seorang muslimah yang menghadiri majelis harus menjaga adab dengan sebaik-baiknya, karena ia berada di tempat yang dihadiri malaikat dan diliputi rahmat Allah.</p>
+      <p>Dalam konteks siswi SMP IT, penguasaan adab duduk dalam majelis sangat relevan mengingat mereka sering menghadiri berbagai majelis: majelis ilmu di sekolah, pengajian di masjid, halaqah tahfidz, dan majelis keluarga. Membiasakan diri dengan adab ini sejak dini akan membentuk kepribadian muslimah yang mulia, dihormati, dan dicintai oleh Allah ﷻ.</p>
+    </div>
+
+    <div class="block">
+      <h3>🎬 Video: Kemuliaan Majelis Ilmu dan Adab Duduk di Dalamnya</h3>
+      <p>Simak video berikut untuk memahami mengapa majelis ilmu memiliki kedudukan mulia dalam Islam dan bagaimana adab duduk yang benar di dalamnya.</p>
+      <div class="video-box">
+        <div class="play">▶</div>
+        <div>Sumber: Youtube / Kanal Pendidikan Islam</div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>🔑 Konsep Kunci</h3>
+      <div class="key-grid">
+        <div class="key-card"><strong>Majelis Ilmu (مجلس العلم)</strong>Tempat berkumpulnya orang-orang untuk mempelajari ilmu agama. Majelis ini memiliki kemuliaan khusus karena dihadiri malaikat dan diliputi rahmat Allah.</div>
+        <div class="key-card"><strong>Majelis Dzikir (مجلس الذكر)</strong>Tempat berkumpulnya orang-orang untuk berdzikir kepada Allah. Rasulullah ﷺ menjanjikan surga bagi yang menghadiri majelis ini.</div>
+        <div class="key-card"><strong>Al-Tafassuh (التفسح)</strong>Memberi kelapangan dalam majelis dengan menggeser duduk untuk memberi tempat kepada yang datang. Ini adalah perintah Allah dalam QS. Al-Mujadilah: 11.</div>
+        <div class="key-card"><strong>Kaffaratul Majelis (كفارة المجلس)</strong>Dzikir penutup majelis yang menghapuskan dosa-dosa kecil yang mungkin terjadi selama duduk di majelis.</div>
+      </div>
+    </div>
+
+    <div class="case">
+      <strong>📖 Studi Kasus 1: Aisyah yang Terlambat ke Majelis Ilmu</strong>
+      <p>Aisyah, siswi kelas VIII SMP IT ABI Center, datang terlambat ke pengajian rutin di masjid sekolah. Ketika ia masuk, majelis sudah penuh. Ia bingung harus duduk di mana. Ia melihat ada ruang sempit di antara dua teman yang sudah duduk, tetapi ia ragu apakah boleh memaksa duduk di sana. Ia juga melihat beberapa teman lain berdiri di belakang karena tidak ada tempat duduk.</p>
+    </div>
+    <div class="lesson">
+      <strong>💡 Pembelajaran:</strong>
+      <p>Situasi ini mengajarkan kita tentang adab ketika datang ke majelis yang sudah penuh. Solusi yang benar: <em>mengucapkan salam, meminta izin dengan sopan kepada yang sudah duduk, dan jika tidak ada tempat, berdiri di belakang dengan tenang atau mencari tempat lain.</em> Memaksa duduk di antara dua orang tanpa izin adalah perbuatan yang dilarang.</p>
+    </div>
+
+    <div class="case">
+      <strong>📖 Studi Kasus 2: Fatimah yang Berbisik dengan Teman</strong>
+      <p>Fatimah dan Khadijah duduk berdampingan di majelis ilmu. Tiba-tiba Fatimah berbisik-bisik dengan Khadijah tentang rencana liburan mereka, sementara ustadzah sedang menjelaskan materi. Teman yang duduk di sebelah mereka merasa tersinggung dan tidak nyaman karena tidak dilibatkan dalam pembicaraan.</p>
+    </div>
+    <div class="lesson">
+      <strong>💡 Pembelajaran:</strong>
+      <p>Rasulullah ﷺ melarang dua orang berbisik tanpa melibatkan orang ketiga yang duduk bersama mereka, karena hal itu membuat orang ketiga merasa sedih dan tersingkirkan. (HR. Bukhari-Muslim)</p>
+    </div>
+
+    <div class="block">
+      <h3>💭 Refleksi untuk Siswi Muslimah</h3>
+      <p>Sebagai remaja muslimah yang sering menghadiri berbagai majelis, kamu perlu menyadari bahwa <em>cara kamu duduk dan berperilaku dalam majelis mencerminkan kepribadian dan keimananmu.</em> Majelis ilmu adalah tempat yang mulia, dihadiri malaikat, dan diliputi rahmat Allah. Oleh karena itu, jagalah adabmu dengan sebaik-baiknya.</p>
+      <p>Rasulullah ﷺ bersabda:</p>
+      <div class="arabic">مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ</div>
+      <div class="translation">"Barangsiapa yang menempuh jalan untuk mencari ilmu, maka Allah akan memudahkan baginya jalan menuju surga."</div>
+      <div class="source">HR. Muslim no. 2699</div>
+      <p>Mulailah dari hal kecil: <em>ucapkan salam ketika masuk majelis, duduk dengan sopan, beri kelapangan kepada yang datang, dan jangan berbisik berdua tanpa orang ketiga.</em></p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 5.1</div>
+    <h2 class="sec-title">Landasan Syar'i: Adab Duduk dalam Majelis</h2>
+    <div class="block">
+      <p>Adab duduk dalam majelis memiliki landasan yang kuat dari <strong>Al-Qur'an dan As-Sunnah</strong>. Memahami dalilnya penting agar seorang muslimah tidak hanya menjalankan adab sebagai kebiasaan, tetapi sebagai bentuk ketaatan kepada Allah ﷻ.</p>
+    </div>
+
+    <div class="block">
+      <h3>5.1.1 Dalil dari Al-Qur'an</h3>
+
+      <h4 style="margin-top:14px">a. QS. Al-Mujadilah [58]: 11 — Perintah Berilah Kelapangan dalam Majelis</h4>
+      <div class="arabic">يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قِيلَ لَكُمْ تَفَسَّحُوا فِي الْمَجَالِسِ فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ انشُزُوا فَانشُزُوا يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ ۚ وَاللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ</div>
+      <div class="translation">"Wahai orang-orang yang beriman! Apabila dikatakan kepadamu, 'Berilah kelapangan di dalam majelis-majelis,' maka berilah kelapangan, niscaya Allah akan memberi kelapangan untukmu. Dan apabila dikatakan, 'Berdirilah kamu,' maka berdirilah, niscaya Allah akan mengangkat (derajat) orang-orang yang beriman di antaramu dan orang-orang yang diberi ilmu beberapa derajat. Dan Allah Maha Mengetahui apa yang kamu kerjakan."</div>
+      <div class="source">QS. Al-Mujadilah [58]: 11</div>
+      <p><strong>Tafsir ringkas (Ibnu Katsir):</strong> Ayat ini turun ketika Rasulullah ﷺ sedang berada dalam majelis yang penuh, dan ada shahabat yang datang tetapi tidak mendapat tempat duduk. Allah memerintahkan kaum muslimin untuk saling memberi kelapangan. Janji Allah: <em>"niscaya Allah akan memberi kelapangan untukmu"</em> — baik di dunia maupun di akhirat.</p>
+
+      <h4 style="margin-top:14px">b. QS. Al-Kahfi [18]: 28 — Perintah Duduk Bersama Orang-orang Shalih</h4>
+      <div class="arabic">وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُم بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ ۖ وَلَا تَعْدُ عَيْنَاكَ عَنْهُمْ تُرِيدُ زِينَةَ الْحَيَاةِ الدُّنْيَا</div>
+      <div class="translation">"Dan bersabarlah kamu bersama-sama dengan orang-orang yang menyeru Tuhannya di pagi hari dan di petang hari dengan mengharap keridhaan-Nya; dan janganlah kedua matamu berpaling dari mereka (karena) mengharapkan perhiasan kehidupan dunia."</div>
+      <div class="source">QS. Al-Kahfi [18]: 28</div>
+      <p><strong>Hikmah:</strong> Ayat ini memerintahkan untuk duduk dan berkumpul bersama orang-orang shalih yang berdzikir kepada Allah, bukan bersama orang-orang yang hanya mengejar dunia. Ini menjadi landasan pentingnya memilih majelis yang baik.</p>
+
+      <h4 style="margin-top:14px">c. QS. Al-Qashash [28]: 55 — Ciri Hamba Allah yang Mulia</h4>
+      <div class="arabic">وَإِذَا سَمِعُوا اللَّغْوَ أَعْرَضُوا عَنْهُ وَقَالُوا لَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ سَلَامٌ عَلَيْكُمْ لَا نَبْتَغِي الْجَاهِلِينَ</div>
+      <div class="translation">"Dan apabila mereka mendengar perkataan yang tidak bermanfaat, mereka berpaling daripadanya dan mereka berkata: 'Bagi kami amal-amal kami dan bagimu amal-amalmu, kesejahteraan atas dirimu, kami tidak ingin bergaul dengan orang-orang jahil.'"</div>
+      <div class="source">QS. Al-Qashash [28]: 55</div>
+      <p>Ayat ini mengajarkan adab ketika berada dalam majelis yang berisi perkataan tidak bermanfaat: <em>berpaling dengan sopan dan meninggalkan majelis tersebut dengan salam.</em></p>
+    </div>
+
+    <div class="block">
+      <h3>5.1.2 Dalil dari As-Sunnah</h3>
+
+      <p><strong>① Hadits tentang Kemuliaan Majelis Dzikir</strong></p>
+      <div class="arabic">مَا جَلَسَ قَوْمٌ يَذْكُرُونَ اللَّهَ إِلَّا حَفَّتْهُمُ الْمَلَائِكَةُ</div>
+      <div class="translation">"Tidaklah suatu kaum duduk berdzikir kepada Allah melainkan mereka akan dikelilingi oleh malaikat."</div>
+      <div class="source">HR. Muslim no. 2700</div>
+
+      <p><strong>② Hadits tentang Larangan Duduk di Antara Dua Orang Tanpa Izin</strong></p>
+      <div class="arabic">لَا يَحِلُّ لِرَجُلٍ أَنْ يُجْلِسَ رَجُلًا مِنْ مَجْلِسِهِ ثُمَّ يَجْلِسَ فِيهِ وَلَكِنْ تَفَسَّحُوا وَتَوَسَّعُوا</div>
+      <div class="translation">"Tidak halal bagi seseorang menyuruh orang lain berdiri dari tempat duduknya, kemudian ia duduk di tempat tersebut. Akan tetapi, berilah kelapangan dan keluasan."</div>
+      <div class="source">HR. Muslim no. 2177</div>
+      <p>Dalam riwayat Abu Dawud: <em>"Tidak halal bagi seseorang duduk di antara dua orang kecuali dengan izin keduanya."</em> (HR. Abu Dawud no. 4822)</p>
+
+      <p><strong>③ Hadits tentang Larangan Berbisik Berdua Tanpa Orang Ketiga</strong></p>
+      <div class="arabic">إِذَا كُنْتُمْ ثَلَاثَةً فَلَا يَتَنَاجَى اثْنَانِ دُونَ الْآخَرِ حَتَّى تَخْتَلِطُوا بِالنَّاسِ مِنْ أَجْلِ أَنْ يُحْزِنَهُ</div>
+      <div class="translation">"Jika kalian bertiga, maka janganlah dua orang berbisik-bisik tanpa melibatkan yang ketiga, sampai kalian bercampur dengan orang banyak, karena hal itu dapat membuatnya sedih."</div>
+      <div class="source">HR. Bukhari no. 6289 & Muslim no. 2135</div>
+
+      <p><strong>④ Hadits tentang Kaffaratul Majelis (Dzikir Penutup Majelis)</strong></p>
+      <div class="arabic">سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ</div>
+      <div class="translation">"Maha Suci Engkau ya Allah, dan dengan memuji-Mu aku bersaksi bahwa tidak ada ilah yang berhak disembah selain Engkau, aku memohon ampun kepada-Mu dan bertaubat kepada-Mu."</div>
+      <div class="source">HR. Abu Dawud no. 4859 & Tirmidzi no. 3433 — Shahih</div>
+      <p>Rasulullah ﷺ bersabda: <em>"Barangsiapa yang duduk dalam suatu majelis lalu di dalamnya banyak berbicara yang tidak bermanfaat, kemudian sebelum berdiri ia membaca dzikir ini, maka diampuni dosanya yang terjadi dalam majelis tersebut."</em></p>
+
+      <p><strong>⑤ Hadits tentang Mengucapkan Salam Ketika Masuk Majelis</strong></p>
+      <div class="arabic">إِذَا جَاءَ أَحَدُكُمْ إِلَى الْمَجْلِسِ فَلْيُسَلِّمْ</div>
+      <div class="translation">"Jika salah seorang dari kalian datang ke majelis, hendaklah ia mengucapkan salam."</div>
+      <div class="source">HR. Abu Dawud no. 5206 & Tirmidzi no. 2706</div>
+
+      <p><strong>⑥ Hadits tentang Tidak Meninggalkan Majelis Tanpa Izin</strong></p>
+      <div class="arabic">لَا يَحِلُّ لِمُسْلِمٍ أَنْ يُفْزِعَ مُسْلِمًا</div>
+      <div class="translation">"Tidak halal bagi seorang muslim mengejutkan (mengagetkan) muslim lainnya."</div>
+      <div class="source">HR. Abu Dawud no. 5004</div>
+      <p>Dari hadits ini, para ulama menyimpulkan bahwa meninggalkan majelis secara tiba-tiba tanpa pamit dapat mengagetkan dan mengganggu konsentrasi orang lain, sehingga dianjurkan untuk pamit dengan sopan.</p>
+    </div>
+
+    <div class="refs">
+      <h3>📚 Referensi Tafsir & Hadits</h3>
+      <ol>
+        <li>Ibnu Katsir, <em>Tafsir Al-Qur'an al-'Azhim</em>, Juz 7, Tafsir QS. Al-Mujadilah: 11.</li>
+        <li>Al-Qurthubi, <em>Al-Jami' li Ahkam Al-Qur'an</em>, Juz 17, pembahasan QS. Al-Mujadilah.</li>
+        <li>Imam Bukhari, <em>Shahih Bukhari</em>, Kitab Al-Adab no. 6289 & Kitab Al-Majalis.</li>
+        <li>Imam Muslim, <em>Shahih Muslim</em>, Kitab Al-Salam no. 2177, 2135 & Kitab Al-Dzikr no. 2700.</li>
+        <li>Imam Abu Dawud, <em>Sunan Abu Dawud</em>, Kitab Al-Adab no. 4822, 4859, 5206.</li>
+        <li>Imam At-Tirmidzi, <em>Sunan At-Tirmidzi</em>, Kitab Al-Birr no. 2706 & Kitab Al-Da'awat no. 3433.</li>
+        <li>Imam An-Nawawi, <em>Riyadhush Shalihin</em>, Bab Adab Duduk dalam Majelis & Bab Kaffaratul Majelis.</li>
+        <li>Ibnu Hajar Al-Asqalani, <em>Fathul Bari</em>, Syarah Shahih Bukhari, Kitab Al-Adab.</li>
+        <li>Muhammad bin Shalih Al-Utsaimin, <em>Syarh Riyadhus Shalihin</em>, Bab Adab dalam Majelis.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 5.2</div>
+    <h2 class="sec-title">Adab Masuk dan Duduk dalam Majelis</h2>
+    <div class="block">
+      <p>Memasuki majelis memerlukan adab khusus yang harus diperhatikan oleh setiap muslimah. Adab ini dimulai sejak sebelum masuk majelis hingga duduk di dalamnya.</p>
+
+      <h3>5.2.1 Adab Sebelum Masuk Majelis</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab</th><th>Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Memperbaiki Niat</strong></td><td>Niatkan menghadiri majelis karena Allah, untuk mencari ilmu, dan mendapatkan ridha-Nya. (HR. Bukhari-Muslim tentang niat)</td></tr>
+        <tr><td>2</td><td><strong>Memperbaiki Penampilan</strong></td><td>Pakai pakaian yang sopan, menutup aurat, bersih, dan rapi. Tidak memakai parfum menyengat.</td></tr>
+        <tr><td>3</td><td><strong>Berwudhu (jika memungkinkan)</strong></td><td>Berwudhu sebelum menghadiri majelis ilmu menunjukkan penghormatan terhadap ilmu dan kesucian hati.</td></tr>
+        <tr><td>4</td><td><strong>Membaca Doa Keluar Rumah</strong></td><td>"Bismillahi tawakkaltu 'alallahi wa la haula wa la quwwata illa billah." (HR. Abu Dawud)</td></tr>
+        <tr><td>5</td><td><strong>Tiba Tepat Waktu</strong></td><td>Usahakan datang sebelum majelis dimulai untuk mendapat tempat duduk yang baik dan tidak mengganggu.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">5.2.2 Adab Ketika Masuk Majelis</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab</th><th>Dalil / Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Mengucapkan Salam</strong></td><td>Ucapkan "Assalamu'alaikum warahmatullahi wabarakatuh" ketika masuk majelis. (HR. Abu Dawud no. 5206)</td></tr>
+        <tr><td>2</td><td><strong>Meminta Izin dengan Sopan</strong></td><td>Jika majelis sudah penuh, minta izin dengan sopan: <em>"Permisi, bolehkah saya duduk di sini?"</em></td></tr>
+        <tr><td>3</td><td><strong>Tidak Memaksa Duduk di Antara Dua Orang</strong></td><td>Tidak boleh duduk di antara dua orang tanpa izin keduanya. (HR. Abu Dawud no. 4822)</td></tr>
+        <tr><td>4</td><td><strong>Tidak Menyuruh Orang Berdiri</strong></td><td>Tidak boleh menyuruh orang berdiri dari tempat duduknya untuk duduk di tempat tersebut. (HR. Muslim no. 2177)</td></tr>
+        <tr><td>5</td><td><strong>Duduk di Tempat Kosong yang Tersedia</strong></td><td>Cari tempat kosong yang tersedia. Jika tidak ada, berdiri di belakang dengan tenang.</td></tr>
+        <tr><td>6</td><td><strong>Duduk dengan Sopan dan Rendah Hati</strong></td><td>Duduk seperti duduknya seorang hamba yang rendah hati, tidak sombong atau angkuh.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">5.2.3 Adab Ketika Sudah Duduk dalam Majelis</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab</th><th>Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Memberi Kelapangan kepada yang Datang</strong></td><td>Jika ada yang datang dan meminta ruang, geserlah dan beri tempat dengan senang hati. (QS. Al-Mujadilah: 11)</td></tr>
+        <tr><td>2</td><td><strong>Tidak Berbisik Berdua Tanpa Orang Ketiga</strong></td><td>Jangan berbisik-bisik dengan teman sebelah tanpa melibatkan orang ketiga yang duduk bersama. (HR. Bukhari-Muslim)</td></tr>
+        <tr><td>3</td><td><strong>Menjaga Konsentrasi dan Tidak Mengobrol</strong></td><td>Fokus pada materi yang disampaikan, tidak mengobrol dengan teman sebelah.</td></tr>
+        <tr><td>4</td><td><strong>Tidak Bermain HP atau Melakukan Aktivitas Lain</strong></td><td>Simpan HP, tidak bermain game atau browsing saat majelis berlangsung.</td></tr>
+        <tr><td>5</td><td><strong>Mengajukan Pertanyaan dengan Sopan</strong></td><td>Jika ada yang tidak dipahami, ajukan pertanyaan dengan sopan dan pada waktu yang tepat.</td></tr>
+        <tr><td>6</td><td><strong>Tidak Memotong Pembicaraan</strong></td><td>Dengarkan dengan baik, tidak memotong pembicaraan ustadzah/guru.</td></tr>
+        <tr><td>7</td><td><strong>Tertib dan Tidak Berisik</strong></td><td>Duduk dengan tertib, tidak berisik, dan tidak mengganggu orang lain.</td></tr>
+        <tr><td>8</td><td><strong>Tidak Meninggalkan Majelis Tanpa Izin</strong></td><td>Jika harus keluar (misal: ke toilet), pamit dengan sopan kepada ustadzah/guru.</td></tr>
+      </table>
+
+      <div class="tips">
+        <strong>💡 Tips Praktis untuk Siswi SMP:</strong>
+        <ul>
+          <li>Saat masuk majelis, <strong>ucapkan salam dengan jelas</strong> agar didengar oleh yang sudah duduk.</li>
+          <li>Jika majelis penuh, <strong>berdiri di belakang dengan tenang</strong> atau cari tempat lain. Jangan memaksa duduk.</li>
+          <li>Saat ada yang datang dan meminta tempat, <strong>geser dengan senang hati</strong> sambil tersenyum. Ingat janji Allah: <em>"niscaya Allah akan memberi kelapangan untukmu."</em></li>
+          <li><strong>Simpan HP di tas</strong> selama majelis berlangsung. Fokus pada materi yang disampaikan.</li>
+          <li>Jika ingin bertanya, <strong>angkat tangan</strong> dan tunggu giliran. Jangan memotong pembicaraan.</li>
+          <li>Sebelum berdiri meninggalkan majelis, <strong>baca kaffaratul majelis</strong>: <em>"Subhanaka Allahumma wa bihamdika, asyhadu alla ilaha illa anta, astaghfiruka wa atubu ilaik."</em></li>
+        </ul>
+      </div>
+
+      <div class="case">
+        <strong>📖 Studi Kasus 3: Aisyah yang Belajar Memberi Kelapangan</strong>
+        <p>Aisyah duduk di barisan depan majelis ilmu. Tiba-tiba seorang teman datang terlambat dan meminta izin untuk duduk di sebelahnya. Aisyah ingat pelajaran tentang QS. Al-Mujadilah: 11. Ia segera menggeser duduknya dengan senang hati dan tersenyum kepada temannya. Ustadzah memuji Aisyah karena telah mengamalkan adab memberi kelapangan dalam majelis.</p>
+      </div>
+      <div class="lesson">
+        <strong>💡 Pembelajaran:</strong>
+        <p>Memberi kelapangan dalam majelis bukan hanya adab sosial, tetapi perintah Allah yang disertai janji pahala. Rasulullah ﷺ bersabda: <em>"Barangsiapa yang memberi kelapangan kepada orang lain di dunia, maka Allah akan memberi kelapangan kepadanya di hari kiamat."</em> (HR. Muslim no. 2699)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 5.3</div>
+    <h2 class="sec-title">Jenis-Jenis Majelis dan Adab Khususnya</h2>
+    <div class="block">
+      <p>Tidak semua majelis memiliki adab yang sama. Setiap jenis majelis memiliki karakteristik dan adab khusus yang perlu diperhatikan.</p>
+
+      <h3>5.3.1 Majelis Ilmu</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab Khusus</th><th>Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Duduk dengan Penuh Perhatian</strong></td><td>Fokus pada materi yang disampaikan, tidak melamun atau berpikir tentang hal lain.</td></tr>
+        <tr><td>2</td><td><strong>Mencatat Pelajaran</strong></td><td>Catat poin-poin penting untuk memudahkan mengingat dan belajar di rumah.</td></tr>
+        <tr><td>3</td><td><strong>Mengajukan Pertanyaan yang Bermanfaat</strong></td><td>Tanyakan hal yang tidak dipahami, tetapi hindari pertanyaan yang tidak bermanfaat atau menjebak.</td></tr>
+        <tr><td>4</td><td><strong>Mengamalkan Ilmu yang Dipelajari</strong></td><td>Ilmu yang tidak diamalkan seperti pohon yang tidak berbuah. Amalkan ilmu segera setelah dipelajari.</td></tr>
+        <tr><td>5</td><td><strong>Mengajarkan Ilmu kepada Orang Lain</strong></td><td>Sampaikan ilmu yang dipelajari kepada keluarga dan teman. (HR. Bukhari: <em>"Sampaikanlah dariku walau satu ayat."</em>)</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">5.3.2 Majelis Dzikir</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab Khusus</th><th>Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Mengikuti Dzikir dengan Khusyuk</strong></td><td>Ikuti dzikir yang dibacakan dengan hati yang hadir, tidak terburu-buru.</td></tr>
+        <tr><td>2</td><td><strong>Tidak Berbicara saat Dzikir Berlangsung</strong></td><td>Jaga lisan dari pembicaraan yang tidak berkaitan dengan dzikir.</td></tr>
+        <tr><td>3</td><td><strong>Membaca Dzikir dengan Suara yang Sopan</strong></td><td>Tidak berteriak, tetapi cukup didengar oleh diri sendiri dan orang di sekitar.</td></tr>
+        <tr><td>4</td><td><strong>Tidak Meninggalkan Majelis Sebelum Selesai</strong></td><td>Tunggu hingga dzikir selesai, kecuali ada keperluan mendesak.</td></tr>
+        <tr><td>5</td><td><strong>Membaca Kaffaratul Majelis</strong></td><td>Baca dzikir penutup majelis sebelum berdiri meninggalkan tempat.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">5.3.3 Majelis Umum (Pernikahan, Syukuran, dll)</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab Khusus</th><th>Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Duduk Sesuai dengan Tempat yang Ditentukan</strong></td><td>Jangan duduk di tempat khusus (misal: tempat pengantin, tempat tamu kehormatan) tanpa izin.</td></tr>
+        <tr><td>2</td><td><strong>Tidak Makan Sebelum Dimulai</strong></td><td>Tunggu hingga acara dimulai atau ada yang mempersilakan.</td></tr>
+        <tr><td>3</td><td><strong>Tidak Berbicara Keras atau Berisik</strong></td><td>Jaga suara agar tidak mengganggu acara yang berlangsung.</td></tr>
+        <tr><td>4</td><td><strong>Tidak Meninggalkan Sisa Makanan Berantakan</strong></td><td>Bersihkan tempat duduk setelah selesai makan.</td></tr>
+        <tr><td>5</td><td><strong>Pamit dengan Sopan Sebelum Pulang</strong></td><td>Ucapkan terima kasih kepada tuan rumah sebelum meninggalkan majelis.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">5.3.4 Majelis yang Harus Dihindari</h3>
+      <div class="warn">
+        <strong>⚠️ Majelis yang Harus Dihindari atau Ditinggalkan:</strong>
+        <ul style="margin-left:20px;margin-top:8px">
+          <li><strong>Majelis ghibah (menggunjing):</strong> Majelis yang membicarakan aib orang lain. (QS. Al-Hujurat: 12)</li>
+          <li><strong>Majelis namimah (adu domba):</strong> Majelis yang menyebarkan fitnah dan adu domba.</li>
+          <li><strong>Majelis maksiat:</strong> Majelis yang berisi pembicaraan atau perbuatan maksiat.</li>
+          <li><strong>Majelis yang mengejek agama:</strong> Majelis yang memperolok-olok syariat Islam. (QS. Al-An'am: 68)</li>
+          <li><strong>Majelis yang tidak bermanfaat:</strong> Majelis yang hanya membuang waktu tanpa manfaat.</li>
+        </ul>
+      </div>
+      <p>Rasulullah ﷺ bersabda: <em>"Barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia duduk di majelis yang baik, atau diam."</em> (HR. Ahmad)</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 5.4</div>
+    <h2 class="sec-title">Perbandingan: Adab Islami vs Kebiasaan Modern</h2>
+    <div class="block">
+      <p>Berikut perbandingan antara adab duduk dalam majelis menurut Islam dengan kebiasaan yang sering terjadi di masyarakat modern.</p>
+      <table>
+        <tr><th>Aspek</th><th>Adab Islami</th><th>Kebiasaan Modern (Sering Keliru)</th></tr>
+        <tr><td><strong>Masuk majelis</strong></td><td>Ucapkan salam, minta izin, duduk sopan</td><td>Langsung masuk tanpa salam, duduk seenaknya</td></tr>
+        <tr><td><strong>Memberi tempat</strong></td><td>Beri kelapangan dengan senang hati (QS. Al-Mujadilah: 11)</td><td>Pura-pura tidak lihat, atau menggeser dengan kesal</td></tr>
+        <tr><td><strong>Berbisik berdua</strong></td><td>Tidak berbisik berdua tanpa orang ketiga (HR. Bukhari-Muslim)</td><td>Berbisik-bisik, membuat orang lain merasa tersingkirkan</td></tr>
+        <tr><td><strong>Penggunaan HP</strong></td><td>Simpan HP, fokus pada majelis</td><td>Main HP, browsing, atau chat selama majelis berlangsung</td></tr>
+        <tr><td><strong>Bertanya</strong></td><td>Angkat tangan, tunggu giliran, sopan</td><td>Memotong pembicaraan, bertanya tidak pada tempatnya</td></tr>
+        <tr><td><strong>Meninggalkan majelis</strong></td><td>Pamit sopan, baca kaffaratul majelis</td><td>Langsung pergi tanpa pamit, atau kabur diam-diam</td></tr>
+        <tr><td><strong>Memilih majelis</strong></td><td>Pilih majelis ilmu/dzikir, hindari majelis maksiat</td><td>Hadir di majelis yang tidak bermanfaat hanya untuk bergaul</td></tr>
+        <tr><td><strong>Sikap terhadap ustadzah/guru</strong></td><td>Duduk dengan hormat, tidak memotong, mencatat</td><td>Duduk santai, mengobrol, tidak memperhatikan</td></tr>
+      </table>
+      <p>Dari tabel di atas, jelas bahwa Islam mengajarkan adab majelis yang <em>komprehensif</em> — bukan hanya soal sopan santun, tetapi juga penghormatan terhadap ilmu, para ulama, dan hak-hak sesama muslim.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 5.5</div>
+    <h2 class="sec-title">Kisah Teladan: Rasulullah ﷺ dan Para Shahabat dalam Majelis</h2>
+    <div class="block">
+      <h3>🌸 Kisah 1: Rasulullah ﷺ yang Memberi Kelapangan</h3>
+      <p>Diceritakan bahwa suatu hari Rasulullah ﷺ sedang berada dalam majelis yang penuh. Tiba-tiba seorang shahabat datang dan tidak mendapat tempat duduk. Rasulullah ﷺ segera menggeser duduknya dan memberi tempat kepada shahabat tersebut dengan senang hati. Beliau bersabda: <em>"Berilah kelapangan, niscaya Allah akan memberi kelapangan untukmu."</em></p>
+      <p>Kisah ini menunjukkan bahwa meskipun Rasulullah ﷺ adalah pemimpin umat, beliau tetap rendah hati dan memberi kelapangan kepada orang lain.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 2: Abu Hurairah yang Hafal Hadits tentang Majelis</h3>
+      <p>Abu Hurairah radhiyallahu 'anhu meriwayatkan banyak hadits tentang adab majelis, termasuk hadits tentang kaffaratul majelis. Beliau berkata: <em>"Rasulullah ﷺ bersabda: 'Barangsiapa yang duduk dalam suatu majelis lalu di dalamnya banyak berbicara yang tidak bermanfaat, kemudian sebelum berdiri ia membaca dzikir ini, maka diampuni dosanya yang terjadi dalam majelis tersebut.'"</em> (HR. Abu Dawud)</p>
+      <p>Kisah ini menunjukkan pentingnya para shahabat dalam meriwayatkan hadits tentang adab majelis untuk diajarkan kepada generasi berikutnya.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 3: Umar bin Khattab yang Menegur yang Berbisik</h3>
+      <p>Umar bin Khattab radhiyallahu 'anhu pernah melihat dua orang shahabat berbisik-bisik dalam majelis tanpa melibatkan orang ketiga yang duduk bersama mereka. Umar segera menegur mereka dan mengingatkan tentang larangan Rasulullah ﷺ. Kedua shahabat tersebut segera meminta maaf dan tidak mengulangi perbuatan tersebut.</p>
+      <p>Kisah ini menunjukkan bahwa para shahabat sangat serius dalam melaksanakan adab majelis dan saling menasihati dalam kebaikan.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 4: Aisyah radhiyallahu 'anha yang Sopan dalam Majelis</h3>
+      <p>Aisyah radhiyallahu 'anha, istri Rasulullah ﷺ yang dikenal sangat menjaga adab, selalu duduk dengan sopan dalam majelis. Beliau tidak pernah berbisik-bisik tanpa melibatkan orang ketiga, tidak pernah memotong pembicaraan, dan selalu mengucapkan salam ketika masuk dan keluar majelis. Beliau juga dikenal sebagai perawi hadits terbanyak, yang menunjukkan betapa seriusnya beliau dalam mengikuti majelis ilmu Rasulullah ﷺ.</p>
+      <p>Rasulullah ﷺ bersabda: <em>"Aisyah adalah wanita yang paling aku cintai."</em> (HR. Bukhari-Muslim) — salah satu alasannya adalah karena akhlaknya yang mulia dan adabnya yang sempurna.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 5.6</div>
+    <h2 class="sec-title">Implementasi dalam Kehidupan Siswi SMP IT</h2>
+    <div class="block">
+      <p>Berikut contoh konkret penerapan adab duduk dalam majelis dalam keseharian siswi SMP IT ABI Center:</p>
+
+      <table>
+        <tr><th style="width:180px">Situasi</th><th>Adab yang Diterapkan</th><th>Dalil</th></tr>
+        <tr><td><strong>Masuk majelis ilmu di sekolah</strong></td><td>Ucapkan salam, cari tempat kosong, duduk sopan, simpan HP, fokus pada materi.</td><td>HR. Abu Dawud no. 5206</td></tr>
+        <tr><td><strong>Majelis sudah penuh</strong></td><td>Berdiri di belakang dengan tenang, atau cari tempat lain. Jangan memaksa duduk.</td><td>HR. Muslim no. 2177</td></tr>
+        <tr><td><strong>Ada teman datang terlambat</strong></td><td>Geser duduk dengan senang hati, beri tempat dengan tersenyum.</td><td>QS. Al-Mujadilah: 11</td></tr>
+        <tr><td><strong>Ingin bertanya</strong></td><td>Angkat tangan, tunggu giliran, ajukan pertanyaan dengan sopan.</td><td>Adab umum dalam majelis ilmu</td></tr>
+        <tr><td><strong>Teman berbisik berdua</strong></td><td>Ingatkan dengan sopan tentang larangan berbisik berdua tanpa orang ketiga.</td><td>HR. Bukhari-Muslim</td></tr>
+        <tr><td><strong>Harus keluar majelis (ke toilet)</strong></td><td>Pamit dengan sopan kepada ustadzah/guru, keluar dengan tenang.</td><td>Adab umum</td></tr>
+        <tr><td><strong>Selesai majelis</strong></td><td>Baca kaffaratul majelis, pamit dengan sopan, ucapkan salam.</td><td>HR. Abu Dawud no. 4859</td></tr>
+        <tr><td><strong>Majelis ghibah/maksiat</strong></td><td>Tinggalkan majelis dengan sopan, atau diam jika tidak bisa meninggalkan.</td><td>QS. Al-An'am: 68</td></tr>
+      </table>
+
+      <div class="tips">
+        <strong>💡 Tantangan 7 Hari Adab Duduk dalam Majelis:</strong>
+        <ol style="margin-left:20px;margin-top:8px">
+          <li><strong>Hari 1:</strong> Ucapkan salam setiap masuk majelis ilmu di sekolah.</li>
+          <li><strong>Hari 2:</strong> Simpan HP selama majelis berlangsung, fokus pada materi.</li>
+          <li><strong>Hari 3:</strong> Beri kelapangan kepada teman yang datang terlambat.</li>
+          <li><strong>Hari 4:</strong> Tidak berbisik berdua tanpa melibatkan orang ketiga.</li>
+          <li><strong>Hari 5:</strong> Ajukan pertanyaan dengan sopan (angkat tangan, tunggu giliran).</li>
+          <li><strong>Hari 6:</strong> Baca kaffaratul majelis sebelum meninggalkan majelis.</li>
+          <li><strong>Hari 7:</strong> Evaluasi diri: adab majelis mana yang sudah konsisten, mana yang perlu diperbaiki?</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Kesimpulan</div>
+    <h2 class="sec-title">Rangkuman Pertemuan 5</h2>
+    <div class="block">
+      <p>Pertemuan kelima ini membahas <strong>adab duduk dalam majelis</strong> dengan landasan dalil yang kuat dari Al-Qur'an dan As-Sunnah:</p>
+      <ul style="margin-left:22px">
+        <li><strong>Kemuliaan majelis</strong> — Majelis ilmu dan dzikir memiliki kedudukan mulia, dihadiri malaikat, dan diliputi rahmat Allah. (HR. Muslim no. 2700)</li>
+        <li><strong>Adab masuk majelis</strong> — Mengucapkan salam, meminta izin, tidak memaksa duduk di antara dua orang tanpa izin, tidak menyuruh orang berdiri, duduk dengan sopan dan rendah hati.</li>
+        <li><strong>Adab dalam majelis</strong> — Memberi kelapangan kepada yang datang (QS. Al-Mujadilah: 11), tidak berbisik berdua tanpa orang ketiga (HR. Bukhari-Muslim), menjaga konsentrasi, tidak bermain HP, mengajukan pertanyaan dengan sopan, tidak memotong pembicaraan, tertib tidak berisik, tidak meninggalkan majelis tanpa izin.</li>
+        <li><strong>Jenis-jenis majelis</strong> — Majelis ilmu, majelis dzikir, majelis umum, masing-masing memiliki adab khusus. Ada juga majelis yang harus dihindari: majelis ghibah, namimah, maksiat, dan yang tidak bermanfaat.</li>
+        <li><strong>Kaffaratul majelis</strong> — Dzikir penutup majelis yang menghapuskan dosa-dosa kecil yang mungkin terjadi selama duduk di majelis.</li>
+        <li><strong>Teladan Rasulullah ﷺ dan para shahabat</strong> — Mereka adalah contoh sempurna dalam menjaga adab majelis, saling menasihati dalam kebaikan, dan menghormati hak-hak sesama muslim.</li>
+      </ul>
+      <p>Dengan membiasakan adab duduk dalam majelis sejak usia SMP, insyaAllah siswi akan tumbuh menjadi muslimah yang berakhlak mulia, dicintai oleh Allah ﷻ, dan dihormati di mana pun ia berada.</p>
+    </div>
+
+    <div class="refs">
+      <h3>📚 Daftar Pustaka</h3>
+      <ol>
+        <li>Al-Qur'anul Karim — QS. Al-Mujadilah [58]: 11; QS. Al-Kahfi [18]: 28; QS. Al-Qashash [28]: 55; QS. Al-An'am [6]: 68; QS. Al-Hujurat [49]: 12.</li>
+        <li>Imam Muslim, <em>Shahih Muslim</em>, Kitab Al-Salam no. 2177, 2135 & Kitab Al-Dzikr no. 2700.</li>
+        <li>Imam Bukhari, <em>Shahih Bukhari</em>, Kitab Al-Adab no. 6289 & Kitab Al-Ilm.</li>
+        <li>Imam Abu Dawud, <em>Sunan Abu Dawud</em>, Kitab Al-Adab no. 4822, 4859, 5004, 5206.</li>
+        <li>Imam At-Tirmidzi, <em>Sunan At-Tirmidzi</em>, Kitab Al-Birr no. 2706 & Kitab Al-Da'awat no. 3433.</li>
+        <li>Imam An-Nawawi, <em>Riyadhush Shalihin</em>, Bab Adab Duduk dalam Majelis & Bab Kaffaratul Majelis.</li>
+        <li>Ibnu Katsir, <em>Tafsir Al-Qur'an al-'Azhim</em>, Juz 7, Tafsir QS. Al-Mujadilah: 11.</li>
+        <li>Muhammad bin Shalih Al-Utsaimin, <em>Syarh Riyadhus Shalihin</em>, Bab Adab dalam Majelis.</li>
+        <li>Suci Rahmawati, <em>Akhlak Lil Banat Juz 3</em>, ABI Center Press, 2026.</li>
+      </ol>
+    </div>
+
+    <div class="nav-bottom">
+      <a href="index.html">← Kembali ke Daftar Bab</a>
+      <a href="#top">↑ Ke Atas</a>
+      <a href="6.html">Pertemuan 6: Larangan Melangkahi Orang yang Sedang Duduk →</a>
+    </div>
+  </div>
+</section>
+
+<section id="ujian" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="quiz">
+      <h2>📋 Uji Formatif Pertemuan 5: Adab Duduk dalam Majelis</h2>
+      <div class="sub">📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>📚 Materi: Kemuliaan majelis, adab masuk-duduk dalam majelis, QS. Al-Mujadilah: 11, hadits shahih, kaffaratul majelis, jenis-jenis majelis, kisah teladan</div>
+
+      <div class="warn-form">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+      <h3 style="margin-bottom:14px">📋 Data Peserta Ujian</h3>
+      <div class="form-row">
+        <div><label>* Nama Lengkap</label><input type="text" name="Nama_Lengkap" id="nama" required></div>
+        <div><label>* NIS / Nomor Induk Siswa</label><input type="text" name="NIS" id="nis" required></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Kelas</label>
+          <select name="Kelas" id="kelas" required>
+            <option value="">-- Pilih Kelas --</option>
+            <option>VII-A</option><option>VII-B</option><option>VII-C</option>
+            <option>VIII-A</option><option>VIII-B</option><option>VIII-C</option>
+            <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+          </select>
+        </div>
+        <div><label>* Semester</label>
+          <select name="Semester" id="semester" required>
+            <option value="">-- Pilih Semester --</option>
+            <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div><label>* Nama Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+        <div><label>* Nama Guru / Ustadzah Pengampu</label><input type="text" name="Guru" value="Suci Rahmawati" readonly></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Tanggal Ujian</label><input type="date" name="Tanggal_Ujian" id="tgl" required></div>
+        <div><label>Email (opsional)</label><input type="email" name="Email" id="email"></div>
+      </div>
+
+      <h3 style="margin:22px 0 14px">📋 Bagian A – Pilihan Ganda</h3>
+      <div class="warn-form" id="warn-pg">⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!</div>
+
+      <div class="q-block">
+        <div class="q-title">1. Ayat yang memerintahkan memberi kelapangan dalam majelis adalah...</div>
+        <label><input type="radio" name="pg1" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg1" value="b"> b. QS. Al-Mujadilah: 11</label>
+        <label><input type="radio" name="pg1" value="c"> c. QS. An-Nur: 31</label>
+        <label><input type="radio" name="pg1" value="d"> d. QS. Al-Kahfi: 28</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">2. Hadits tentang kemuliaan majelis dzikir (dikelilingi malaikat) diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg2" value="a"> a. HR. Bukhari no. 6289</label>
+        <label><input type="radio" name="pg2" value="b"> b. HR. Muslim no. 2700</label>
+        <label><input type="radio" name="pg2" value="c"> c. HR. Abu Dawud no. 4822</label>
+        <label><input type="radio" name="pg2" value="d"> d. HR. Tirmidzi no. 2706</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">3. Kaffaratul majelis adalah...</div>
+        <label><input type="radio" name="pg3" value="a"> a. Dzikir pembuka majelis</label>
+        <label><input type="radio" name="pg3" value="b"> b. Dzikir penutup majelis yang menghapus dosa</label>
+        <label><input type="radio" name="pg3" value="c"> c. Dzikir saat masuk majelis</label>
+        <label><input type="radio" name="pg3" value="d"> d. Dzikir saat keluar rumah</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">4. Larangan berbisik berdua tanpa orang ketiga diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg4" value="a"> a. HR. Bukhari-Muslim</label>
+        <label><input type="radio" name="pg4" value="b"> b. HR. Abu Dawud</label>
+        <label><input type="radio" name="pg4" value="c"> c. HR. Tirmidzi</label>
+        <label><input type="radio" name="pg4" value="d"> d. HR. Ibnu Majah</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">5. Adab ketika masuk majelis yang sudah penuh adalah...</div>
+        <label><input type="radio" name="pg5" value="a"> a. Memaksa duduk di antara dua orang</label>
+        <label><input type="radio" name="pg5" value="b"> b. Menyuruh orang berdiri untuk duduk di tempatnya</label>
+        <label><input type="radio" name="pg5" value="c"> c. Berdiri di belakang dengan tenang atau cari tempat lain</label>
+        <label><input type="radio" name="pg5" value="d"> d. Pulang karena tidak ada tempat</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">6. QS. Al-Kahfi: 28 memerintahkan untuk...</div>
+        <label><input type="radio" name="pg6" value="a"> a. Duduk bersama orang-orang shalih yang berdzikir</label>
+        <label><input type="radio" name="pg6" value="b"> b. Duduk di majelis yang ramai</label>
+        <label><input type="radio" name="pg6" value="c"> c. Duduk di tempat yang nyaman</label>
+        <label><input type="radio" name="pg6" value="d"> d. Duduk di majelis ilmu saja</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">7. Majelis yang harus dihindari adalah...</div>
+        <label><input type="radio" name="pg7" value="a"> a. Majelis ilmu dan dzikir</label>
+        <label><input type="radio" name="pg7" value="b"> b. Majelis ghibah, namimah, dan maksiat</label>
+        <label><input type="radio" name="pg7" value="c"> c. Majelis keluarga</label>
+        <label><input type="radio" name="pg7" value="d"> d. Majelis pernikahan</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">8. Lafadz kaffaratul majelis yang diajarkan Rasulullah ﷺ adalah...</div>
+        <label><input type="radio" name="pg8" value="a"> a. "Subhanallahi wa bihamdihi"</label>
+        <label><input type="radio" name="pg8" value="b"> b. "Subhanaka Allahumma wa bihamdika, asyhadu alla ilaha illa anta, astaghfiruka wa atubu ilaik"</label>
+        <label><input type="radio" name="pg8" value="c"> c. "La ilaha illallah wahdahu la syarika lah"</label>
+        <label><input type="radio" name="pg8" value="d"> d. "Alhamdulillahilladzi ath'amana wa saqana"</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">9. Shahabat yang dikenal meriwayatkan hadits tentang kaffaratul majelis adalah...</div>
+        <label><input type="radio" name="pg9" value="a"> a. Umar bin Khattab</label>
+        <label><input type="radio" name="pg9" value="b"> b. Abu Hurairah</label>
+        <label><input type="radio" name="pg9" value="c"> c. Utsman bin Affan</label>
+        <label><input type="radio" name="pg9" value="d"> d. Ali bin Abi Thalib</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">10. Adab ketika ada teman datang terlambat ke majelis adalah...</div>
+        <label><input type="radio" name="pg10" value="a"> a. Pura-pura tidak lihat</label>
+        <label><input type="radio" name="pg10" value="b"> b. Menggeser dengan kesal</label>
+        <label><input type="radio" name="pg10" value="c"> c. Memberi kelapangan dengan senang hati</label>
+        <label><input type="radio" name="pg10" value="d"> d. Menyuruh duduk di belakang saja</label>
+      </div>
+
+      <h3 style="margin:22px 0 14px">✍️ Bagian B – Essay</h3>
+      <div class="warn-form" id="warn-essay">⚠️ Mohon isi semua 5 soal essay!</div>
+
+      <div class="q-block">
+        <div class="q-title">1. Jelaskan kandungan QS. Al-Mujadilah: 11 tentang memberi kelapangan dalam majelis! Apa janji Allah bagi yang melaksanakannya?</div>
+        <textarea name="Essay_1" id="essay1" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">2. Bandingkan adab duduk dalam majelis ilmu, majelis dzikir, dan majelis umum! Apa perbedaan adab khusus masing-masing majelis?</div>
+        <textarea name="Essay_2" id="essay2" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">3. Analisis Studi Kasus 1 (Aisyah yang terlambat ke majelis)! Identifikasi masalah yang dihadapi, solusi yang benar berdasarkan dalil, dan adab yang harus diterapkan!</div>
+        <textarea name="Essay_3" id="essay3" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">4. Jelaskan tentang kaffaratul majelis! Apa hikmahnya, kapan dibaca, dan apa lafadznya? Mengapa dzikir ini penting?</div>
+        <textarea name="Essay_4" id="essay4" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">5. Rancang "Tantangan 7 Hari Adab Duduk dalam Majelis" versi Anda sendiri! Jelaskan target harian, cara mengukur keberhasilan, dan doa yang dibaca setiap hari!</div>
+        <textarea name="Essay_5" id="essay5" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="result-box" id="hasil">
+        📊 Hasil Uji Formatif: Bagian A (PG): <span id="skor-pg">0</span>/100 | Bagian B (Essay): <span id="skor-essay">Dinilai Guru</span>/100
+      </div>
+
+      <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px">
+        <button type="button" class="btn-submit" onclick="hitungDanKirim()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn-sec" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn-sec" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn-sec" onclick="resetForm()">🔄 MULAI ULANG</button>
+      </div>
+
+      <form id="formSubmit" action="https://formsubmit.co/Rsuci1620@gmail.com" method="POST" style="display:none">
+        <input type="hidden" name="_subject" value="📝 Uji Formatif Pertemuan 5 — Akhlak Lil Banat Juz 3">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="">
+        <input type="text" name="_honey" style="display:none">
+
+        <input type="hidden" name="Nama_Lengkap" id="f_nama">
+        <input type="hidden" name="NIS" id="f_nis">
+        <input type="hidden" name="Kelas" id="f_kelas">
+        <input type="hidden" name="Semester" id="f_semester">
+        <input type="hidden" name="Sekolah" id="f_sekolah">
+        <input type="hidden" name="Guru_Pengampu" id="f_guru">
+        <input type="hidden" name="Tanggal_Ujian" id="f_tgl">
+        <input type="hidden" name="Email_Siswa" id="f_email">
+
+        <input type="hidden" name="PG_1" id="f_pg1">
+        <input type="hidden" name="PG_2" id="f_pg2">
+        <input type="hidden" name="PG_3" id="f_pg3">
+        <input type="hidden" name="PG_4" id="f_pg4">
+        <input type="hidden" name="PG_5" id="f_pg5">
+        <input type="hidden" name="PG_6" id="f_pg6">
+        <input type="hidden" name="PG_7" id="f_pg7">
+        <input type="hidden" name="PG_8" id="f_pg8">
+        <input type="hidden" name="PG_9" id="f_pg9">
+        <input type="hidden" name="PG_10" id="f_pg10">
+
+        <input type="hidden" name="Essay_1" id="f_essay1">
+        <input type="hidden" name="Essay_2" id="f_essay2">
+        <input type="hidden" name="Essay_3" id="f_essay3">
+        <input type="hidden" name="Essay_4" id="f_essay4">
+        <input type="hidden" name="Essay_5" id="f_essay5">
+
+        <input type="hidden" name="Skor_Pilihan_Ganda" id="f_skor_pg">
+        <input type="hidden" name="Skor_Essay" value="Dinilai Manual oleh Guru">
+        <input type="hidden" name="Mata_Pelajaran" value="Akhlak Lil Banat Juz 3">
+        <input type="hidden" name="Pertemuan" value="5 — Adab Duduk dalam Majelis">
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer style="background:var(--green-dark);color:#b9d6cd;text-align:center;padding:24px;font-size:.85rem">
+  <div>© 2026 Suci Rahmawati — SMP IT ABI Center &nbsp;|&nbsp; 📧 <a href="mailto:Rsuci1620@gmail.com" style="color:#cfe6df">Rsuci1620@gmail.com</a></div>
+  <div style="font-style:italic;color:var(--gold);margin-top:8px">"Hiasilah dirimu dengan akhlak, sebelum hiasan yang lain."</div>
+</footer>
+
+<script>
+  const KUNCI = {pg1:'b', pg2:'b', pg3:'b', pg4:'a', pg5:'c', pg6:'a', pg7:'b', pg8:'b', pg9:'b', pg10:'c'};
+
+  function hitungSkorPG(){
+    let skor = 0;
+    for(let i=1;i<=10;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      if(el && el.value === KUNCI[`pg${i}`]) skor += 10;
+    }
+    return skor;
+  }
+
+  function validasiForm(){
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const semester = document.getElementById('semester').value;
+    const tgl = document.getElementById('tgl').value;
+
+    if(!nama || !nis || !kelas || !semester || !tgl){
+      alert('⚠️ Mohon lengkapi data peserta ujian terlebih dahulu!');
+      return false;
+    }
+
+    for(let i=1;i<=10;i++){
+      if(!document.querySelector(`input[name="pg${i}"]:checked`)){
+        alert(`⚠️ Soal PG nomor ${i} belum dijawab!`);
+        return false;
+      }
+    }
+
+    for(let i=1;i<=5;i++){
+      if(document.getElementById(`essay${i}`).value.trim().length < 20){
+        alert(`⚠️ Essay nomor ${i} belum diisi dengan lengkap (minimal 20 karakter)!`);
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hitungDanKirim(){
+    if(!validasiForm()) return;
+
+    const skorPG = hitungSkorPG();
+    document.getElementById('skor-pg').textContent = skorPG;
+
+    document.getElementById('f_nama').value = document.getElementById('nama').value;
+    document.getElementById('f_nis').value = document.getElementById('nis').value;
+    document.getElementById('f_kelas').value = document.getElementById('kelas').value;
+    document.getElementById('f_semester').value = document.getElementById('semester').value;
+    document.getElementById('f_sekolah').value = 'SMP IT ABI Center';
+    document.getElementById('f_guru').value = 'Suci Rahmawati';
+    document.getElementById('f_tgl').value = document.getElementById('tgl').value;
+    document.getElementById('f_email').value = document.getElementById('email').value;
+
+    for(let i=1;i<=10;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      document.getElementById(`f_pg${i}`).value = el ? el.value.toUpperCase() : '';
+    }
+    for(let i=1;i<=5;i++){
+      document.getElementById(`f_essay${i}`).value = document.getElementById(`essay${i}`).value;
+    }
+    document.getElementById('f_skor_pg').value = skorPG + '/100';
+
+    alert(`✅ Jawaban berhasil dikirim!\n\n📊 Skor Pilihan Ganda Anda: ${skorPG}/100\n📝 Essay akan dinilai manual oleh Ustadzah Suci Rahmawati.\n\n📧 Hasil telah dikirim ke email guru.`);
+
+    document.getElementById('formSubmit').submit();
+  }
+
+  function unduhPDF(){
+    alert('📥 Fitur unduh PDF akan segera tersedia.\nSilakan screenshot halaman ini atau gunakan Ctrl+P untuk mencetak.');
+    window.print();
+  }
+
+  function unduhSkor(){
+    const skor = document.getElementById('skor-pg').textContent;
+    const nama = document.getElementById('nama').value || 'Siswa';
+    const data = `HASIL UJI FORMATIF — AKHLAK LIL BANAT JUZ 3\nPertemuan 5: Adab Duduk dalam Majelis\n\nNama: ${nama}\nSkor Pilihan Ganda: ${skor}/100\nSkor Essay: Dinilai Guru\n\nTanggal: ${new Date().toLocaleDateString('id-ID')}`;
+    const blob = new Blob([data], {type:'text/plain'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor_Ujian_Pertemuan5_${nama.replace(/\s+/g,'_')}.txt`;
+    a.click();
+  }
+
+  function resetForm(){
+    if(confirm('🔄 Yakin ingin mengulang ujian? Semua jawaban akan dihapus.')){
+      document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+      document.querySelectorAll('textarea').forEach(t => t.value = '');
+      document.getElementById('skor-pg').textContent = '0';
+      window.scrollTo({top:0, behavior:'smooth'});
+    }
+  }
+
+  document.getElementById('tgl').valueAsDate = new Date();
+</script>
+
+</body>
+</html>

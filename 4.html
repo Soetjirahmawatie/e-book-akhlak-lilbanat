@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 2: Adab Duduk — Duduk Beradab dan Tidak Beradab | Akhlak Lil Banat Juz 3</title>
+<style>
+  :root{
+    --green:#146b5c; --green-dark:#0d4f43; --gold:#c9a227;
+    --rose:#b76e79; --cream:#fbf7ef; --ink:#22302c; --line:#e5ddd0;
+    --soft:#f4efe4; --soft2:#f7f2e7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.8}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--green-dark)}
+  a{color:var(--green);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+
+  .topnav{background:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:50}
+  .topnav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 24px;gap:10px}
+  .brand{font-weight:700;color:var(--green-dark);font-size:1rem}
+  .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}
+  .navlinks a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;padding:50px 0 40px}
+  .hero .label{display:inline-block;background:var(--gold);color:#3a2c05;font-size:.75rem;font-weight:700;padding:4px 14px;border-radius:20px;letter-spacing:.5px}
+  .hero h1{color:#fff;font-size:2.1rem;margin:14px 0 6px}
+  .hero .sub{font-size:1.1rem;color:#d9efe7;font-style:italic}
+  .hero .nav-bab{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+  .hero .nav-bab a{display:inline-block;padding:9px 18px;border-radius:25px;font-weight:600;font-size:.88rem}
+  .btn-gold{background:var(--gold);color:#3a2c05}
+  .btn-outline{border:2px solid #fff;color:#fff}
+
+  section{padding:40px 0}
+  .sec-label{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;margin-bottom:4px}
+  .sec-title{font-size:1.7rem;margin-bottom:20px}
+
+  .block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-bottom:22px;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  .block h3{margin-bottom:12px;font-size:1.2rem}
+  .block p{margin-bottom:12px}
+  .arabic{font-family:'Amiri','Traditional Arabic',serif;font-size:1.5rem;text-align:center;color:var(--green-dark);line-height:2.2;padding:10px;background:var(--soft);border-radius:8px;margin:12px 0}
+  .translation{font-style:italic;color:#555;text-align:center;font-size:.92rem;margin-bottom:14px}
+  .source{font-size:.8rem;color:#888;text-align:center;margin-top:-8px;margin-bottom:14px}
+
+  .key-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .key-card{background:var(--soft);border-left:4px solid var(--gold);border-radius:8px;padding:18px}
+  .key-card strong{color:var(--green-dark);display:block;margin-bottom:6px}
+
+  .case{background:#fff8f0;border-left:4px solid var(--rose);border-radius:8px;padding:20px;margin:16px 0}
+  .case strong{color:var(--rose)}
+  .lesson{background:#eef7f2;border-left:4px solid var(--green);border-radius:8px;padding:16px;margin:14px 0;font-size:.95rem}
+  .lesson strong{color:var(--green-dark)}
+
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;margin:16px 0;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  th{background:var(--green-dark);color:#fff;padding:12px 14px;text-align:left;font-size:.92rem}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:.92rem;vertical-align:top}
+  tr:hover td{background:var(--soft2)}
+
+  .tips{background:#f7ecd4;border:1px dashed var(--gold);border-radius:10px;padding:20px;margin:16px 0}
+  .tips strong{color:#8a6d1a}
+  .tips ul{margin-left:20px}
+
+  .warn{background:#fbe9ec;border-left:4px solid var(--rose);border-radius:8px;padding:16px;margin:16px 0}
+  .warn strong{color:var(--rose)}
+
+  .video-box{background:#000;color:#fff;border-radius:10px;padding:40px 20px;text-align:center;margin:16px 0}
+  .video-box .play{font-size:3rem;margin-bottom:10px}
+
+  .refs{background:var(--soft);border-radius:10px;padding:22px;margin:16px 0}
+  .refs ol{margin-left:22px;font-size:.9rem}
+  .refs li{margin-bottom:6px}
+
+  .nav-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0;border-top:1px solid var(--line);margin-top:20px;font-size:.9rem}
+
+  .quiz{background:#fff;border:2px solid var(--green);border-radius:14px;padding:30px;margin-top:30px}
+  .quiz h2{color:var(--green-dark);margin-bottom:6px}
+  .quiz .sub{color:#666;margin-bottom:20px;font-size:.92rem}
+  .quiz .warn-form{background:#fbe9ec;border-left:4px solid var(--rose);padding:12px 16px;border-radius:6px;margin-bottom:18px;font-size:.9rem}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .form-row label{font-weight:600;font-size:.88rem;color:var(--green-dark);display:block;margin-bottom:4px}
+  .form-row input,.form-row select,.form-row textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;font-size:.92rem;font-family:inherit}
+  .form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--green)}
+
+  .q-block{background:var(--soft);border-radius:10px;padding:18px;margin-bottom:14px}
+  .q-block .q-title{font-weight:700;color:var(--green-dark);margin-bottom:10px}
+  .q-block label{display:block;padding:8px 12px;margin:4px 0;background:#fff;border-radius:6px;cursor:pointer;font-size:.9rem;border:1px solid var(--line)}
+  .q-block label:hover{background:var(--soft2)}
+  .q-block input[type="radio"]{margin-right:8px}
+  .q-block textarea{width:100%;min-height:100px;padding:10px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:.92rem;margin-top:6px}
+
+  .btn-submit{background:var(--green);color:#fff;padding:12px 26px;border:none;border-radius:30px;font-weight:700;cursor:pointer;font-size:.95rem;margin-right:8px}
+  .btn-submit:hover{background:var(--green-dark)}
+  .btn-sec{background:#fff;color:var(--green);border:2px solid var(--green);padding:10px 22px;border-radius:30px;font-weight:700;cursor:pointer;font-size:.9rem}
+
+  .result-box{background:var(--soft);border-radius:10px;padding:18px;margin-top:16px;font-weight:700;color:var(--green-dark)}
+
+  @media(max-width:700px){
+    .form-row{grid-template-columns:1fr}
+    .hero h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="topnav">
+  <div class="wrap">
+    <div class="brand">📗 Akhlak Lil Banat Juz 3</div>
+    <nav class="navlinks">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="label">BAB 2 • PERTEMUAN 4</span>
+    <h1>Adab Duduk: Duduk Beradab dan Tidak Beradab</h1>
+    <div class="sub">Memahami jenis-jenis duduk yang diajarkan Islam (iftirasy, tawarruk) dan larangan-larangan dalam duduk — cerminan kesopanan, tawadhu', dan penghormatan terhadap hak orang lain dalam majelis.</div>
+    <div class="nav-bab">
+      <a class="btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+      <a class="btn-gold" href="#mulai">📖 Mulai Membaca</a>
+      <a class="btn-outline" href="5.html">Pertemuan 5 →</a>
+    </div>
+  </div>
+</section>
+
+<section id="mulai">
+  <div class="wrap">
+    <div class="sec-label">Pendahuluan</div>
+    <h2 class="sec-title">Mengapa Adab Duduk Penting?</h2>
+    <div class="block">
+      <p>Pada tiga pertemuan sebelumnya, kita telah mempelajari adab masuk-keluar rumah, larangan berjalan dengan satu sandal, menjaga pandangan, serta adab berjalan dengan orang yang lebih tua dan menjaga keamanan. Pada pertemuan keempat ini, kita memasuki <strong>Bab 2: Adab Duduk</strong>, dimulai dengan memahami <strong>perbedaan antara duduk yang beradab dan tidak beradab</strong>.</p>
+      <p>Duduk bukan sekadar posisi fisik, tetapi cerminan akhlak dan kepribadian seseorang. Islam mengajarkan berbagai adab duduk yang mencerminkan <em>tawadhu' (rendah hati)</em>, <em>haya' (rasa malu)</em>, dan <em>penghormatan terhadap hak orang lain</em>. Rasulullah ﷺ bersabda:</p>
+      <div class="arabic">إِذَا جَلَسَ أَحَدُكُمْ فَلْيَجْلِسْ كَمَا يَجْلِسُ الْعَبْدُ</div>
+      <div class="translation">"Jika salah seorang dari kalian duduk, hendaklah ia duduk seperti duduknya seorang hamba (yang rendah hati)."</div>
+      <div class="source">HR. Al-Baihaqi dalam Syu'abul Iman — Hasan</div>
+      <p>Dalam konteks siswi SMP IT, penguasaan adab duduk sangat relevan mengingat mereka sering duduk di berbagai tempat: di kelas, di majelis ilmu, di rumah, di transportasi umum, dan di tempat umum lainnya. Membiasakan diri dengan adab duduk yang benar sejak dini akan membentuk kepribadian muslimah yang mulia, sopan, dan dihormati di mana pun ia berada.</p>
+    </div>
+
+    <div class="block">
+      <h3>🎬 Video: Adab Duduk dalam Islam — Dari Majelis Ilmu hingga Kehidupan Sehari-hari</h3>
+      <p>Simak video berikut untuk memahami mengapa Islam mengajarkan adab duduk yang spesifik dan bagaimana implementasinya dalam kehidupan sehari-hari.</p>
+      <div class="video-box">
+        <div class="play">▶</div>
+        <div>Sumber: Youtube / Kanal Pendidikan Islam</div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>🔑 Konsep Kunci</h3>
+      <div class="key-grid">
+        <div class="key-card"><strong>Duduk Iftirasy (الافتراش)</strong>Duduk di atas kaki kiri dengan menegakkan kaki kanan. Ini adalah posisi duduk yang diajarkan Rasulullah ﷺ dalam berbagai situasi, termasuk saat tasyahhud awal dalam shalat.</div>
+        <div class="key-card"><strong>Duduk Tawarruk (التورك)</strong>Duduk dengan kaki kiri dikeluarkan dari bawah kaki kanan, dan duduk di atas lantai. Ini adalah posisi duduk untuk tasyahhud akhir dalam shalat.</div>
+        <div class="key-card"><strong>Al-Tawadhu' (التواضع)</strong>Rendah hati dalam bersikap, termasuk dalam cara duduk. Tidak duduk dengan sombong atau angkuh.</div>
+        <div class="key-card"><strong>Hak Majelis</strong>Menghormati hak orang lain dalam majelis, tidak duduk di antara dua orang tanpa izin, dan tidak menduduki tempat duduk orang lain.</div>
+      </div>
+    </div>
+
+    <div class="case">
+      <strong>📖 Studi Kasus 1: Duduk yang Tidak Sopan di Kelas</strong>
+      <p>Aisyah, siswi kelas VIII SMP IT ABI Center, duduk di kelas dengan kaki terentang ke depan, menghalangi jalan teman-temannya yang ingin lewat. Ia juga sering duduk di atas meja guru ketika guru belum masuk kelas. Seorang ustadzah menasihati Aisyah tentang adab duduk yang benar.</p>
+    </div>
+    <div class="lesson">
+      <strong>💡 Pembelajaran:</strong>
+      <p>Duduk yang menghalangi jalan orang lain atau duduk di tempat yang tidak semestinya (seperti meja guru) adalah bentuk ketidaksopanan dan ketidakpedulian terhadap hak orang lain. Islam mengajarkan untuk duduk dengan sopan dan tidak mengganggu orang lain.</p>
+    </div>
+
+    <div class="case">
+      <strong>📖 Studi Kasus 2: Memaksa Duduk di Antara Dua Orang</strong>
+      <p>Fatimah datang ke majelis ilmu dan melihat ada ruang kosong di antara dua orang yang sudah duduk. Tanpa meminta izin, Fatimah memaksa duduk di antara mereka. Kedua orang tersebut merasa tidak nyaman dan terganggu. Rasulullah ﷺ melarang perbuatan ini.</p>
+    </div>
+    <div class="lesson">
+      <strong>💡 Pembelajaran:</strong>
+      <p>Rasulullah ﷺ bersabda: <em>"Tidak halal bagi seseorang menduduki tempat duduk orang lain, kemudian menyuruhnya berdiri, lalu ia duduk di tempatnya."</em> (HR. Muslim no. 2177). Juga dilarang duduk di antara dua orang tanpa izin mereka.</p>
+    </div>
+
+    <div class="block">
+      <h3>💭 Refleksi untuk Siswi Muslimah</h3>
+      <p>Sebagai remaja muslimah, kamu berada pada fase di mana interaksi sosial semakin intens — baik di sekolah, di majelis ilmu, maupun di tempat umum. Ingatlah: <em>cara kamu duduk mencerminkan kepribadianmu. Seorang gadis yang beradab akan duduk dengan sopan, rendah hati, dan tidak mengganggu orang lain.</em> Rasulullah ﷺ bersabda:</p>
+      <div class="arabic">مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ جَلِيسَهُ</div>
+      <div class="translation">"Barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan teman duduknya (tidak mengganggunya)."</div>
+      <div class="source">HR. Ahmad no. 7125 — Shahih</div>
+      <p>Mulailah dari hal kecil: <em>duduk dengan sopan di kelas, tidak menghalangi jalan, dan meminta izin sebelum duduk di antara dua orang.</em></p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 4.1</div>
+    <h2 class="sec-title">Landasan Syar'i: Adab Duduk dalam Islam</h2>
+    <div class="block">
+      <p>Adab duduk dalam Islam memiliki landasan yang kuat dari <strong>Al-Qur'an dan As-Sunnah</strong>. Memahami dalilnya penting agar seorang muslimah tidak hanya menjalankan adab sebagai kebiasaan, tetapi sebagai bentuk ketaatan kepada Allah ﷻ.</p>
+    </div>
+
+    <div class="block">
+      <h3>4.1.1 Dalil dari Al-Qur'an</h3>
+
+      <h4 style="margin-top:14px">a. QS. Al-Mujadilah [58]: 11 — Allah Mengangkat Derajat Orang yang Beriman dan Berilmu</h4>
+      <div class="arabic">يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قِيلَ لَكُمْ تَفَسَّحُوا فِي الْمَجَالِسِ فَافْسَحُوا يَفْسَحِ اللَّهُ لَكُمْ ۖ وَإِذَا قِيلَ انشُزُوا فَانشُزُوا يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ</div>
+      <div class="translation">"Wahai orang-orang yang beriman! Apabila dikatakan kepadamu, 'Berilah kelapangan di dalam majelis-majelis,' maka berilah kelapangan, niscaya Allah akan memberi kelapangan untukmu. Dan apabila dikatakan, 'Berdirilah kamu,' maka berdirilah, niscaya Allah akan mengangkat (derajat) orang-orang yang beriman di antaramu dan orang-orang yang diberi ilmu beberapa derajat."</div>
+      <div class="source">QS. Al-Mujadilah [58]: 11</div>
+      <p><strong>Tafsir ringkas (Ibnu Katsir):</strong> Ayat ini memerintahkan kaum muslimin untuk saling memberi kelapangan dalam majelis. Jika ada yang datang dan meminta ruang untuk duduk, hendaklah kita menggeser dan memberi tempat. Ini adalah adab fundamental dalam majelis ilmu dan majelis umum.</p>
+
+      <h4 style="margin-top:14px">b. QS. Al-Isra [17]: 37 — Larangan Berjalan (dan Duduk) dengan Sombong</h4>
+      <div class="arabic">وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا ۖ إِنَّكَ لَن تَخْرِقَ الْأَرْضَ وَلَن تَبْلُغَ الْجِبَالَ طُولًا</div>
+      <div class="translation">"Dan janganlah kamu berjalan di muka bumi ini dengan sombong, karena sesungguhnya kamu sekali-kali tidak dapat menembus bumi dan sekali-kali kamu tidak akan sampai setinggi gunung."</div>
+      <div class="source">QS. Al-Isra [17]: 37</div>
+      <p><strong>Hikmah:</strong> Meskipun ayat ini berbicara tentang berjalan, para ulama mengqiyaskan (menganalogikan) larangan sombong ini juga untuk cara duduk. Duduk dengan angkuh, menyombongkan diri, atau merendahkan orang lain yang duduk bersama adalah bentuk kesombongan yang terlarang.</p>
+
+      <h4 style="margin-top:14px">c. QS. Al-Qalam [68]: 7 — Larangan Menghalangi Jalan</h4>
+      <div class="arabic">إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَن ضَلَّ عَن سَبِيلِهِ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ</div>
+      <div class="translation">"Sesungguhnya Tuhanmu, Dia-lah yang paling mengetahui siapa yang sesat dari jalan-Nya dan Dia-lah yang paling mengetahui orang-orang yang mendapat petunjuk."</div>
+      <div class="source">QS. Al-Qalam [68]: 7 (kontekstual dengan larangan duduk di jalan)</div>
+      <p>Ayat ini berkaitan dengan prinsip umum bahwa seorang muslim tidak boleh menghalangi jalan orang lain, termasuk dengan duduk di tempat yang menghalangi lalu lintas.</p>
+    </div>
+
+    <div class="block">
+      <h3>4.1.2 Dalil dari As-Sunnah</h3>
+
+      <p><strong>① Hadits tentang Larangan Duduk di Antara Dua Orang Tanpa Izin</strong></p>
+      <div class="arabic">لَا يُجْلِسُ الرَّجُلُ الرَّجُلَ مِنْ مَجْلِسِهِ ثُمَّ يَجْلِسُ فِيهِ</div>
+      <div class="translation">"Tidak boleh seseorang menyuruh orang lain berdiri dari tempat duduknya, kemudian ia duduk di tempat tersebut."</div>
+      <div class="source">HR. Bukhari no. 6269 & Muslim no. 2177</div>
+      <p>Dalam riwayat lain: <em>"Tidak halal bagi seseorang duduk di antara dua orang kecuali dengan izin keduanya."</em> (HR. Abu Dawud no. 4822)</p>
+
+      <p><strong>② Hadits tentang Larangan Duduk di Jalan</strong></p>
+      <div class="arabic">إِيَّاكُمْ وَالْجُلُوسَ فِي الطُّرُقَاتِ فَقَالُوا مَا لَنَا بُدٌّ إِنَّمَا هِيَ مَجَالِسُنَا نَتَحَدَّثُ فِيهَا فَقَالَ إِذَا أَبَيْتُمْ إِلَّا الْمَجْلِسَ فَأَعْطُوا الطَّرِيقَ حَقَّهُ</div>
+      <div class="translation">"Hati-hatilah kalian dari duduk di jalan-jalan.' Para shahabat berkata: 'Wahai Rasulullah, kami tidak punya pilihan lain. Jalan-jalan itu adalah tempat kami duduk dan bercakap-cakap.' Rasulullah ﷺ bersabda: 'Jika kalian enggan meninggalkan jalan, maka tunaikanlah hak jalan tersebut.'"</div>
+      <div class="source">HR. Bukhari no. 2465 & Muslim no. 2121</div>
+      <p>Rasulullah ﷺ kemudian menjelaskan hak-hak jalan: <em>menundukkan pandangan, tidak mengganggu, menjawab salam, amar ma'ruf nahi munkar.</em></p>
+
+      <p><strong>③ Hadits tentang Duduk Iftirasy</strong></p>
+      <div class="arabic">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا جَلَسَ فِي الصَّلَاةِ افْتَرَشَ رِجْلَهُ الْيُسْرَى</div>
+      <div class="translation">"Rasulullah ﷺ apabila duduk dalam shalat, beliau duduk iftirasy (di atas kaki kiri)."</div>
+      <div class="source">HR. Muslim no. 579</div>
+
+      <p><strong>④ Hadits tentang Larangan Duduk dengan Sombong</strong></p>
+      <div class="arabic">بَيْنَمَا رَجُلٌ يَمْشِي فِي بُرْدَيْنِ إِذْ أَعْجَبَتْهُ نَفْسُهُ فَأَخْسَفَ اللَّهُ بِهِ الْأَرْضَ فَهُوَ يَتَجَلْجَلُ فِيهَا إِلَى يَوْمِ الْقِيَامَةِ</div>
+      <div class="translation">"Ketika seorang laki-laki berjalan dengan dua pakaian (yang bagus), ia bangga dengan dirinya sendiri, maka Allah menenggelamkannya ke dalam bumi, dan ia terus terbenam di dalamnya hingga hari kiamat."</div>
+      <div class="source">HR. Bukhari no. 5789 & Muslim no. 2088</div>
+      <p>Hadits ini menjadi peringatan keras tentang kesombongan, termasuk dalam cara duduk dan bergaya.</p>
+
+      <p><strong>⑤ Hadits tentang Memberi Kelapangan dalam Majelis</strong></p>
+      <div class="arabic">لَا يُقِيمُ الرَّجُلُ الرَّجُلَ مِنْ مَجْلِسِهِ ثُمَّ يَجْلِسُ فِيهِ وَلَكِنْ تَفَسَّحُوا وَتَوَسَّعُوا</div>
+      <div class="translation">"Tidak boleh seseorang menyuruh orang lain berdiri dari tempat duduknya, kemudian ia duduk di tempat tersebut. Akan tetapi, berilah kelapangan dan keluasan."</div>
+      <div class="source">HR. Muslim no. 2177</div>
+    </div>
+
+    <div class="refs">
+      <h3>📚 Referensi Tafsir & Hadits</h3>
+      <ol>
+        <li>Ibnu Katsir, <em>Tafsir Al-Qur'an al-'Azhim</em>, Juz 7, Tafsir QS. Al-Mujadilah: 11.</li>
+        <li>Al-Qurthubi, <em>Al-Jami' li Ahkam Al-Qur'an</em>, Juz 17, pembahasan QS. Al-Mujadilah.</li>
+        <li>Imam Bukhari, <em>Shahih Bukhari</em>, Kitab Al-Majalis no. 6269 & Kitab Al-Libas no. 5789.</li>
+        <li>Imam Muslim, <em>Shahih Muslim</em>, Kitab Al-Salam no. 2177 & Kitab Al-Libas no. 2121.</li>
+        <li>Imam Abu Dawud, <em>Sunan Abu Dawud</em>, Kitab Al-Adab no. 4822.</li>
+        <li>Imam An-Nawawi, <em>Riyadhush Shalihin</em>, Bab Adab Duduk & Bab Larangan Duduk di Jalan.</li>
+        <li>Ibnu Hajar Al-Asqalani, <em>Fathul Bari</em>, Syarah Shahih Bukhari, Kitab Al-Majalis.</li>
+        <li>Muhammad bin Shalih Al-Utsaimin, <em>Syarh Riyadhus Shalihin</em>, Bab Adab dalam Majelis.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 4.2</div>
+    <h2 class="sec-title">Duduk yang Beradab</h2>
+    <div class="block">
+      <p>Islam mengajarkan berbagai jenis duduk yang beradab, masing-masing dengan konteks dan hikmahnya. Memahami jenis-jenis duduk ini penting agar seorang muslimah dapat duduk dengan sopan dan sesuai sunnah dalam berbagai situasi.</p>
+
+      <h3>4.2.1 Jenis-Jenis Duduk yang Beradab</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Jenis Duduk</th><th>Deskripsi</th><th>Konteks Penggunaan</th></tr>
+        <tr><td>1</td><td><strong>Duduk Iftirasy (الافتراش)</strong></td><td>Duduk di atas kaki kiri dengan menegakkan kaki kanan. Telapak kaki kanan menghadap kiblat (dalam shalat) atau ke depan (dalam majelis).</td><td>Tasyahhud awal dalam shalat, duduk dalam majelis ilmu, duduk sopan di hadapan orang yang lebih tua.</td></tr>
+        <tr><td>2</td><td><strong>Duduk Tawarruk (التورك)</strong></td><td>Kaki kiri dikeluarkan dari bawah kaki kanan, dan duduk di atas lantai/pantat. Kaki kanan ditegakkan.</td><td>Tasyahhud akhir dalam shalat, duduk yang sangat rendah hati.</td></tr>
+        <tr><td>3</td><td><strong>Duduk Sopan di Kursi</strong></td><td>Duduk tegak dengan punggung lurus, kaki rapat atau sedikit terbuka (selebar bahu untuk pria, rapat untuk wanita), tangan di atas pangkuan.</td><td>Duduk di kelas, di transportasi umum, di tempat umum.</td></tr>
+        <tr><td>4</td><td><strong>Duduk Bersila (dengan sopan)</strong></td><td>Duduk dengan kaki dilipat di depan, punggung lurus. Untuk wanita, kaki harus rapat dan tidak terbuka.</td><td>Duduk di lantai dalam majelis ilmu, di rumah, dalam pengajian.</td></tr>
+        <tr><td>5</td><td><strong>Duduk Berlutut (Julus)</strong></td><td>Duduk di atas kedua lutut dengan pantat di atas tumit.</td><td>Duduk dalam shalat antara dua sujud, duduk sopan di hadapan guru.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">4.2.2 Adab Duduk dalam Majelis</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab</th><th>Dalil / Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Mengucapkan Salam Sebelum Duduk</strong></td><td>Ucapkan salam kepada yang sudah duduk sebelum mengambil tempat. Ini adalah sunnah Rasulullah ﷺ.</td></tr>
+        <tr><td>2</td><td><strong>Meminta Izin Sebelum Duduk di Antara Dua Orang</strong></td><td>Tidak boleh duduk di antara dua orang tanpa izin keduanya. (HR. Abu Dawud no. 4822)</td></tr>
+        <tr><td>3</td><td><strong>Memberi Kelapangan kepada yang Datang</strong></td><td>Jika ada yang datang dan meminta ruang, geserlah dan beri tempat. (QS. Al-Mujadilah: 11)</td></tr>
+        <tr><td>4</td><td><strong>Tidak Menyuruh Orang Berdiri untuk Duduk di Tempatnya</strong></td><td>Tidak boleh menyuruh orang berdiri dari tempat duduknya, kemudian duduk di tempat tersebut. (HR. Muslim no. 2177)</td></tr>
+        <tr><td>5</td><td><strong>Duduk dengan Rendah Hati</strong></td><td>Duduk seperti duduknya seorang hamba yang rendah hati, tidak sombong atau angkuh.</td></tr>
+        <tr><td>6</td><td><strong>Tidak Duduk di Tempat Mulia Tanpa Izin</strong></td><td>Tidak duduk di tempat yang khusus untuk guru, orang tua, atau tamu kehormatan tanpa izin.</td></tr>
+        <tr><td>7</td><td><strong>Tidak Berbisik Berdua tanpa Orang Ketiga</strong></td><td>Tidak boleh dua orang berbisik tanpa orang ketiga, karena itu membuatnya sedih. (HR. Bukhari-Muslim)</td></tr>
+        <tr><td>8</td><td><strong>Tertib dan Tidak Berisik</strong></td><td>Duduk dengan tertib, tidak berisik, dan tidak mengganggu orang lain yang sedang belajar atau beribadah.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">4.2.3 Hikmah Duduk yang Beradab</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Hikmah</th><th>Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Mencerminkan Tawadhu'</strong></td><td>Duduk dengan rendah hati menunjukkan kerendahan hati dan kesopanan.</td></tr>
+        <tr><td>2</td><td><strong>Menjaga Aurat</strong></td><td>Duduk yang sopan (terutama bagi wanita) menjaga aurat dari pandangan orang lain.</td></tr>
+        <tr><td>3</td><td><strong>Menghormati Hak Orang Lain</strong></td><td>Tidak menghalangi jalan atau tempat duduk orang lain menunjukkan penghormatan terhadap hak mereka.</td></tr>
+        <tr><td>4</td><td><strong>Menciptakan Suasana Kondusif</strong></td><td>Duduk yang tertib dan sopan menciptakan suasana majelis yang kondusif untuk belajar dan berdiskusi.</td></tr>
+        <tr><td>5</td><td><strong>Mendapat Pahala</strong></td><td>Melaksanakan adab duduk sesuai sunnah adalah bentuk ketaatan yang bernilai pahala.</td></tr>
+      </table>
+
+      <div class="tips">
+        <strong>💡 Tips Praktis untuk Siswi SMP:</strong>
+        <ul>
+          <li>Saat duduk di kelas, <strong>duduk tegak dengan punggung lurus</strong>, kaki rapat (untuk wanita), dan tangan di atas meja atau pangkuan.</li>
+          <li>Saat duduk di lantai (pengajian), <strong>duduk bersila dengan sopan</strong> atau duduk iftirasy. Pastikan aurat tertutup rapat.</li>
+          <li>Saat masuk majelis, <strong>ucapkan salam</strong> sebelum duduk. Jika tempat penuh, minta izin dengan sopan.</li>
+          <li><strong>Jangan duduk di antara dua orang</strong> tanpa izin keduanya. Cari tempat kosong lain atau minta izin dengan sopan.</li>
+          <li>Ingatlah firman Allah: <em>"Berilah kelapangan di dalam majelis-majelis, niscaya Allah akan memberi kelapangan untukmu."</em> (QS. Al-Mujadilah: 11)</li>
+        </ul>
+      </div>
+
+      <div class="case">
+        <strong>📖 Studi Kasus 3: Aisyah yang Belajar Adab Duduk</strong>
+        <p>Setelah dinasihati ustadzah tentang adab duduk, Aisyah berubah. Saat duduk di kelas, ia duduk tegak dengan sopan, tidak menghalangi jalan teman-temannya. Saat masuk majelis ilmu, ia mengucapkan salam dan mencari tempat kosong tanpa memaksa duduk di antara dua orang. Teman-temannya memuji perubahan Aisyah yang kini lebih sopan dan beradab.</p>
+      </div>
+      <div class="lesson">
+        <strong>💡 Pembelajaran:</strong>
+        <p>Perubahan kecil dalam adab duduk dapat membawa dampak besar dalam kepribadian. Rasulullah ﷺ bersabda: <em>"Sesungguhnya Allah mencintai orang yang jika melakukan suatu pekerjaan, dilakukan dengan itqan (tepat, terarah, jelas dan tuntas)."</em> (HR. Thabrani). Adab duduk yang benar adalah bagian dari itqan dalam berakhlak.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 4.3</div>
+    <h2 class="sec-title">Duduk yang Tidak Beradab</h2>
+    <div class="block">
+      <p>Selain mengajarkan duduk yang beradab, Islam juga melarang berbagai jenis duduk yang tidak beradab. Memahami larangan-larangan ini penting agar seorang muslimah dapat menghindari perbuatan yang dapat mengurangi kemuliaan akhlaknya.</p>
+
+      <h3>4.3.1 Jenis-Jenis Duduk yang Tidak Beradab</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Jenis Duduk</th><th>Deskripsi</th><th>Hukum & Dalil</th></tr>
+        <tr><td>1</td><td><strong>Duduk di Antara Dua Orang Tanpa Izin</strong></td><td>Memaksa duduk di antara dua orang yang sudah duduk tanpa meminta izin keduanya.</td><td>Haram. HR. Abu Dawud no. 4822: <em>"Tidak halal bagi seseorang duduk di antara dua orang kecuali dengan izin keduanya."</em></td></tr>
+        <tr><td>2</td><td><strong>Duduk di Jalan (Tempat Lalu Lalang)</strong></td><td>Duduk di jalan raya, trotoar sempit, atau tempat yang menghalangi lalu lintas orang lain.</td><td>Haram (jika menghalangi). HR. Bukhari-Muslim: Larangan duduk di jalan tanpa menunaikan hak jalan.</td></tr>
+        <tr><td>3</td><td><strong>Duduk dengan Sombong/Angkuh</strong></td><td>Duduk dengan gaya sombong, menyombongkan diri, atau merendahkan orang lain yang duduk bersama.</td><td>Haram. QS. Al-Isra: 37 & Hadits tentang laki-laki yang sombong dengan pakaiannya (HR. Bukhari-Muslim).</td></tr>
+        <tr><td>4</td><td><strong>Duduk yang Membuka Aurat</strong></td><td>Duduk dengan posisi yang membuka aurat, terutama bagi wanita (kaki terbuka, rok naik, dll).</td><td>Haram. QS. An-Nur: 31 & QS. Al-Ahzab: 59 tentang kewajiban menutup aurat.</td></tr>
+        <tr><td>5</td><td><strong>Duduk di Tempat Mulia Tanpa Izin</strong></td><td>Duduk di tempat yang khusus untuk guru, orang tua, atau tamu kehormatan tanpa izin.</td><td>Makruh/Haram. Tidak sopan dan tidak menghormati hak orang lain.</td></tr>
+        <tr><td>6</td><td><strong>Menyuruh Orang Berdiri untuk Duduk di Tempatnya</strong></td><td>Menyuruh orang lain berdiri dari tempat duduknya, kemudian duduk di tempat tersebut.</td><td>Haram. HR. Muslim no. 2177.</td></tr>
+        <tr><td>7</td><td><strong>Duduk Berbisik Berdua tanpa Orang Ketiga</strong></td><td>Dua orang berbisik-bisik tanpa melibatkan orang ketiga yang duduk bersama mereka.</td><td>Makruh/Haram. HR. Bukhari-Muslim: <em>"Tidak boleh dua orang berbisik tanpa orang ketiga, karena itu membuatnya sedih."</em></td></tr>
+        <tr><td>8</td><td><strong>Duduk dengan Kaki Terentang Menghalangi Jalan</strong></td><td>Duduk dengan kaki terentang ke depan sehingga menghalangi jalan orang lain yang ingin lewat.</td><td>Makruh/Haram. Tidak sopan dan tidak menghormati hak orang lain.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">4.3.2 Bahaya Duduk yang Tidak Beradab</h3>
+      <div class="warn">
+        <strong>⚠️ Dampak Negatif Duduk yang Tidak Beradab:</strong>
+        <ul style="margin-left:20px;margin-top:8px">
+          <li><strong>Mengurangi kemuliaan akhlak:</strong> Duduk yang tidak sopan mencerminkan kepribadian yang tidak mulia.</li>
+          <li><strong>Mengganggu orang lain:</strong> Duduk yang menghalangi jalan atau tempat duduk orang lain dapat mengganggu kenyamanan mereka.</li>
+          <li><strong>Menimbulkan fitnah:</strong> Duduk yang membuka aurat dapat menimbulkan fitnah dan godaan bagi orang lain.</li>
+          <li><strong>Mendapat dosa:</strong> Melaksanakan larangan Rasulullah ﷺ adalah bentuk maksiat yang bernilai dosa.</li>
+          <li><strong>Dibenci dalam masyarakat:</strong> Orang yang tidak beradab dalam duduk akan dibenci dan tidak dihormati dalam masyarakat.</li>
+        </ul>
+      </div>
+
+      <h3 style="margin-top:20px">4.3.3 Kesalahan yang Sering Terjadi</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Kesalahan</th><th>Solusi</th></tr>
+        <tr><td>1</td><td><strong>Duduk di kelas dengan kaki terentang</strong></td><td>Duduk dengan kaki rapat (untuk wanita) atau selebar bahu (untuk pria), tidak menghalangi jalan.</td></tr>
+        <tr><td>2</td><td><strong>Duduk di meja guru ketika guru belum masuk</strong></td><td>Tidak duduk di tempat guru. Duduk di tempat sendiri dengan sopan.</td></tr>
+        <tr><td>3</td><td><strong>Memaksa duduk di antara dua orang</strong></td><td>Cari tempat kosong lain atau minta izin dengan sopan: <em>"Permisi, bolehkah saya duduk di sini?"</em></td></tr>
+        <tr><td>4</td><td><strong>Duduk di trotoar sempit</strong></td><td>Duduk di tempat yang tidak menghalangi lalu lintas orang lain.</td></tr>
+        <tr><td>5</td><td><strong>Duduk dengan aurat terbuka</strong></td><td>Pastikan aurat tertutup rapat saat duduk, terutama saat duduk di lantai atau di tempat umum.</td></tr>
+        <tr><td>6</td><td><strong>Duduk berbisik berdua tanpa orang ketiga</strong></td><td>Jika ingin berbisik, lakukan di tempat yang tidak ada orang lain, atau libatkan orang ketiga.</td></tr>
+      </table>
+
+      <div class="tips">
+        <strong>💡 Tips Menghindari Duduk yang Tidak Beradab:</strong>
+        <ul>
+          <li><strong>Periksa posisi duduk:</strong> Sebelum duduk, periksa apakah posisi tersebut sopan dan tidak mengganggu orang lain.</li>
+          <li><strong>Periksa aurat:</strong> Pastikan aurat tertutup rapat saat duduk, terutama saat duduk di lantai atau di tempat umum.</li>
+          <li><strong>Minta izin:</strong> Jika ingin duduk di antara dua orang atau di tempat yang khusus, minta izin dengan sopan.</li>
+          <li><strong>Hindari kesombongan:</strong> Duduk dengan rendah hati, tidak sombong atau angkuh.</li>
+          <li><strong>Ingatlah hadits:</strong> <em>"Barangsiapa yang beriman kepada Allah dan hari akhir, hendaklah ia memuliakan teman duduknya."</em> (HR. Ahmad)</li>
+        </ul>
+      </div>
+
+      <div class="case">
+        <strong>📖 Studi Kasus 4: Fatimah yang Belajar dari Kesalahan</strong>
+        <p>Fatimah terbiasa duduk di kelas dengan kaki terentang, menghalangi jalan teman-temannya. Suatu hari, seorang teman tersandung kaki Fatimah dan jatuh. Fatimah merasa bersalah dan meminta maaf. Ia berjanji untuk tidak mengulangi kesalahan tersebut dan mulai duduk dengan sopan.</p>
+      </div>
+      <div class="lesson">
+        <strong>💡 Pembelajaran:</strong>
+        <p>Kesalahan adalah bagian dari proses belajar. Yang penting adalah menyadari kesalahan, meminta maaf, dan berusaha untuk tidak mengulanginya. Rasulullah ﷺ bersabda: <em>"Setiap anak Adam pasti berbuat salah, dan sebaik-baik orang yang berbuat salah adalah yang bertaubat."</em> (HR. Tirmidzi no. 2499)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 4.4</div>
+    <h2 class="sec-title">Perbandingan: Adab Islami vs Kebiasaan Modern</h2>
+    <div class="block">
+      <p>Berikut perbandingan antara adab duduk menurut Islam dengan kebiasaan yang sering terjadi di masyarakat modern. Tabel ini membantu siswi memahami mana yang sesuai syariat dan mana yang perlu diluruskan.</p>
+      <table>
+        <tr><th>Aspek</th><th>Adab Islami</th><th>Kebiasaan Modern (Sering Keliru)</th></tr>
+        <tr><td><strong>Duduk di kelas</strong></td><td>Duduk tegak, kaki rapat (wanita), tidak menghalangi jalan</td><td>Duduk dengan kaki terentang, menghalangi jalan teman</td></tr>
+        <tr><td><strong>Duduk di majelis ilmu</strong></td><td>Ucapkan salam, minta izin, duduk dengan sopan</td><td>Langsung duduk tanpa salam, memaksa duduk di antara dua orang</td></tr>
+        <tr><td><strong>Duduk di transportasi umum</strong></td><td>Duduk sopan, beri tempat untuk yang lebih butuh (lansia, hamil)</td><td>Duduk dengan kaki terbuka, tidak peduli orang lain</td></tr>
+        <tr><td><strong>Duduk di tempat umum</strong></td><td>Tidak duduk di jalan, tidak menghalangi lalu lintas</td><td>Duduk di trotoar sempit, menghalangi jalan orang lain</td></tr>
+        <tr><td><strong>Duduk dengan lawan jenis</strong></td><td>Menjaga jarak, tidak berduaan, tidak berbisik</td><td>Duduk berdekatan, berbisik-bisik, tidak menjaga jarak</td></tr>
+        <tr><td><strong>Duduk di hadapan orang yang lebih tua</strong></td><td>Duduk dengan rendah hati, tidak sombong</td><td>Duduk dengan gaya sombong, tidak menghormati</td></tr>
+        <tr><td><strong>Duduk di lantai (pengajian)</strong></td><td>Duduk bersila sopan atau iftirasy, aurat tertutup rapat</td><td>Duduk dengan aurat terbuka, kaki terbuka</td></tr>
+      </table>
+      <p>Dari tabel di atas, jelas bahwa Islam mengajarkan adab duduk yang <em>komprehensif</em> — bukan hanya soal sopan santun, tetapi juga penghormatan terhadap hak orang lain dan penjagaan aurat.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 4.5</div>
+    <h2 class="sec-title">Kisah Teladan: Rasulullah ﷺ dan Para Shahabat</h2>
+    <div class="block">
+      <h3>🌸 Kisah 1: Rasulullah ﷺ yang Rendah Hati dalam Duduk</h3>
+      <p>Anas bin Malik radhiyallahu 'anhu meriwayatkan:</p>
+      <div class="arabic">كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا جَلَسَ كَجَلْسَةِ الْعَبْدِ</div>
+      <div class="translation">"Rasulullah ﷺ apabila duduk, beliau duduk seperti duduknya seorang hamba (yang rendah hati)."</div>
+      <div class="source">HR. Al-Baihaqi dalam Syu'abul Iman — Hasan</div>
+      <p>Rasulullah ﷺ adalah teladan sempurna dalam adab duduk. Beliau tidak duduk dengan sombong, tidak menyuruh orang berdiri dari tempat duduknya, dan selalu memberi kelapangan kepada yang datang. Beliau juga tidak duduk di tempat yang mulia kecuali dengan izin.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 2: Abu Bakar Ash-Shiddiq yang Memberi Kelapangan</h3>
+      <p>Diceritakan bahwa Abu Bakar Ash-Shiddiq radhiyallahu 'anhu, meskipun beliau adalah khalifah dan shahabat terdekat Rasulullah ﷺ, selalu memberi kelapangan kepada orang yang datang ke majelis. Jika ada yang meminta tempat duduk, beliau segera menggeser dan memberi tempat dengan senang hati.</p>
+      <p>Kisah ini menunjukkan bahwa meskipun seseorang memiliki kedudukan tinggi, ia tetap harus menjaga adab duduk dan menghormati hak orang lain.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 3: Umar bin Khattab yang Menegur yang Duduk di Jalan</h3>
+      <p>Umar bin Khattab radhiyallahu 'anhu pernah melihat sekelompok orang duduk di jalan. Umar menegur mereka dan mengingatkan tentang hak-hak jalan yang harus ditunaikan jika mereka enggan meninggalkan jalan. Umar berkata: <em>"Jika kalian enggan meninggalkan jalan, maka tunaikanlah hak jalan tersebut: menundukkan pandangan, tidak mengganggu, menjawab salam, amar ma'ruf nahi munkar."</em></p>
+      <p>Kisah ini menunjukkan bahwa para shahabat sangat serius dalam melaksanakan adab duduk dan tidak duduk di tempat yang mengganggu orang lain.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 4: Aisyah radhiyallahu 'anha yang Sopan dalam Duduk</h3>
+      <p>Aisyah radhiyallahu 'anha, istri Rasulullah ﷺ yang dikenal sangat menjaga adab, selalu duduk dengan sopan dan rendah hati. Beliau tidak pernah duduk dengan sombong atau angkuh, dan selalu menghormati hak orang lain dalam majelis. Beliau juga sangat menjaga auratnya saat duduk, terutama di hadapan orang yang bukan mahram.</p>
+      <p>Rasulullah ﷺ bersabda: <em>"Aisyah adalah wanita yang paling aku cintai."</em> (HR. Bukhari-Muslim) — salah satu alasannya adalah karena akhlaknya yang mulia dan adabnya yang sempurna.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 4.6</div>
+    <h2 class="sec-title">Implementasi dalam Kehidupan Siswi SMP IT</h2>
+    <div class="block">
+      <p>Berikut contoh konkret penerapan adab duduk (beradab dan tidak beradab) dalam keseharian siswi SMP IT ABI Center:</p>
+
+      <table>
+        <tr><th style="width:180px">Situasi</th><th>Adab yang Diterapkan</th><th>Dalil</th></tr>
+        <tr><td><strong>Duduk di kelas</strong></td><td>Duduk tegak dengan punggung lurus, kaki rapat (untuk wanita), tangan di atas meja, tidak menghalangi jalan teman.</td><td>Hadits tentang duduk seperti hamba yang rendah hati</td></tr>
+        <tr><td><strong>Duduk di majelis ilmu</strong></td><td>Ucapkan salam sebelum duduk, cari tempat kosong, tidak memaksa duduk di antara dua orang, beri kelapangan kepada yang datang.</td><td>QS. Al-Mujadilah: 11; HR. Muslim no. 2177</td></tr>
+        <tr><td><strong>Duduk di transportasi umum</strong></td><td>Duduk sopan, beri tempat untuk lansia/hamil/ibu dengan anak kecil, tidak duduk dengan kaki terbuka.</td><td>Prinsip menghormati hak orang lain</td></tr>
+        <tr><td><strong>Duduk di tempat umum</strong></td><td>Tidak duduk di jalan/trotoar sempit, tidak menghalangi lalu lintas, duduk di tempat yang tidak mengganggu orang lain.</td><td>HR. Bukhari-Muslim tentang larangan duduk di jalan</td></tr>
+        <tr><td><strong>Duduk di lantai (pengajian)</strong></td><td>Duduk bersila sopan atau iftirasy, aurat tertutup rapat, kaki tidak terbuka.</td><td>QS. An-Nur: 31; QS. Al-Ahzab: 59</td></tr>
+        <tr><td><strong>Duduk di hadapan guru/orang tua</strong></td><td>Duduk dengan rendah hati, tidak sombong, tidak duduk di tempat guru/orang tua tanpa izin.</td><td>Hadits tentang tawadhu' dan birrul walidain</td></tr>
+        <tr><td><strong>Duduk dengan teman</strong></td><td>Tidak berbisik berdua tanpa orang ketiga, tidak mengucilkan teman yang duduk bersama.</td><td>HR. Bukhari-Muslim tentang larangan berbisik berdua</td></tr>
+        <tr><td><strong>Duduk di rumah</strong></td><td>Duduk sopan di hadapan orang tua, tidak duduk di meja makan sebelum orang tua duduk, tidak duduk dengan kaki terentang di ruang tamu.</td><td>Adab birrul walidain dan sopan santun</td></tr>
+      </table>
+
+      <div class="tips">
+        <strong>💡 Tantangan 7 Hari Adab Duduk:</strong>
+        <ol style="margin-left:20px;margin-top:8px">
+          <li><strong>Hari 1:</strong> Duduk tegak dengan sopan di kelas, kaki rapat (untuk wanita), tidak menghalangi jalan.</li>
+          <li><strong>Hari 2:</strong> Ucapkan salam sebelum duduk di majelis ilmu, cari tempat kosong tanpa memaksa.</li>
+          <li><strong>Hari 3:</strong> Beri kelapangan kepada yang datang di majelis, geser dengan senang hati.</li>
+          <li><strong>Hari 4:</strong> Tidak duduk di jalan/trotoar sempit, cari tempat yang tidak mengganggu orang lain.</li>
+          <li><strong>Hari 5:</strong> Periksa aurat saat duduk di lantai, pastikan tertutup rapat.</li>
+          <li><strong>Hari 6:</strong> Tidak berbisik berdua tanpa orang ketiga, libatkan teman yang duduk bersama.</li>
+          <li><strong>Hari 7:</strong> Evaluasi diri: adab duduk mana yang sudah konsisten, mana yang perlu diperbaiki?</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Kesimpulan</div>
+    <h2 class="sec-title">Rangkuman Pertemuan 4</h2>
+    <div class="block">
+      <p>Pertemuan keempat ini membahas perbedaan antara <strong>duduk yang beradab dan tidak beradab</strong> dengan landasan dalil yang kuat dari Al-Qur'an dan As-Sunnah:</p>
+      <ul style="margin-left:22px">
+        <li><strong>Duduk yang beradab</strong> meliputi: duduk iftirasy, tawarruk, duduk sopan di kursi, duduk bersila dengan sopan, dan duduk berlutut. Adab duduk dalam majelis: mengucapkan salam, meminta izin sebelum duduk di antara dua orang, memberi kelapangan kepada yang datang, tidak menyuruh orang berdiri untuk duduk di tempatnya, duduk dengan rendah hati, tidak duduk di tempat mulia tanpa izin, tidak berbisik berdua tanpa orang ketiga, dan tertib tidak berisik.</li>
+        <li><strong>Duduk yang tidak beradab</strong> meliputi: duduk di antara dua orang tanpa izin, duduk di jalan (tempat lalu lalang), duduk dengan sombong/angkuh, duduk yang membuka aurat, duduk di tempat mulia tanpa izin, menyuruh orang berdiri untuk duduk di tempatnya, duduk berbisik berdua tanpa orang ketiga, dan duduk dengan kaki terentang menghalangi jalan.</li>
+        <li><strong>Dalil utama:</strong> QS. Al-Mujadilah: 11 (memberi kelapangan dalam majelis), QS. Al-Isra: 37 (larangan sombong), HR. Bukhari-Muslim no. 2177 (larangan menyuruh orang berdiri), HR. Abu Dawud no. 4822 (larangan duduk di antara dua orang tanpa izin), HR. Bukhari-Muslim (larangan duduk di jalan).</li>
+        <li><strong>Hikmah:</strong> Duduk yang beradab mencerminkan tawadhu', menjaga aurat, menghormati hak orang lain, menciptakan suasana kondusif, dan mendapat pahala. Duduk yang tidak beradab mengurangi kemuliaan akhlak, mengganggu orang lain, menimbulkan fitnah, mendapat dosa, dan dibenci dalam masyarakat.</li>
+      </ul>
+      <p>Dengan membiasakan adab duduk yang benar sejak usia SMP, insyaAllah siswi akan tumbuh menjadi muslimah yang berakhlak mulia, sopan, dan dihormati di mana pun ia berada.</p>
+    </div>
+
+    <div class="refs">
+      <h3>📚 Daftar Pustaka</h3>
+      <ol>
+        <li>Al-Qur'anul Karim — QS. Al-Mujadilah [58]: 11; QS. Al-Isra [17]: 37; QS. An-Nur [24]: 31; QS. Al-Ahzab [33]: 59.</li>
+        <li>Imam Bukhari, <em>Shahih Bukhari</em>, Kitab Al-Majalis no. 6269 & Kitab Al-Libas no. 5789.</li>
+        <li>Imam Muslim, <em>Shahih Muslim</em>, Kitab Al-Salam no. 2177 & Kitab Al-Libas no. 2121.</li>
+        <li>Imam Abu Dawud, <em>Sunan Abu Dawud</em>, Kitab Al-Adab no. 4822.</li>
+        <li>Imam An-Nawawi, <em>Riyadhush Shalihin</em>, Bab Adab Duduk & Bab Larangan Duduk di Jalan.</li>
+        <li>Ibnu Hajar Al-Asqalani, <em>Fathul Bari</em>, Syarah Shahih Bukhari, Kitab Al-Majalis.</li>
+        <li>Ibnu Katsir, <em>Tafsir Al-Qur'an al-'Azhim</em>, Juz 7, Tafsir QS. Al-Mujadilah: 11.</li>
+        <li>Muhammad bin Shalih Al-Utsaimin, <em>Syarh Riyadhus Shalihin</em>, Bab Adab dalam Majelis.</li>
+        <li>Suci Rahmawati, <em>Akhlak Lil Banat Juz 3</em>, ABI Center Press, 2026.</li>
+      </ol>
+    </div>
+
+    <div class="nav-bottom">
+      <a href="index.html">← Kembali ke Daftar Bab</a>
+      <a href="#top">↑ Ke Atas</a>
+      <a href="5.html">Pertemuan 5: Adab Duduk dalam Majelis →</a>
+    </div>
+  </div>
+</section>
+
+<section id="ujian" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="quiz">
+      <h2>📋 Uji Formatif Pertemuan 4: Duduk Beradab dan Tidak Beradab</h2>
+      <div class="sub">📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>📚 Materi: Jenis duduk beradab (iftirasy, tawarruk), larangan duduk tidak beradab, QS. Al-Mujadilah: 11, hadits shahih, kisah teladan, implementasi sehari-hari</div>
+
+      <div class="warn-form">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+      <h3 style="margin-bottom:14px">📋 Data Peserta Ujian</h3>
+      <div class="form-row">
+        <div><label>* Nama Lengkap</label><input type="text" name="Nama_Lengkap" id="nama" required></div>
+        <div><label>* NIS / Nomor Induk Siswa</label><input type="text" name="NIS" id="nis" required></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Kelas</label>
+          <select name="Kelas" id="kelas" required>
+            <option value="">-- Pilih Kelas --</option>
+            <option>VII-A</option><option>VII-B</option><option>VII-C</option>
+            <option>VIII-A</option><option>VIII-B</option><option>VIII-C</option>
+            <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+          </select>
+        </div>
+        <div><label>* Semester</label>
+          <select name="Semester" id="semester" required>
+            <option value="">-- Pilih Semester --</option>
+            <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div><label>* Nama Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+        <div><label>* Nama Guru / Ustadzah Pengampu</label><input type="text" name="Guru" value="Suci Rahmawati" readonly></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Tanggal Ujian</label><input type="date" name="Tanggal_Ujian" id="tgl" required></div>
+        <div><label>Email (opsional)</label><input type="email" name="Email" id="email"></div>
+      </div>
+
+      <h3 style="margin:22px 0 14px">📋 Bagian A – Pilihan Ganda</h3>
+      <div class="warn-form" id="warn-pg">⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!</div>
+
+      <div class="q-block">
+        <div class="q-title">1. Ayat yang memerintahkan memberi kelapangan dalam majelis adalah...</div>
+        <label><input type="radio" name="pg1" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg1" value="b"> b. QS. Al-Mujadilah: 11</label>
+        <label><input type="radio" name="pg1" value="c"> c. QS. An-Nur: 31</label>
+        <label><input type="radio" name="pg1" value="d"> d. QS. Al-Isra: 37</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">2. Duduk iftirasy adalah...</div>
+        <label><input type="radio" name="pg2" value="a"> a. Duduk dengan kaki terbuka lebar</label>
+        <label><input type="radio" name="pg2" value="b"> b. Duduk di atas kaki kiri dengan menegakkan kaki kanan</label>
+        <label><input type="radio" name="pg2" value="c"> c. Duduk bersila dengan kaki terbuka</label>
+        <label><input type="radio" name="pg2" value="d"> d. Duduk dengan kaki terentang ke depan</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">3. Hadits yang melarang duduk di antara dua orang tanpa izin diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg3" value="a"> a. HR. Bukhari no. 6269</label>
+        <label><input type="radio" name="pg3" value="b"> b. HR. Muslim no. 2177</label>
+        <label><input type="radio" name="pg3" value="c"> c. HR. Abu Dawud no. 4822</label>
+        <label><input type="radio" name="pg3" value="d"> d. HR. Tirmidzi no. 1920</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">4. Larangan duduk di jalan (tempat lalu lalang) diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg4" value="a"> a. HR. Bukhari-Muslim</label>
+        <label><input type="radio" name="pg4" value="b"> b. HR. Abu Dawud</label>
+        <label><input type="radio" name="pg4" value="c"> c. HR. Tirmidzi</label>
+        <label><input type="radio" name="pg4" value="d"> d. HR. Ibnu Majah</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">5. Duduk tawarruk digunakan untuk...</div>
+        <label><input type="radio" name="pg5" value="a"> a. Duduk di kelas</label>
+        <label><input type="radio" name="pg5" value="b"> b. Tasyahhud akhir dalam shalat</label>
+        <label><input type="radio" name="pg5" value="c"> c. Duduk di transportasi umum</label>
+        <label><input type="radio" name="pg5" value="d"> d. Duduk di tempat umum</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">6. Adab duduk dalam majelis yang benar adalah...</div>
+        <label><input type="radio" name="pg6" value="a"> a. Langsung duduk tanpa salam</label>
+        <label><input type="radio" name="pg6" value="b"> b. Ucapkan salam, minta izin, cari tempat kosong</label>
+        <label><input type="radio" name="pg6" value="c"> c. Memaksa duduk di antara dua orang</label>
+        <label><input type="radio" name="pg6" value="d"> d. Menyuruh orang berdiri untuk duduk di tempatnya</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">7. Larangan duduk dengan sombong/angkuh berdasarkan...</div>
+        <label><input type="radio" name="pg7" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg7" value="b"> b. QS. Al-Isra: 37</label>
+        <label><input type="radio" name="pg7" value="c"> c. QS. An-Nur: 31</label>
+        <label><input type="radio" name="pg7" value="d"> d. QS. Al-Mujadilah: 11</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">8. Duduk yang membuka aurat hukumnya...</div>
+        <label><input type="radio" name="pg8" value="a"> a. Boleh</label>
+        <label><input type="radio" name="pg8" value="b"> b. Makruh</label>
+        <label><input type="radio" name="pg8" value="c"> c. Haram</label>
+        <label><input type="radio" name="pg8" value="d"> d. Sunnah</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">9. Shahabat yang dikenal memberi kelapangan dalam majelis adalah...</div>
+        <label><input type="radio" name="pg9" value="a"> a. Umar bin Khattab</label>
+        <label><input type="radio" name="pg9" value="b"> b. Abu Bakar Ash-Shiddiq</label>
+        <label><input type="radio" name="pg9" value="c"> c. Utsman bin Affan</label>
+        <label><input type="radio" name="pg9" value="d"> d. Ali bin Abi Thalib</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">10. Hikmah duduk yang beradab adalah...</div>
+        <label><input type="radio" name="pg10" value="a"> a. Agar terlihat keren</label>
+        <label><input type="radio" name="pg10" value="b"> b. Mencerminkan tawadhu', menjaga aurat, menghormati hak orang lain</label>
+        <label><input type="radio" name="pg10" value="c"> c. Agar tidak capek</label>
+        <label><input type="radio" name="pg10" value="d"> d. Agar terlihat santai</label>
+      </div>
+
+      <h3 style="margin:22px 0 14px">✍️ Bagian B – Essay</h3>
+      <div class="warn-form" id="warn-essay">⚠️ Mohon isi semua 5 soal essay!</div>
+
+      <div class="q-block">
+        <div class="q-title">1. Jelaskan perbedaan antara duduk iftirasy dan tawarruk! Dalam konteks apa masing-masing duduk tersebut digunakan?</div>
+        <textarea name="Essay_1" id="essay1" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">2. Bandingkan adab duduk dalam majelis menurut Islam dengan kebiasaan modern! Apa dampak dari perbedaan tersebut?</div>
+        <textarea name="Essay_2" id="essay2" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">3. Analisis Studi Kasus 1 (Aisyah yang duduk tidak sopan di kelas)! Identifikasi kesalahan yang dilakukan, dalil yang dilanggar, dan solusi praktis agar tidak terulang!</div>
+        <textarea name="Essay_3" id="essay3" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">4. Jelaskan bahaya duduk yang tidak beradab berdasarkan dalil-dalil yang telah dipelajari! Bagaimana dampak negatifnya terhadap akhlak dan hubungan sosial?</div>
+        <textarea name="Essay_4" id="essay4" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">5. Rancang "Tantangan 7 Hari Adab Duduk" versi Anda sendiri! Jelaskan target harian (duduk beradab dan menghindari duduk tidak beradab), cara mengukur keberhasilan, dan doa yang dibaca setiap hari!</div>
+        <textarea name="Essay_5" id="essay5" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="result-box" id="hasil">
+        📊 Hasil Uji Formatif: Bagian A (PG): <span id="skor-pg">0</span>/100 | Bagian B (Essay): <span id="skor-essay">Dinilai Guru</span>/100
+      </div>
+
+      <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px">
+        <button type="button" class="btn-submit" onclick="hitungDanKirim()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn-sec" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn-sec" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn-sec" onclick="resetForm()">🔄 MULAI ULANG</button>
+      </div>
+
+      <form id="formSubmit" action="https://formsubmit.co/Rsuci1620@gmail.com" method="POST" style="display:none">
+        <input type="hidden" name="_subject" value="📝 Uji Formatif Pertemuan 4 — Akhlak Lil Banat Juz 3">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="">
+        <input type="text" name="_honey" style="display:none">
+
+        <input type="hidden" name="Nama_Lengkap" id="f_nama">
+        <input type="hidden" name="NIS" id="f_nis">
+        <input type="hidden" name="Kelas" id="f_kelas">
+        <input type="hidden" name="Semester" id="f_semester">
+        <input type="hidden" name="Sekolah" id="f_sekolah">
+        <input type="hidden" name="Guru_Pengampu" id="f_guru">
+        <input type="hidden" name="Tanggal_Ujian" id="f_tgl">
+        <input type="hidden" name="Email_Siswa" id="f_email">
+
+        <input type="hidden" name="PG_1" id="f_pg1">
+        <input type="hidden" name="PG_2" id="f_pg2">
+        <input type="hidden" name="PG_3" id="f_pg3">
+        <input type="hidden" name="PG_4" id="f_pg4">
+        <input type="hidden" name="PG_5" id="f_pg5">
+        <input type="hidden" name="PG_6" id="f_pg6">
+        <input type="hidden" name="PG_7" id="f_pg7">
+        <input type="hidden" name="PG_8" id="f_pg8">
+        <input type="hidden" name="PG_9" id="f_pg9">
+        <input type="hidden" name="PG_10" id="f_pg10">
+
+        <input type="hidden" name="Essay_1" id="f_essay1">
+        <input type="hidden" name="Essay_2" id="f_essay2">
+        <input type="hidden" name="Essay_3" id="f_essay3">
+        <input type="hidden" name="Essay_4" id="f_essay4">
+        <input type="hidden" name="Essay_5" id="f_essay5">
+
+        <input type="hidden" name="Skor_Pilihan_Ganda" id="f_skor_pg">
+        <input type="hidden" name="Skor_Essay" value="Dinilai Manual oleh Guru">
+        <input type="hidden" name="Mata_Pelajaran" value="Akhlak Lil Banat Juz 3">
+        <input type="hidden" name="Pertemuan" value="4 — Duduk Beradab dan Tidak Beradab">
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer style="background:var(--green-dark);color:#b9d6cd;text-align:center;padding:24px;font-size:.85rem">
+  <div>© 2026 Suci Rahmawati — SMP IT ABI Center &nbsp;|&nbsp; 📧 <a href="mailto:Rsuci1620@gmail.com" style="color:#cfe6df">Rsuci1620@gmail.com</a></div>
+  <div style="font-style:italic;color:var(--gold);margin-top:8px">"Hiasilah dirimu dengan akhlak, sebelum hiasan yang lain."</div>
+</footer>
+
+<script>
+  const KUNCI = {pg1:'b', pg2:'b', pg3:'c', pg4:'a', pg5:'b', pg6:'b', pg7:'b', pg8:'c', pg9:'b', pg10:'b'};
+
+  function hitungSkorPG(){
+    let skor = 0;
+    for(let i=1;i<=10;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      if(el && el.value === KUNCI[`pg${i}`]) skor += 10;
+    }
+    return skor;
+  }
+
+  function validasiForm(){
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const semester = document.getElementById('semester').value;
+    const tgl = document.getElementById('tgl').value;
+
+    if(!nama || !nis || !kelas || !semester || !tgl){
+      alert('⚠️ Mohon lengkapi data peserta ujian terlebih dahulu!');
+      return false;
+    }
+
+    for(let i=1;i<=10;i++){
+      if(!document.querySelector(`input[name="pg${i}"]:checked`)){
+        alert(`⚠️ Soal PG nomor ${i} belum dijawab!`);
+        return false;
+      }
+    }
+
+    for(let i=1;i<=5;i++){
+      if(document.getElementById(`essay${i}`).value.trim().length < 20){
+        alert(`⚠️ Essay nomor ${i} belum diisi dengan lengkap (minimal 20 karakter)!`);
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hitungDanKirim(){
+    if(!validasiForm()) return;
+
+    const skorPG = hitungSkorPG();
+    document.getElementById('skor-pg').textContent = skorPG;
+
+    document.getElementById('f_nama').value = document.getElementById('nama').value;
+    document.getElementById('f_nis').value = document.getElementById('nis').value;
+    document.getElementById('f_kelas').value = document.getElementById('kelas').value;
+    document.getElementById('f_semester').value = document.getElementById('semester').value;
+    document.getElementById('f_sekolah').value = 'SMP IT ABI Center';
+    document.getElementById('f_guru').value = 'Suci Rahmawati';
+    document.getElementById('f_tgl').value = document.getElementById('tgl').value;
+    document.getElementById('f_email').value = document.getElementById('email').value;
+
+    for(let i=1;i<=10;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      document.getElementById(`f_pg${i}`).value = el ? el.value.toUpperCase() : '';
+    }
+    for(let i=1;i<=5;i++){
+      document.getElementById(`f_essay${i}`).value = document.getElementById(`essay${i}`).value;
+    }
+    document.getElementById('f_skor_pg').value = skorPG + '/100';
+
+    alert(`✅ Jawaban berhasil dikirim!\n\n📊 Skor Pilihan Ganda Anda: ${skorPG}/100\n📝 Essay akan dinilai manual oleh Ustadzah Suci Rahmawati.\n\n📧 Hasil telah dikirim ke email guru.`);
+
+    document.getElementById('formSubmit').submit();
+  }
+
+  function unduhPDF(){
+    alert('📥 Fitur unduh PDF akan segera tersedia.\nSilakan screenshot halaman ini atau gunakan Ctrl+P untuk mencetak.');
+    window.print();
+  }
+
+  function unduhSkor(){
+    const skor = document.getElementById('skor-pg').textContent;
+    const nama = document.getElementById('nama').value || 'Siswa';
+    const data = `HASIL UJI FORMATIF — AKHLAK LIL BANAT JUZ 3\nPertemuan 4: Duduk Beradab dan Tidak Beradab\n\nNama: ${nama}\nSkor Pilihan Ganda: ${skor}/100\nSkor Essay: Dinilai Guru\n\nTanggal: ${new Date().toLocaleDateString('id-ID')}`;
+    const blob = new Blob([data], {type:'text/plain'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor_Ujian_Pertemuan4_${nama.replace(/\s+/g,'_')}.txt`;
+    a.click();
+  }
+
+  function resetForm(){
+    if(confirm('🔄 Yakin ingin mengulang ujian? Semua jawaban akan dihapus.')){
+      document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+      document.querySelectorAll('textarea').forEach(t => t.value = '');
+      document.getElementById('skor-pg').textContent = '0';
+      window.scrollTo({top:0, behavior:'smooth'});
+    }
+  }
+
+  document.getElementById('tgl').valueAsDate = new Date();
+</script>
+
+</body>
+</html>

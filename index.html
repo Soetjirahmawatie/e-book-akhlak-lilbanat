@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akhlak Lil Banat Juz 3 — Suci Rahmawati | SMP IT ABI Center</title>
+
+<!--
+  ============================================================
+  PANDUAN CEPAT (untuk pemilik halaman)
+  1. COVER BUKU   : simpan gambar dengan nama  cover-buku.png
+  2. FOTO PENULIS : simpan gambar dengan nama  photo-penulis.jpg
+     -> Letakkan di folder yang sama dengan file index.html ini.
+     -> Nama file sudah dipanggil otomatis oleh script variabel
+        GAMBAR di bagian bawah file. Ganti filenya saja, tanpa
+        perlu menyentuh kode HTML.
+  3. FORM RESpon  : tombol "Respon Pembaca" mengarah ke
+     respon-pembaca.html (dibuat terpisah, terhubung formSubmit.co
+     ke Rsuci1620@gmail.com).
+  ============================================================
+-->
+
+<style>
+  :root{
+    --green:#146b5c; --green-dark:#0d4f43; --gold:#c9a227;
+    --rose:#b76e79; --cream:#fbf7ef; --ink:#22302c; --line:#e5ddd0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7}
+  h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:var(--green-dark)}
+  a{color:var(--green);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* NAVBAR */
+  .topnav{background:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:50}
+  .topnav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 20px}
+  .brand{font-weight:700;color:var(--green-dark);font-size:1.05rem}
+  .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem}
+  .navlinks a:hover{color:var(--gold)}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;padding:60px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+  .badge{display:inline-block;background:var(--gold);color:#3a2c05;font-size:.78rem;font-weight:700;padding:4px 14px;border-radius:20px;letter-spacing:.5px}
+  .hero h1{color:#fff;font-size:2.4rem;margin:14px 0 8px}
+  .hero .sub{font-size:1.15rem;color:#d9efe7}
+  .hero .tag{margin:16px 0;font-style:italic;color:#f3e9c9}
+  .hero .byline{margin-bottom:22px;font-size:.95rem}
+  .btn{display:inline-block;padding:12px 26px;border-radius:30px;font-weight:700;margin-right:10px;margin-top:8px}
+  .btn-gold{background:var(--gold);color:#3a2c05}
+  .btn-outline{border:2px solid #fff;color:#fff}
+  .btn:hover{transform:translateY(-2px);transition:.2s}
+  .cover-box{background:#fff;padding:14px;border-radius:10px;box-shadow:0 15px 40px rgba(0,0,0,.35);text-align:center}
+  .cover-box img{width:100%;max-width:280px;border-radius:6px;display:block;margin:0 auto}
+  .cover-box .cap{font-size:.75rem;color:#777;margin-top:8px}
+
+  /* SECTIONS */
+  section{padding:60px 0}
+  .sec-label{text-align:center;color:var(--gold);font-weight:700;letter-spacing:2px;font-size:.85rem;text-transform:uppercase}
+  .sec-title{text-align:center;font-size:1.9rem;margin:6px 0 30px}
+
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+  .card .ico{font-size:1.8rem}
+  .card h3{font-size:1.05rem;margin:10px 0 6px}
+  .card p{font-size:.9rem;color:#555}
+
+  /* TABEL DETAIL */
+  .detail-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+  .detail-table td{padding:12px 18px;border-bottom:1px solid var(--line);font-size:.95rem}
+  .detail-table td:first-child{font-weight:700;width:220px;background:#f4efe4;color:var(--green-dark)}
+
+  /* PENULIS */
+  #author{background:#fff}
+  .author-grid{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center}
+  .author-photo img{width:220px;height:220px;object-fit:cover;border-radius:50%;border:6px solid var(--gold);display:block;margin:0 auto}
+  .author-info h3{font-size:1.5rem}
+  .author-info .role{color:var(--rose);font-weight:700;margin-bottom:12px}
+  .author-info p{font-size:.95rem;color:#444;margin-bottom:10px}
+
+  /* DAFTAR ISI */
+  .toc-note{text-align:center;font-size:.9rem;color:#666;margin-bottom:20px}
+  .toc-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+  .toc-table th{background:var(--green-dark);color:#fff;padding:12px;font-size:.9rem;text-align:left}
+  .toc-table td{padding:11px 16px;border-bottom:1px solid var(--line);font-size:.93rem;vertical-align:top}
+  .toc-table tr:hover{background:#f7f2e7}
+  .toc-table a{font-weight:600}
+  .toc-table a:hover{color:var(--gold);text-decoration:underline}
+  .tag-bab{display:inline-block;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:14px;white-space:nowrap}
+  .b1{background:#d7ece6;color:#146b5c}.b2{background:#e8f0d9;color:#4d6b1f}
+  .b3{background:#f7ecd4;color:#8a6d1a}.b4{background:#f4dfe3;color:#a34d5c}
+  .b5{background:#dfe6f5;color:#3b5a9e}.ev{background:#eee;color:#666}
+
+  /* RESPON */
+  #respon{background:linear-gradient(135deg,var(--rose),#8f4f5b);color:#fff;text-align:center}
+  #respon h2{color:#fff}
+  #respon p{max-width:640px;margin:0 auto 24px;color:#fbe9ec}
+  .btn-white{background:#fff;color:var(--rose);font-weight:700}
+
+  /* TESTIMONI */
+  .testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .testi{background:#fff;border-left:4px solid var(--gold);border-radius:10px;padding:24px;box-shadow:0 4px 14px rgba(0,0,0,.05);font-size:.92rem}
+  .testi .who{margin-top:14px;font-weight:700;color:var(--green-dark)}
+  .testi .who span{display:block;font-weight:400;font-size:.8rem;color:#888}
+
+  /* CTA & FOOTER */
+  #cta{background:var(--green-dark);color:#fff;text-align:center}
+  #cta h2{color:#fff}
+  #cta p{color:#cfe6df;max-width:620px;margin:0 auto 24px}
+  footer{background:#0a3a31;color:#b9d6cd;text-align:center;padding:30px 20px;font-size:.85rem}
+  footer .quote{font-style:italic;color:var(--gold);margin-top:10px}
+
+  @media(max-width:800px){
+    .hero .wrap,.author-grid{grid-template-columns:1fr}
+    .hero h1{font-size:1.8rem}
+    .detail-table td:first-child{width:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="topnav">
+  <div class="wrap">
+    <div class="brand">📗 Akhlak Lil Banat Juz 3</div>
+    <nav class="navlinks">
+      <a href="#about">Tentang Buku</a>
+      <a href="#author">Penulis</a>
+      <a href="#toc">Daftar Isi</a>
+      <a href="#respon">Respon Pembaca</a>
+      <a href="#testi">Testimoni</a>
+      <a href="#cta">Pesan Sekarang</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge">EDISI 2026 • 5 BAB • 16 PERTEMUAN</span>
+      <h1>Akhlak Lil Banat Juz 3</h1>
+      <div class="sub">Adab Berjalan, Duduk, Berbicara, dan Makan untuk Gadis Muslimah</div>
+      <p class="tag">Dari Meja Belajar ke Pribadi Berakhlak Mulia — Membentuk akhlak putri muslimah melalui adab-adab sehari-hari yang bersumber dari Al-Qur'an dan Sunnah.</p>
+      <p class="byline">Oleh: <strong>Suci Rahmawati</strong> — SMP IT ABI Center</p>
+      <a class="btn btn-gold" href="#cta">📖 Pesan Buku Sekarang</a>
+      <a class="btn btn-outline" href="#toc">Lihat Daftar Isi</a>
+      <a class="btn btn-outline" href="#respon">✍️ Respon Pembaca</a>
+    </div>
+    <div class="cover-box">
+      <!-- GANTI FILE cover-buku.png untuk mengubah cover -->
+      <img data-img-cover src="cover-buku.png" alt="Cover Buku Akhlak Lil Banat Juz 3">
+      <div class="cap">Cover Buku — (file: cover-buku.png)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TENTANG ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-label">Tentang Buku</div>
+    <h2 class="sec-title">Mengapa Buku Ini Penting?</h2>
+    <p>Buku <em>Akhlak Lil Banat Juz 3</em> hadir sebagai lanjutan seri pembinaan akhlak bagi siswi muslimah, dengan fokus pada <strong>empat pilar adab keseharian</strong>: adab berjalan, adab duduk, adab berbicara, dan adab makan. Disusun dalam format 5 bab dan 16 pertemuan, buku ini dirancang selaras dengan kurikulum tahsin-akhlak di sekolah Islam terpadu, lengkap dengan dalil, kisah teladan, dan rubrik evaluasi berupa Ujian Tengah Semester (pertemuan 8) dan Ujian Akhir Semester (pertemuan 16).</p>
+    <p>Ditulis oleh <strong>Suci Rahmawati</strong>, pengajar akhlak di SMP IT ABI Center, buku ini memadukan warisan kitab klasik <em>Akhlak Lil Banat</em> dengan metode pembelajaran modern yang mudah dipahami siswi SMP, baik di kelas, di asrama, maupun di rumah.</p>
+
+    <div class="features">
+      <div class="card"><div class="ico">🕌</div><h3>Bersumber Dalil Shahih</h3><p>Setiap adab disertai ayat Al-Qur'an dan hadis yang dirujuk langsung, lengkap dengan artinya.</p></div>
+      <div class="card"><div class="ico">🌸</div><h3>Kisah Teladan Putri Salaf</h3><p>Contoh nyata dari rumah tangga Rasulullah ﷺ dan para shahabiyah yang memotivasi.</p></div>
+      <div class="card"><div class="ico">🗓️</div><h3>Sistem 16 Pertemuan</h3><p>Struktur belajar terjadwal per pertemuan, termasuk UTS dan UAS sebagai tolok ukur pemahaman.</p></div>
+      <div class="card"><div class="ico">💡</div><h3>Praktik Sehari-hari</h3><p>Simulasi adab masuk-keluar rumah, duduk di majelis, menjaga lisan, dan adab makan berjamaah.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DETAIL BUKU ================= -->
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Informasi</div>
+    <h2 class="sec-title">Detail Buku</h2>
+    <table class="detail-table">
+      <tr><td>Judul</td><td>Akhlak Lil Banat Juz 3: Adab Berjalan, Duduk, Berbicara, dan Makan</td></tr>
+      <tr><td>Penulis</td><td>Suci Rahmawati</td></tr>
+      <tr><td>Homebase</td><td>SMP IT ABI Center</td></tr>
+      <tr><td>Email</td><td><a href="mailto:Rsuci1620@gmail.com">Rsuci1620@gmail.com</a></td></tr>
+      <tr><td>Penerbit</td><td>ABI Center Press</td></tr>
+      <tr><td>Tahun Terbit</td><td>2026</td></tr>
+      <tr><td>Tebal</td><td>xvi + 200 halaman</td></tr>
+      <tr><td>Format</td><td>Cetak &amp; Digital (E-Book)</td></tr>
+      <tr><td>Jumlah Bab</td><td>5 Bab — 16 Pertemuan (termasuk UTS &amp; UAS)</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ================= PENULIS ================= -->
+<section id="author">
+  <div class="wrap">
+    <div class="sec-label">Tentang Penulis</div>
+    <h2 class="sec-title">Suci Rahmawati</h2>
+    <div class="author-grid">
+      <div class="author-photo">
+        <!-- GANTI FILE photo-penulis.jpg untuk mengubah foto penulis -->
+        <img data-img-penulis src="photo-penulis.jpg" alt="Foto Penulis Suci Rahmawati">
+      </div>
+      <div class="author-info">
+        <h3>Suci Rahmawati</h3>
+        <div class="role">Pengajar Akhlak &amp; Pembina Karakter Siswi Muslimah</div>
+        <p>Berdomisili dan mengajar di <strong>SMP IT ABI Center</strong>, Ustazah Suci Rahmawati mendedikasikan ilmunya untuk pembinaan akhlak putri muslimah. Beliau meyakini bahwa adab adalah mahkota seorang gadis muslimah, sehingga setiap materi dalam buku ini dirumuskan agar tidak hanya dihafal, tetapi dipraktikkan dalam kehidupan sehari-hari.</p>
+        <p>Selain menulis, beliau aktif dalam halaqah akhlak, pendampingan tahfidz, dan pelatihan guru-guru adab di lingkungan sekolah Islam terpadu.</p>
+        <p>📧 <a href="mailto:Rsuci1620@gmail.com">Rsuci1620@gmail.com</a> &nbsp;|&nbsp; 🏫 Institusi: SMP IT ABI Center</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAFTAR ISI ================= -->
+<section id="toc">
+  <div class="wrap">
+    <div class="sec-label">Daftar Isi</div>
+    <h2 class="sec-title">5 Bab • 16 Pertemuan</h2>
+    <p class="toc-note">Klik judul pertemuan untuk membuka materi (terbuka di tab baru).<br>Pertemuan 8 = Ujian Tengah Semester (UTS) &nbsp;•&nbsp; Pertemuan 16 = Ujian Akhir Semester (UAS)</p>
+    <table class="toc-table">
+      <tr><th style="width:90px">Pertemuan</th><th style="width:120px">Bab</th><th>Materi</th></tr>
+      <tr><td>1</td><td><span class="tag-bab b1">Bab 1</span></td><td><a href="1.html" target="_blank">Adab Berjalan: Adab Masuk dan Keluar Rumah</a></td></tr>
+      <tr><td>2</td><td><span class="tag-bab b1">Bab 1</span></td><td><a href="2.html" target="_blank">Adab Berjalan: Larangan Berjalan dengan Satu Sandal &amp; Menjaga Pandangan</a></td></tr>
+      <tr><td>3</td><td><span class="tag-bab b1">Bab 1</span></td><td><a href="3.html" target="_blank">Adab Berjalan: Adab Berjalan dengan Orang yang Lebih Tua &amp; Menjaga Keamanan</a></td></tr>
+      <tr><td>4</td><td><span class="tag-bab b2">Bab 2</span></td><td><a href="4.html" target="_blank">Adab Duduk: Duduk yang Beradab dan yang Tidak Beradab</a></td></tr>
+      <tr><td>5</td><td><span class="tag-bab b2">Bab 2</span></td><td><a href="5.html" target="_blank">Adab Duduk: Adab Duduk dalam Majelis</a></td></tr>
+      <tr><td>6</td><td><span class="tag-bab b2">Bab 2</span></td><td><a href="6.html" target="_blank">Adab Duduk: Larangan Melangkahi Orang yang Sedang Duduk</a></td></tr>
+      <tr><td>7</td><td><span class="tag-bab b2">Bab 2</span></td><td><a href="7.html" target="_blank">Adab Duduk: Perintah Berlapang-lapang dalam Majelis</a></td></tr>
+      <tr><td>8</td><td><span class="tag-bab ev">Evaluasi</span></td><td><a href="8.html" target="_blank"><strong>Ujian Tengah Semester (UTS)</strong></a></td></tr>
+      <tr><td>9</td><td><span class="tag-bab b3">Bab 3</span></td><td><a href="9.html" target="_blank">Adab Berbicara: Adab pada Waktu Berbicara</a></td></tr>
+      <tr><td>10</td><td><span class="tag-bab b3">Bab 3</span></td><td><a href="10.html" target="_blank">Adab Berbicara: Adab Berbicara dengan Orang yang Lebih Tua</a></td></tr>
+      <tr><td>11</td><td><span class="tag-bab b3">Bab 3</span></td><td><a href="11.html" target="_blank">Adab Berbicara: Menghindari Kata-kata Kotor dalam Berbicara</a></td></tr>
+      <tr><td>12</td><td><span class="tag-bab b4">Bab 4</span></td><td><a href="12.html" target="_blank">Adab Makan: Adab Makan Sendirian</a></td></tr>
+      <tr><td>13</td><td><span class="tag-bab b4">Bab 4</span></td><td><a href="13.html" target="_blank">Adab Makan: Larangan-larangan Ketika Makan</a></td></tr>
+      <tr><td>14</td><td><span class="tag-bab b5">Bab 5</span></td><td><a href="14.html" target="_blank">Adab Makan: Adab Makan Bersama Sekelompok Orang</a></td></tr>
+      <tr><td>15</td><td><span class="tag-bab b5">Bab 5</span></td><td><a href="15.html" target="_blank">Adab Makan: Larangan Saat Makan Bersama Sekelompok Orang</a></td></tr>
+      <tr><td>16</td><td><span class="tag-bab ev">Evaluasi</span></td><td><a href="16.html" target="_blank"><strong>Ujian Akhir Semester (UAS)</strong></a></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ================= RESPON PEMBACA ================= -->
+<!--
+  Halaman respon-pembaca.html akan dibuat terpisah dan dihubungkan
+  ke formSubmit.co:  action="https://formsubmit.co/Rsuci1620@gmail.com"
+  dengan _subject & _template=table agar email masuk terformat rapi.
+-->
+<section id="respon">
+  <div class="wrap">
+    <h2 class="sec-title" style="margin-bottom:10px">✍️ Respon Pembaca</h2>
+    <p>Sudah membaca buku ini? Bagikan kesan, saran, atau pertanyaan Anda. Setiap respon yang masuk akan dikirim sebagai pesan email baru yang terformat rapi ke penulis.</p>
+    <a class="btn btn-white" href="respon-pembaca.html" target="_blank">📨 Kirim Respon Pembaca</a>
+  </div>
+</section>
+
+<!-- ================= TESTIMONI ================= -->
+<section id="testi">
+  <div class="wrap">
+    <div class="sec-label">Testimoni</div>
+    <h2 class="sec-title">Apa Kata Mereka?</h2>
+    <div class="testi-grid">
+      <div class="testi">"Struktur 16 pertemuannya sangat membantu saya menyusun jadwal pembinaan akhlak. Siswi jadi lebih mudah mempraktikkan adab berjalan dan duduk di majelis."<div class="who">Ustadzah Fitria<span>Guru Akhlak, Sekolah Islam Terpadu</span></div></div>
+      <div class="testi">"Anak saya yang tadinya sulit menjaga lisan, kini lebih hati-hati berbicara setelah membaca bab adab berbicara. Bahasanya lembut dan mudah dipahami anak SMP."<div class="who">Ibu Halimah<span>Wali Murid</span></div></div>
+      <div class="testi">"Bab adab makan bersama paling favorit! Ada simulasi dan evaluasinya juga, jadi belajar akhlak terasa menyenangkan, bukan menghafal."<div class="who">Nayla A.<span>Siswi Kelas VIII</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section id="cta">
+  <div class="wrap">
+    <h2 class="sec-title">📗 Dapatkan Buku Ini Sekarang!</h2>
+    <p>Pesan buku <em>Akhlak Lil Banat Juz 3</em> dan hadirkan panduan adab yang membentuk pribadi putri muslimah yang berakhlak mulia, langsung dari penulisnya.</p>
+    <a class="btn btn-gold" href="mailto:Rsuci1620@gmail.com?subject=Pemesanan%20Buku%20Akhlak%20Lil%20Banat%20Juz%203">🛒 Pesan via Email</a>
+    <p style="margin-top:18px;font-size:.85rem">Tersedia dalam versi cetak dan digital.</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div>© 2026 Suci Rahmawati — SMP IT ABI Center &nbsp;|&nbsp; 📧 <a href="mailto:Rsuci1620@gmail.com" style="color:#cfe6df">Rsuci1620@gmail.com</a></div>
+  <div class="quote">"Hiasilah dirimu dengan akhlak, sebelum hiasan yang lain — karena adab adalah mahkota seorang gadis muslimah."</div>
+</footer>
+
+<!-- ================= SCRIPT GAMBAR ================= -->
+<script>
+  /* ============================================================
+     GANTI GAMBAR DENGAN MUDAH:
+     - Cukup timpa file "cover-buku.png" dan "photo-penulis.jpg"
+       di folder yang sama dengan file ini.
+     - Jika ingin memakai nama file lain, ubah nilainya di bawah.
+     ============================================================ */
+  const GAMBAR = {
+    cover:   "cover-buku.png",
+    penulis: "photo-penulis.jpg"
+  };
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("[data-img-cover]").forEach(el => el.src = GAMBAR.cover);
+    document.querySelectorAll("[data-img-penulis]").forEach(el => el.src = GAMBAR.penulis);
+  });
+</script>
+
+</body>
+</html>

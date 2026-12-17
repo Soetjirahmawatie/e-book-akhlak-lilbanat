@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester (UTS) — Akhlak Lil Banat Juz 3</title>
+<style>
+  :root{
+    --green:#146b5c; --green-dark:#0d4f43; --gold:#c9a227;
+    --rose:#b76e79; --cream:#fbf7ef; --ink:#22302c; --line:#e5ddd0;
+    --soft:#f4efe4; --soft2:#f7f2e7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.8}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--green-dark)}
+  a{color:var(--green);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+
+  .topnav{background:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:50}
+  .topnav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 24px;gap:10px}
+  .brand{font-weight:700;color:var(--green-dark);font-size:1rem}
+  .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}
+  .navlinks a:hover{color:var(--gold)}
+
+  .hero{background:linear-gradient(135deg,#8b1a1a,#c0392b);color:#fff;padding:50px 0 40px}
+  .hero .label{display:inline-block;background:var(--gold);color:#3a2c05;font-size:.75rem;font-weight:700;padding:4px 14px;border-radius:20px;letter-spacing:.5px}
+  .hero h1{color:#fff;font-size:2.1rem;margin:14px 0 6px}
+  .hero .sub{font-size:1.1rem;color:#fde4e4;font-style:italic}
+  .hero .nav-bab{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+  .hero .nav-bab a{display:inline-block;padding:9px 18px;border-radius:25px;font-weight:600;font-size:.88rem}
+  .btn-gold{background:var(--gold);color:#3a2c05}
+  .btn-outline{border:2px solid #fff;color:#fff}
+
+  section{padding:40px 0}
+  .sec-label{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;margin-bottom:4px}
+  .sec-title{font-size:1.7rem;margin-bottom:20px}
+
+  .block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-bottom:22px;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  .block h3{margin-bottom:12px;font-size:1.2rem}
+  .block p{margin-bottom:12px}
+
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;margin:16px 0;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  th{background:var(--green-dark);color:#fff;padding:12px 14px;text-align:left;font-size:.92rem}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:.92rem;vertical-align:top}
+  tr:hover td{background:var(--soft2)}
+
+  .tips{background:#f7ecd4;border:1px dashed var(--gold);border-radius:10px;padding:20px;margin:16px 0}
+  .tips strong{color:#8a6d1a}
+  .tips ul,.tips ol{margin-left:20px}
+
+  .warn{background:#fbe9ec;border-left:4px solid var(--rose);border-radius:8px;padding:16px;margin:16px 0}
+  .warn strong{color:var(--rose)}
+
+  .info{background:#eef7f2;border-left:4px solid var(--green);border-radius:8px;padding:16px;margin:14px 0}
+  .info strong{color:var(--green-dark)}
+
+  .quiz{background:#fff;border:2px solid #c0392b;border-radius:14px;padding:30px;margin-top:30px}
+  .quiz h2{color:#8b1a1a;margin-bottom:6px}
+  .quiz .sub{color:#666;margin-bottom:20px;font-size:.92rem}
+  .quiz .warn-form{background:#fbe9ec;border-left:4px solid var(--rose);padding:12px 16px;border-radius:6px;margin-bottom:18px;font-size:.9rem}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .form-row label{font-weight:600;font-size:.88rem;color:var(--green-dark);display:block;margin-bottom:4px}
+  .form-row input,.form-row select,.form-row textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;font-size:.92rem;font-family:inherit}
+  .form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--green)}
+
+  .q-block{background:var(--soft);border-radius:10px;padding:18px;margin-bottom:14px}
+  .q-block .q-title{font-weight:700;color:var(--green-dark);margin-bottom:10px}
+  .q-block label{display:block;padding:8px 12px;margin:4px 0;background:#fff;border-radius:6px;cursor:pointer;font-size:.9rem;border:1px solid var(--line)}
+  .q-block label:hover{background:var(--soft2)}
+  .q-block input[type="radio"],.q-block input[type="checkbox"]{margin-right:8px}
+  .q-block textarea{width:100%;min-height:100px;padding:10px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:.92rem;margin-top:6px}
+
+  .bs-block{background:var(--soft);border-radius:10px;padding:18px;margin-bottom:14px;display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center}
+  .bs-block .q-title{font-weight:700;color:var(--green-dark)}
+  .bs-block label{padding:8px 14px;background:#fff;border-radius:6px;cursor:pointer;border:1px solid var(--line);font-size:.9rem}
+  .bs-block label:hover{background:var(--soft2)}
+  .bs-block input{margin-right:4px}
+
+  .match-block{background:var(--soft);border-radius:10px;padding:18px;margin-bottom:14px}
+  .match-block .q-title{font-weight:700;color:var(--green-dark);margin-bottom:10px}
+  .match-row{display:grid;grid-template-columns:1fr 2fr;gap:14px;margin-bottom:8px;align-items:center}
+  .match-row .item{background:#fff;padding:10px 14px;border-radius:6px;border:1px solid var(--line);font-weight:600}
+  .match-row select{padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-size:.9rem;width:100%}
+
+  .btn-submit{background:#c0392b;color:#fff;padding:12px 26px;border:none;border-radius:30px;font-weight:700;cursor:pointer;font-size:.95rem;margin-right:8px}
+  .btn-submit:hover{background:#8b1a1a}
+  .btn-sec{background:#fff;color:var(--green);border:2px solid var(--green);padding:10px 22px;border-radius:30px;font-weight:700;cursor:pointer;font-size:.9rem}
+
+  .result-box{background:var(--soft);border-radius:10px;padding:18px;margin-top:16px;font-weight:700;color:var(--green-dark)}
+
+  .nav-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0;border-top:1px solid var(--line);margin-top:20px;font-size:.9rem}
+
+  @media(max-width:700px){
+    .form-row,.bs-block,.match-row{grid-template-columns:1fr}
+    .hero h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="topnav">
+  <div class="wrap">
+    <div class="brand">📗 Akhlak Lil Banat Juz 3</div>
+    <nav class="navlinks">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="label">🎓 UJIAN TENGAH SEMESTER (UTS)</span>
+    <h1>Ujian Tengah Semester — Akhlak Lil Banat Juz 3</h1>
+    <div class="sub">Materi: Bab 1 (Adab Berjalan, Pertemuan 1-3) & Bab 2 (Adab Duduk, Pertemuan 4-7) • 40 Soal • Waktu: 90 Menit</div>
+    <div class="nav-bab">
+      <a class="btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+      <a class="btn-gold" href="#ujian">📝 Mulai Ujian</a>
+      <a class="btn-outline" href="9.html">Pertemuan 9 →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-label">Informasi Ujian</div>
+    <h2 class="sec-title">Tentang Ujian Tengah Semester</h2>
+    <div class="block">
+      <p>Ujian Tengah Semester (UTS) ini merupakan evaluasi komprehensif untuk mengukur pemahaman siswi terhadap materi <strong>Bab 1: Adab Berjalan</strong> (Pertemuan 1-3) dan <strong>Bab 2: Adab Duduk</strong> (Pertemuan 4-7) dari buku <em>Akhlak Lil Banat Juz 3</em>.</p>
+      <p>UTS ini terdiri dari <strong>40 soal</strong> dengan 4 jenis format yang menguji berbagai level kognitif:</p>
+      <ul style="margin-left:22px">
+        <li><strong>Bagian A:</strong> 20 Soal Pilihan Ganda (skor 2/soal = 40 poin)</li>
+        <li><strong>Bagian B:</strong> 10 Soal Pilihan Ganda Kompleks — pilih SEMUA jawaban yang benar (skor 3/soal = 30 poin)</li>
+        <li><strong>Bagian C:</strong> 5 Soal Benar/Salah (skor 2/soal = 10 poin)</li>
+        <li><strong>Bagian D:</strong> 5 Soal Menjodohkan (skor 4/soal = 20 poin)</li>
+      </ul>
+      <p><strong>Total Skor Maksimal: 100 poin</strong></p>
+    </div>
+
+    <div class="block">
+      <h3>📋 Cakupan Materi UTS</h3>
+      <table>
+        <tr><th style="width:100px">Bab</th><th>Pertemuan</th><th>Topik Utama</th></tr>
+        <tr><td rowspan="3"><strong>Bab 1</strong><br>Adab Berjalan</td><td>Pertemuan 1</td><td>Adab Masuk dan Keluar Rumah (QS. An-Nur: 27, 58, 61; HR. Bukhari-Muslim)</td></tr>
+        <tr><td>Pertemuan 2</td><td>Larangan Satu Sandal & Menjaga Pandangan (HR. Muslim 2097, 2657; QS. An-Nur: 30-31)</td></tr>
+        <tr><td>Pertemuan 3</td><td>Berjalan dengan yang Lebih Tua & Menjaga Keamanan (QS. Al-Isra: 23-24; QS. Al-Furqan: 63; Hifzhun Nafs)</td></tr>
+        <tr><td rowspan="4"><strong>Bab 2</strong><br>Adab Duduk</td><td>Pertemuan 4</td><td>Duduk Beradab (Iftirasy, Tawarruk) & Tidak Beradab</td></tr>
+        <tr><td>Pertemuan 5</td><td>Adab Duduk dalam Majelis (QS. Al-Mujadilah: 11; Kaffaratul Majelis)</td></tr>
+        <tr><td>Pertemuan 6</td><td>Larangan Melangkahi Orang yang Sedang Duduk (HR. Abu Dawud 1117-1119)</td></tr>
+        <tr><td>Pertemuan 7</td><td>Perintah Berlapang-lapang dalam Majelis (QS. Al-Mujadilah: 11; HR. Muslim 2699)</td></tr>
+      </table>
+    </div>
+
+    <div class="block">
+      <h3>📝 Petunjuk Pengerjaan</h3>
+      <div class="tips">
+        <strong>Petunjuk Umum:</strong>
+        <ol>
+          <li>Isi <strong>data peserta</strong> dengan lengkap dan benar sebelum mengerjakan soal.</li>
+          <li>Baca setiap soal dengan teliti sebelum menjawab.</li>
+          <li>Untuk <strong>Pilihan Ganda Kompleks</strong>, pilih SEMUA jawaban yang benar (bisa lebih dari satu).</li>
+          <li>Untuk <strong>Benar/Salah</strong>, pilih satu opsi yang paling tepat.</li>
+          <li>Untuk <strong>Menjodohkan</strong>, pilih jawaban yang sesuai dari dropdown untuk setiap pernyataan.</li>
+          <li>Waktu pengerjaan: <strong>90 menit</strong>. Pastikan semua soal terjawab sebelum mengirim.</li>
+          <li>Setelah mengirim, skor Pilihan Ganda akan otomatis dihitung. Soal kompleks, B/S, dan menjodohkan akan dinilai manual oleh guru.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="info">
+      <strong>💡 Tips Sukses UTS:</strong>
+      <ul style="margin-left:20px;margin-top:8px">
+        <li>Pelajari kembali catatan dari Pertemuan 1-7.</li>
+        <li>Hafalkan dalil-dalil utama (ayat & hadits) beserta nomor periwayatannya.</li>
+        <li>Pahami hikmah di balik setiap adab, bukan hanya menghafal aturan.</li>
+        <li>Kerjakan soal yang mudah terlebih dahulu, lalu kembali ke soal yang sulit.</li>
+        <li>Doakan sebelum memulai: <em>"Rabbi yassir wa la tu'assir, wa tammim bil khair."</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UJIAN ================= -->
+<section id="ujian" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="quiz">
+      <h2>🎓 Ujian Tengah Semester (UTS) — Akhlak Lil Banat Juz 3</h2>
+      <div class="sub">📝 Bagian A: 20 Pilihan Ganda (40 poin) &nbsp;•&nbsp; 🔘 Bagian B: 10 PG Kompleks (30 poin)<br>✅ Bagian C: 5 Benar/Salah (10 poin) &nbsp;•&nbsp; 🔗 Bagian D: 5 Menjodohkan (20 poin)<br>📚 Total: 40 Soal • Skor Maksimal: 100 • Waktu: 90 Menit</div>
+
+      <div class="warn-form">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+      <!-- DATA PESERTA -->
+      <h3 style="margin-bottom:14px">📋 Data Peserta Ujian</h3>
+      <div class="form-row">
+        <div><label>* Nama Lengkap</label><input type="text" id="nama" required></div>
+        <div><label>* NIS / Nomor Induk Siswa</label><input type="text" id="nis" required></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Kelas</label>
+          <select id="kelas" required>
+            <option value="">-- Pilih Kelas --</option>
+            <option>VII-A</option><option>VII-B</option><option>VII-C</option>
+            <option>VIII-A</option><option>VIII-B</option><option>VIII-C</option>
+            <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+          </select>
+        </div>
+        <div><label>* Semester</label>
+          <select id="semester" required>
+            <option value="">-- Pilih Semester --</option>
+            <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div><label>* Nama Sekolah</label><input type="text" value="SMP IT ABI Center" readonly></div>
+        <div><label>* Nama Guru / Ustadzah Pengampu</label><input type="text" value="Suci Rahmawati" readonly></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Tanggal Ujian</label><input type="date" id="tgl" required></div>
+        <div><label>Email (opsional)</label><input type="email" id="email"></div>
+      </div>
+
+      <!-- ============ BAGIAN A: PILIHAN GANDA ============ -->
+      <h3 style="margin:30px 0 14px;color:#8b1a1a">📝 Bagian A — Pilihan Ganda (20 Soal, Skor 2/Soal)</h3>
+      <div class="warn-form" id="warn-pg">⚠️ Mohon lengkapi semua 20 soal pilihan ganda!</div>
+
+      <div class="q-block"><div class="q-title">1. Ayat yang memerintahkan meminta izin dan memberi salam sebelum memasuki rumah orang lain adalah...</div>
+        <label><input type="radio" name="pg1" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg1" value="b"> b. QS. An-Nur: 27</label>
+        <label><input type="radio" name="pg1" value="c"> c. QS. Al-Ahzab: 59</label>
+        <label><input type="radio" name="pg1" value="d"> d. QS. Al-Furqan: 63</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">2. Tiga waktu aurat yang disebutkan dalam QS. An-Nur: 58 adalah...</div>
+        <label><input type="radio" name="pg2" value="a"> a. Sebelum Subuh, tengah hari, sesudah Isya</label>
+        <label><input type="radio" name="pg2" value="b"> b. Sebelum Dzuhur, sesudah Ashar, malam hari</label>
+        <label><input type="radio" name="pg2" value="c"> c. Pagi, siang, malam</label>
+        <label><input type="radio" name="pg2" value="d"> d. Sebelum Maghrib, sesudah Maghrib, malam hari</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">3. Berdasarkan hadits shahih, meminta izin sebelum masuk rumah dilakukan sebanyak...</div>
+        <label><input type="radio" name="pg3" value="a"> a. 1 kali</label>
+        <label><input type="radio" name="pg3" value="b"> b. 2 kali</label>
+        <label><input type="radio" name="pg3" value="c"> c. 3 kali</label>
+        <label><input type="radio" name="pg3" value="d"> d. 5 kali</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">4. Doa keluar rumah yang diajarkan Rasulullah ﷺ adalah...</div>
+        <label><input type="radio" name="pg4" value="a"> a. "Bismillahi walajna wa billahi kharajna..."</label>
+        <label><input type="radio" name="pg4" value="b"> b. "Bismillahi tawakkaltu 'alallahi wa la haula wa la quwwata illa billah"</label>
+        <label><input type="radio" name="pg4" value="c"> c. "Allahumma inni as-aluka khairan..."</label>
+        <label><input type="radio" name="pg4" value="d"> d. "Subhanallahi wa bihamdihi"</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">5. Hadits yang melarang berjalan dengan satu sandal diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg5" value="a"> a. HR. Bukhari no. 168</label>
+        <label><input type="radio" name="pg5" value="b"> b. HR. Muslim no. 2097</label>
+        <label><input type="radio" name="pg5" value="c"> c. HR. Abu Dawud no. 5095</label>
+        <label><input type="radio" name="pg5" value="d"> d. HR. Tirmidzi no. 2698</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">6. "Zina mata" dalam hadits Muslim no. 2657 bermakna...</div>
+        <label><input type="radio" name="pg6" value="a"> a. Mata yang sakit</label>
+        <label><input type="radio" name="pg6" value="b"> b. Pandangan yang tidak dijaga (melihat yang haram)</label>
+        <label><input type="radio" name="pg6" value="c"> c. Mata yang merah</label>
+        <label><input type="radio" name="pg6" value="d"> d. Pandangan yang tajam</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">7. Ayat yang memerintahkan wanita mukminah untuk menundukkan pandangan adalah...</div>
+        <label><input type="radio" name="pg7" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg7" value="b"> b. QS. An-Nur: 30</label>
+        <label><input type="radio" name="pg7" value="c"> c. QS. An-Nur: 31</label>
+        <label><input type="radio" name="pg7" value="d"> d. QS. Al-Ahzab: 59</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">8. Ayat yang memerintahkan berbakti kepada orang tua dengan sebaik-baiknya adalah...</div>
+        <label><input type="radio" name="pg8" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg8" value="b"> b. QS. Al-Isra: 23-24</label>
+        <label><input type="radio" name="pg8" value="c"> c. QS. An-Nur: 31</label>
+        <label><input type="radio" name="pg8" value="d"> d. QS. Al-Furqan: 63</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">9. QS. Al-Furqan: 63 menggambarkan ciri hamba Allah yang...</div>
+        <label><input type="radio" name="pg9" value="a"> a. Berjalan dengan sombong</label>
+        <label><input type="radio" name="pg9" value="b"> b. Berjalan di atas bumi dengan rendah hati (tawadhu')</label>
+        <label><input type="radio" name="pg9" value="c"> c. Berjalan dengan cepat</label>
+        <label><input type="radio" name="pg9" value="d"> d. Berjalan dengan berlenggak-lenggok</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">10. Hifzhun Nafs dalam maqashid syariah bermakna...</div>
+        <label><input type="radio" name="pg10" value="a"> a. Menjaga agama</label>
+        <label><input type="radio" name="pg10" value="b"> b. Menjaga jiwa/keselamatan diri</label>
+        <label><input type="radio" name="pg10" value="c"> c. Menjaga akal</label>
+        <label><input type="radio" name="pg10" value="d"> d. Menjaga harta</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">11. Duduk iftirasy adalah...</div>
+        <label><input type="radio" name="pg11" value="a"> a. Duduk dengan kaki terbuka lebar</label>
+        <label><input type="radio" name="pg11" value="b"> b. Duduk di atas kaki kiri dengan menegakkan kaki kanan</label>
+        <label><input type="radio" name="pg11" value="c"> c. Duduk bersila dengan kaki terbuka</label>
+        <label><input type="radio" name="pg11" value="d"> d. Duduk dengan kaki terentang ke depan</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">12. Duduk tawarruk digunakan untuk...</div>
+        <label><input type="radio" name="pg12" value="a"> a. Duduk di kelas</label>
+        <label><input type="radio" name="pg12" value="b"> b. Tasyahhud akhir dalam shalat</label>
+        <label><input type="radio" name="pg12" value="c"> c. Duduk di transportasi umum</label>
+        <label><input type="radio" name="pg12" value="d"> d. Duduk di tempat umum</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">13. Ayat yang memerintahkan memberi kelapangan dalam majelis adalah...</div>
+        <label><input type="radio" name="pg13" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg13" value="b"> b. QS. Al-Mujadilah: 11</label>
+        <label><input type="radio" name="pg13" value="c"> c. QS. An-Nur: 31</label>
+        <label><input type="radio" name="pg13" value="d"> d. QS. Al-Isra: 37</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">14. Hadits tentang kemuliaan majelis dzikir (dikelilingi malaikat) diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg14" value="a"> a. HR. Bukhari no. 6289</label>
+        <label><input type="radio" name="pg14" value="b"> b. HR. Muslim no. 2700</label>
+        <label><input type="radio" name="pg14" value="c"> c. HR. Abu Dawud no. 4822</label>
+        <label><input type="radio" name="pg14" value="d"> d. HR. Tirmidzi no. 2706</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">15. Kaffaratul majelis dibaca...</div>
+        <label><input type="radio" name="pg15" value="a"> a. Di awal majelis</label>
+        <label><input type="radio" name="pg15" value="b"> b. Di tengah majelis</label>
+        <label><input type="radio" name="pg15" value="c"> c. Sebelum berdiri meninggalkan majelis</label>
+        <label><input type="radio" name="pg15" value="d"> d. Setelah sampai di rumah</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">16. Hadits yang melarang melangkahi orang dalam majelis diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg16" value="a"> a. HR. Bukhari no. 6269</label>
+        <label><input type="radio" name="pg16" value="b"> b. HR. Muslim no. 2177</label>
+        <label><input type="radio" name="pg16" value="c"> c. HR. Abu Dawud no. 1118</label>
+        <label><input type="radio" name="pg16" value="d"> d. HR. Tirmidzi no. 1920</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">17. Larangan melangkahi pada hari Jum'at diriwayatkan oleh...</div>
+        <label><input type="radio" name="pg17" value="a"> a. HR. Bukhari-Muslim</label>
+        <label><input type="radio" name="pg17" value="b"> b. HR. Abu Dawud no. 1119</label>
+        <label><input type="radio" name="pg17" value="c"> c. HR. Tirmidzi</label>
+        <label><input type="radio" name="pg17" value="d"> d. HR. Ibnu Majah</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">18. Hukum melangkahi orang dalam shalat Jum'at adalah...</div>
+        <label><input type="radio" name="pg18" value="a"> a. Boleh</label>
+        <label><input type="radio" name="pg18" value="b"> b. Makruh</label>
+        <label><input type="radio" name="pg18" value="c"> c. Haram (dosa besar)</label>
+        <label><input type="radio" name="pg18" value="d"> d. Sunnah</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">19. Makna 'Yafsahi Allahu Lakum' dalam QS. Al-Mujadilah: 11 adalah...</div>
+        <label><input type="radio" name="pg19" value="a"> a. Allah akan memberi rezeki saja</label>
+        <label><input type="radio" name="pg19" value="b"> b. Allah akan memberi kelapangan untukmu (rezeki, ilmu, hati, kubur, surga)</label>
+        <label><input type="radio" name="pg19" value="c"> c. Allah akan memberi ilmu saja</label>
+        <label><input type="radio" name="pg19" value="d"> d. Allah akan memberi surga saja</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">20. Allah menjanjikan akan mengangkat derajat...</div>
+        <label><input type="radio" name="pg20" value="a"> a. Orang yang kaya</label>
+        <label><input type="radio" name="pg20" value="b"> b. Orang yang beriman dan berilmu</label>
+        <label><input type="radio" name="pg20" value="c"> c. Orang yang berkuasa</label>
+        <label><input type="radio" name="pg20" value="d"> d. Orang yang terkenal</label>
+      </div>
+
+      <!-- ============ BAGIAN B: PILIHAN GANDA KOMPLEKS ============ -->
+      <h3 style="margin:30px 0 14px;color:#8b1a1a">🔘 Bagian B — Pilihan Ganda Kompleks (10 Soal, Skor 3/Soal)</h3>
+      <div class="info"><strong>💡 Petunjuk:</strong> Pilih SEMUA jawaban yang benar. Setiap soal bisa memiliki lebih dari satu jawaban benar.</div>
+      <div class="warn-form" id="warn-pgk">⚠️ Mohon lengkapi semua 10 soal PG Kompleks!</div>
+
+      <div class="q-block"><div class="q-title">1. Adab masuk rumah sendiri meliputi (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk1" value="a"> a. Mengucapkan salam meskipun rumah kosong</label>
+        <label><input type="checkbox" name="pgk1" value="b"> b. Masuk dengan kaki kanan</label>
+        <label><input type="checkbox" name="pgk1" value="c"> c. Langsung masuk tanpa salam jika terburu-buru</label>
+        <label><input type="checkbox" name="pgk1" value="d"> d. Membaca doa masuk rumah</label>
+        <label><input type="checkbox" name="pgk1" value="e"> e. Meminta izin kepada keluarga sebelum masuk kamar</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">2. Tiga waktu aurat dalam QS. An-Nur: 58 adalah (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk2" value="a"> a. Sebelum shalat Subuh</label>
+        <label><input type="checkbox" name="pgk2" value="b"> b. Ketika menanggalkan pakaian di tengah hari</label>
+        <label><input type="checkbox" name="pgk2" value="c"> c. Sesudah shalat Isya</label>
+        <label><input type="checkbox" name="pgk2" value="d"> d. Sebelum shalat Maghrib</label>
+        <label><input type="checkbox" name="pgk2" value="e"> e. Sesudah shalat Dzuhur</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">3. Hikmah larangan berjalan dengan satu sandal (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk3" value="a"> a. Kesempurnaan penampilan</label>
+        <label><input type="checkbox" name="pgk3" value="b"> b. Menjaga wibawa</label>
+        <label><input type="checkbox" name="pgk3" value="c"> c. Menghindari kesombongan terselubung</label>
+        <label><input type="checkbox" name="pgk3" value="d"> d. Keselamatan fisik</label>
+        <label><input type="checkbox" name="pgk3" value="e"> e. Agar terlihat keren dan santai</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">4. Adab keluar rumah bagi muslimah (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk4" value="a"> a. Niat yang lurus karena Allah</label>
+        <label><input type="checkbox" name="pgk4" value="b"> b. Membaca doa keluar rumah</label>
+        <label><input type="checkbox" name="pgk4" value="c"> c. Memakai pakaian yang menutup aurat</label>
+        <label><input type="checkbox" name="pgk4" value="d"> d. Memakai parfum menyengat agar wangi</label>
+        <label><input type="checkbox" name="pgk4" value="e"> e. Berjalan dengan tawadhu' (rendah hati)</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">5. Adab berjalan dengan orang yang lebih tua (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk5" value="a"> a. Berjalan di samping atau di belakang mereka</label>
+        <label><input type="checkbox" name="pgk5" value="b"> b. Menyesuaikan kecepatan langkah</label>
+        <label><input type="checkbox" name="pgk5" value="c"> c. Menawarkan bantuan</label>
+        <label><input type="checkbox" name="pgk5" value="d"> d. Berjalan di depan dengan cepat</label>
+        <label><input type="checkbox" name="pgk5" value="e"> e. Berbicara dengan sopan dan kata-kata mulia</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">6. Adab duduk dalam majelis (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk6" value="a"> a. Mengucapkan salam sebelum duduk</label>
+        <label><input type="checkbox" name="pgk6" value="b"> b. Meminta izin sebelum duduk di antara dua orang</label>
+        <label><input type="checkbox" name="pgk6" value="c"> c. Memberi kelapangan kepada yang datang</label>
+        <label><input type="checkbox" name="pgk6" value="d"> d. Menyuruh orang berdiri untuk duduk di tempatnya</label>
+        <label><input type="checkbox" name="pgk6" value="e"> e. Duduk dengan rendah hati</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">7. Jenis duduk yang beradab dalam Islam (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk7" value="a"> a. Duduk iftirasy</label>
+        <label><input type="checkbox" name="pgk7" value="b"> b. Duduk tawarruk</label>
+        <label><input type="checkbox" name="pgk7" value="c"> c. Duduk sopan di kursi</label>
+        <label><input type="checkbox" name="pgk7" value="d"> d. Duduk dengan kaki terentang menghalangi jalan</label>
+        <label><input type="checkbox" name="pgk7" value="e"> e. Duduk berlutut (julus)</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">8. Larangan duduk yang tidak beradab (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk8" value="a"> a. Duduk di antara dua orang tanpa izin</label>
+        <label><input type="checkbox" name="pgk8" value="b"> b. Duduk di jalan (tempat lalu lalang)</label>
+        <label><input type="checkbox" name="pgk8" value="c"> c. Duduk dengan sombong/angkuh</label>
+        <label><input type="checkbox" name="pgk8" value="d"> d. Duduk dengan aurat terbuka</label>
+        <label><input type="checkbox" name="pgk8" value="e"> e. Duduk bersila dengan sopan di majelis ilmu</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">9. Adab yang benar ketika harus melewati orang yang duduk (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk9" value="a"> a. Mengucapkan salam</label>
+        <label><input type="checkbox" name="pgk9" value="b"> b. Meminta izin dengan sopan</label>
+        <label><input type="checkbox" name="pgk9" value="c"> c. Menunggu izin</label>
+        <label><input type="checkbox" name="pgk9" value="d"> d. Melewati dengan hati-hati</label>
+        <label><input type="checkbox" name="pgk9" value="e"> e. Langsung lewat tanpa permisi</label>
+      </div>
+
+      <div class="q-block"><div class="q-title">10. Bentuk-bentuk berlapang-lapang dalam majelis (pilih semua yang benar)...</div>
+        <label><input type="checkbox" name="pgk10" value="a"> a. Menggeser duduk untuk memberi tempat</label>
+        <label><input type="checkbox" name="pgk10" value="b"> b. Menyuruh orang di sebelah untuk menggeser</label>
+        <label><input type="checkbox" name="pgk10" value="c"> c. Berdiri untuk memberi tempat kepada yang lebih butuh</label>
+        <label><input type="checkbox" name="pgk10" value="d"> d. Menyambut dengan ramah dan senyum</label>
+        <label><input type="checkbox" name="pgk10" value="e"> e. Pura-pura tidak lihat orang yang datang</label>
+      </div>
+
+      <!-- ============ BAGIAN C: BENAR/SALAH ============ -->
+      <h3 style="margin:30px 0 14px;color:#8b1a1a">✅ Bagian C — Benar/Salah (5 Soal, Skor 2/Soal)</h3>
+      <div class="info"><strong>💡 Petunjuk:</strong> Pilih <strong>Benar</strong> jika pernyataan sesuai dengan ajaran Islam, atau <strong>Salah</strong> jika tidak sesuai.</div>
+      <div class="warn-form" id="warn-bs">⚠️ Mohon lengkapi semua 5 soal Benar/Salah!</div>
+
+      <div class="bs-block">
+        <div class="q-title">1. QS. An-Nur: 30 tentang ghadlul bashar (menjaga pandangan) hanya diperintahkan kepada laki-laki, tidak untuk perempuan.</div>
+        <label><input type="radio" name="bs1" value="benar"> ✅ Benar</label>
+        <label><input type="radio" name="bs1" value="salah"> ❌ Salah</label>
+      </div>
+
+      <div class="bs-block">
+        <div class="q-title">2. Berjalan dengan satu sandal hukumnya haram berdasarkan hadits shahih Muslim no. 2097.</div>
+        <label><input type="radio" name="bs2" value="benar"> ✅ Benar</label>
+        <label><input type="radio" name="bs2" value="salah"> ❌ Salah</label>
+      </div>
+
+      <div class="bs-block">
+        <div class="q-title">3. Kaffaratul majelis dibaca di awal majelis sebelum pembelajaran dimulai.</div>
+        <label><input type="radio" name="bs3" value="benar"> ✅ Benar</label>
+        <label><input type="radio" name="bs3" value="salah"> ❌ Salah</label>
+      </div>
+
+      <div class="bs-block">
+        <div class="q-title">4. Melangkahi orang dalam shalat Jum'at dosanya disamakan seperti zina berdasarkan HR. Abu Dawud no. 1119.</div>
+        <label><input type="radio" name="bs4" value="benar"> ✅ Benar</label>
+        <label><input type="radio" name="bs4" value="salah"> ❌ Salah</label>
+      </div>
+
+      <div class="bs-block">
+        <div class="q-title">5. Boleh duduk di antara dua orang tanpa meminta izin keduanya, asalkan tempatnya sempit.</div>
+        <label><input type="radio" name="bs5" value="benar"> ✅ Benar</label>
+        <label><input type="radio" name="bs5" value="salah"> ❌ Salah</label>
+      </div>
+
+      <!-- ============ BAGIAN D: MENJODOHKAN ============ -->
+      <h3 style="margin:30px 0 14px;color:#8b1a1a">🔗 Bagian D — Menjodohkan (5 Soal, Skor 4/Soal)</h3>
+      <div class="info"><strong>💡 Petunjuk:</strong> Pasangkan setiap dalil (A-E) dengan kandungan/hikmahnya yang tepat dari dropdown di sebelah kanan.</div>
+      <div class="warn-form" id="warn-match">⚠️ Mohon lengkapi semua 5 soal menjodohkan!</div>
+
+      <div class="match-block">
+        <div class="q-title">Pasangkan dalil berikut dengan kandungannya:</div>
+
+        <div class="match-row">
+          <div class="item">A. QS. An-Nur: 27</div>
+          <select name="match1" id="match1">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="1">Meminta izin & salam sebelum masuk rumah</option>
+            <option value="2">Memberi kelapangan dalam majelis</option>
+            <option value="3">Larangan berjalan dengan satu sandal</option>
+            <option value="4">Kaffaratul majelis</option>
+            <option value="5">Birrul walidain (berbakti kepada orang tua)</option>
+            <option value="6">Larangan melangkahi di hari Jum'at</option>
+            <option value="7">Ghadlul bashar untuk perempuan</option>
+          </select>
+        </div>
+
+        <div class="match-row">
+          <div class="item">B. QS. Al-Mujadilah: 11</div>
+          <select name="match2" id="match2">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="1">Meminta izin & salam sebelum masuk rumah</option>
+            <option value="2">Memberi kelapangan dalam majelis</option>
+            <option value="3">Larangan berjalan dengan satu sandal</option>
+            <option value="4">Kaffaratul majelis</option>
+            <option value="5">Birrul walidain (berbakti kepada orang tua)</option>
+            <option value="6">Larangan melangkahi di hari Jum'at</option>
+            <option value="7">Ghadlul bashar untuk perempuan</option>
+          </select>
+        </div>
+
+        <div class="match-row">
+          <div class="item">C. HR. Muslim no. 2097</div>
+          <select name="match3" id="match3">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="1">Meminta izin & salam sebelum masuk rumah</option>
+            <option value="2">Memberi kelapangan dalam majelis</option>
+            <option value="3">Larangan berjalan dengan satu sandal</option>
+            <option value="4">Kaffaratul majelis</option>
+            <option value="5">Birrul walidain (berbakti kepada orang tua)</option>
+            <option value="6">Larangan melangkahi di hari Jum'at</option>
+            <option value="7">Ghadlul bashar untuk perempuan</option>
+          </select>
+        </div>
+
+        <div class="match-row">
+          <div class="item">D. HR. Abu Dawud no. 4859</div>
+          <select name="match4" id="match4">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="1">Meminta izin & salam sebelum masuk rumah</option>
+            <option value="2">Memberi kelapangan dalam majelis</option>
+            <option value="3">Larangan berjalan dengan satu sandal</option>
+            <option value="4">Kaffaratul majelis</option>
+            <option value="5">Birrul walidain (berbakti kepada orang tua)</option>
+            <option value="6">Larangan melangkahi di hari Jum'at</option>
+            <option value="7">Ghadlul bashar untuk perempuan</option>
+          </select>
+        </div>
+
+        <div class="match-row">
+          <div class="item">E. QS. Al-Isra: 23-24</div>
+          <select name="match5" id="match5">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="1">Meminta izin & salam sebelum masuk rumah</option>
+            <option value="2">Memberi kelapangan dalam majelis</option>
+            <option value="3">Larangan berjalan dengan satu sandal</option>
+            <option value="4">Kaffaratul majelis</option>
+            <option value="5">Birrul walidain (berbakti kepada orang tua)</option>
+            <option value="6">Larangan melangkahi di hari Jum'at</option>
+            <option value="7">Ghadlul bashar untuk perempuan</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- HASIL & TOMBOL -->
+      <div class="result-box" id="hasil">
+        📊 Hasil UTS: Bagian A (PG): <span id="skor-pg">0</span>/40 | Bagian B (PGK): <span id="skor-pgk">Dinilai</span>/30 | Bagian C (B/S): <span id="skor-bs">Dinilai</span>/10 | Bagian D (Jodoh): <span id="skor-match">Dinilai</span>/20<br>
+        <strong style="font-size:1.1rem">Total: <span id="skor-total">Dinilai Manual</span>/100</strong>
+      </div>
+
+      <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px">
+        <button type="button" class="btn-submit" onclick="hitungDanKirim()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn-sec" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn-sec" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn-sec" onclick="resetForm()">🔄 MULAI ULANG</button>
+      </div>
+
+      <!-- FORM TERSEMBUNYI UNTUK FORMSUBMIT.CO -->
+      <form id="formSubmit" action="https://formsubmit.co/Rsuci1620@gmail.com" method="POST" style="display:none">
+        <input type="hidden" name="_subject" value="🎓 UTS — Akhlak Lil Banat Juz 3 (Bab 1-7)">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="">
+        <input type="text" name="_honey" style="display:none">
+
+        <input type="hidden" name="Nama_Lengkap" id="f_nama">
+        <input type="hidden" name="NIS" id="f_nis">
+        <input type="hidden" name="Kelas" id="f_kelas">
+        <input type="hidden" name="Semester" id="f_semester">
+        <input type="hidden" name="Sekolah" value="SMP IT ABI Center">
+        <input type="hidden" name="Guru_Pengampu" value="Suci Rahmawati">
+        <input type="hidden" name="Tanggal_Ujian" id="f_tgl">
+        <input type="hidden" name="Email_Siswa" id="f_email">
+        <input type="hidden" name="Jenis_Ujian" value="Ujian Tengah Semester (UTS)">
+        <input type="hidden" name="Cakupan_Materi" value="Bab 1 (Pertemuan 1-3) & Bab 2 (Pertemuan 4-7)">
+
+        <!-- PG 1-20 -->
+        <input type="hidden" name="PG_1" id="f_pg1"><input type="hidden" name="PG_2" id="f_pg2"><input type="hidden" name="PG_3" id="f_pg3"><input type="hidden" name="PG_4" id="f_pg4"><input type="hidden" name="PG_5" id="f_pg5">
+        <input type="hidden" name="PG_6" id="f_pg6"><input type="hidden" name="PG_7" id="f_pg7"><input type="hidden" name="PG_8" id="f_pg8"><input type="hidden" name="PG_9" id="f_pg9"><input type="hidden" name="PG_10" id="f_pg10">
+        <input type="hidden" name="PG_11" id="f_pg11"><input type="hidden" name="PG_12" id="f_pg12"><input type="hidden" name="PG_13" id="f_pg13"><input type="hidden" name="PG_14" id="f_pg14"><input type="hidden" name="PG_15" id="f_pg15">
+        <input type="hidden" name="PG_16" id="f_pg16"><input type="hidden" name="PG_17" id="f_pg17"><input type="hidden" name="PG_18" id="f_pg18"><input type="hidden" name="PG_19" id="f_pg19"><input type="hidden" name="PG_20" id="f_pg20">
+
+        <!-- PG Kompleks 1-10 -->
+        <input type="hidden" name="PGK_1" id="f_pgk1"><input type="hidden" name="PGK_2" id="f_pgk2"><input type="hidden" name="PGK_3" id="f_pgk3"><input type="hidden" name="PGK_4" id="f_pgk4"><input type="hidden" name="PGK_5" id="f_pgk5">
+        <input type="hidden" name="PGK_6" id="f_pgk6"><input type="hidden" name="PGK_7" id="f_pgk7"><input type="hidden" name="PGK_8" id="f_pgk8"><input type="hidden" name="PGK_9" id="f_pgk9"><input type="hidden" name="PGK_10" id="f_pgk10">
+
+        <!-- Benar/Salah 1-5 -->
+        <input type="hidden" name="BS_1" id="f_bs1"><input type="hidden" name="BS_2" id="f_bs2"><input type="hidden" name="BS_3" id="f_bs3"><input type="hidden" name="BS_4" id="f_bs4"><input type="hidden" name="BS_5" id="f_bs5">
+
+        <!-- Menjodohkan 1-5 -->
+        <input type="hidden" name="Match_A" id="f_match1"><input type="hidden" name="Match_B" id="f_match2"><input type="hidden" name="Match_C" id="f_match3"><input type="hidden" name="Match_D" id="f_match4"><input type="hidden" name="Match_E" id="f_match5">
+
+        <!-- Skor -->
+        <input type="hidden" name="Skor_PG" id="f_skor_pg">
+        <input type="hidden" name="Skor_P GK" id="f_skor_pgk" value="Dinilai Manual">
+        <input type="hidden" name="Skor_Benar_Salah" id="f_skor_bs" value="Dinilai Manual">
+        <input type="hidden" name="Skor_Menjodohkan" id="f_skor_match" value="Dinilai Manual">
+        <input type="hidden" name="Total_Skor" id="f_skor_total">
+        <input type="hidden" name="Mata_Pelajaran" value="Akhlak Lil Banat Juz 3">
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer style="background:var(--green-dark);color:#b9d6cd;text-align:center;padding:24px;font-size:.85rem">
+  <div>© 2026 Suci Rahmawati — SMP IT ABI Center &nbsp;|&nbsp; 📧 <a href="mailto:Rsuci1620@gmail.com" style="color:#cfe6df">Rsuci1620@gmail.com</a></div>
+  <div style="font-style:italic;color:var(--gold);margin-top:8px">"Hiasilah dirimu dengan akhlak, sebelum hiasan yang lain."</div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  // Kunci Jawaban PG (20 soal)
+  const KUNCI_PG = {
+    pg1:'b', pg2:'a', pg3:'c', pg4:'b', pg5:'b',
+    pg6:'b', pg7:'c', pg8:'b', pg9:'b', pg10:'b',
+    pg11:'b', pg12:'b', pg13:'b', pg14:'b', pg15:'c',
+    pg16:'c', pg17:'b', pg18:'c', pg19:'b', pg20:'b'
+  };
+
+  // Kunci Jawaban PG Kompleks (10 soal) - array jawaban benar
+  const KUNCI_PGK = {
+    pgk1:['a','b','d','e'],
+    pgk2:['a','b','c'],
+    pgk3:['a','b','c','d'],
+    pgk4:['a','b','c','e'],
+    pgk5:['a','b','c','e'],
+    pgk6:['a','b','c','e'],
+    pgk7:['a','b','c','e'],
+    pgk8:['a','b','c','d'],
+    pgk9:['a','b','c','d'],
+    pgk10:['a','b','c','d']
+  };
+
+  // Kunci Jawaban Benar/Salah
+  const KUNCI_BS = {bs1:'salah', bs2:'benar', bs3:'salah', bs4:'benar', bs5:'salah'};
+
+  // Kunci Jawaban Menjodohkan
+  const KUNCI_MATCH = {match1:'1', match2:'2', match3:'3', match4:'4', match5:'5'};
+
+  function hitungSkorPG(){
+    let skor = 0;
+    for(let i=1;i<=20;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      if(el && el.value === KUNCI_PG[`pg${i}`]) skor += 2;
+    }
+    return skor;
+  }
+
+  function hitungSkorPGK(){
+    let skor = 0;
+    for(let i=1;i<=10;i++){
+      const checked = Array.from(document.querySelectorAll(`input[name="pgk${i}"]:checked`)).map(el => el.value).sort();
+      const kunci = [...KUNCI_PGK[`pgk${i}`]].sort();
+      if(checked.length === kunci.length && checked.every((v,idx) => v === kunci[idx])){
+        skor += 3;
+      }
+    }
+    return skor;
+  }
+
+  function hitungSkorBS(){
+    let skor = 0;
+    for(let i=1;i<=5;i++){
+      const el = document.querySelector(`input[name="bs${i}"]:checked`);
+      if(el && el.value === KUNCI_BS[`bs${i}`]) skor += 2;
+    }
+    return skor;
+  }
+
+  function hitungSkorMatch(){
+    let skor = 0;
+    for(let i=1;i<=5;i++){
+      const el = document.getElementById(`match${i}`);
+      if(el && el.value === KUNCI_MATCH[`match${i}`]) skor += 4;
+    }
+    return skor;
+  }
+
+  function validasiForm(){
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const semester = document.getElementById('semester').value;
+    const tgl = document.getElementById('tgl').value;
+
+    if(!nama || !nis || !kelas || !semester || !tgl){
+      alert('⚠️ Mohon lengkapi data peserta ujian terlebih dahulu!');
+      return false;
+    }
+
+    for(let i=1;i<=20;i++){
+      if(!document.querySelector(`input[name="pg${i}"]:checked`)){
+        alert(`⚠️ Soal PG nomor ${i} belum dijawab!`);
+        return false;
+      }
+    }
+
+    for(let i=1;i<=10;i++){
+      if(!document.querySelector(`input[name="pgk${i}"]:checked`)){
+        alert(`⚠️ Soal PG Kompleks nomor ${i} belum dijawab!`);
+        return false;
+      }
+    }
+
+    for(let i=1;i<=5;i++){
+      if(!document.querySelector(`input[name="bs${i}"]:checked`)){
+        alert(`⚠️ Soal Benar/Salah nomor ${i} belum dijawab!`);
+        return false;
+      }
+    }
+
+    for(let i=1;i<=5;i++){
+      if(!document.getElementById(`match${i}`).value){
+        alert(`⚠️ Soal Menjodohkan nomor ${i} belum dijawab!`);
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hitungDanKirim(){
+    if(!validasiForm()) return;
+
+    const skorPG = hitungSkorPG();
+    const skorPGK = hitungSkorPGK();
+    const skorBS = hitungSkorBS();
+    const skorMatch = hitungSkorMatch();
+    const total = skorPG + skorPGK + skorBS + skorMatch;
+
+    document.getElementById('skor-pg').textContent = skorPG;
+    document.getElementById('skor-pgk').textContent = skorPGK;
+    document.getElementById('skor-bs').textContent = skorBS;
+    document.getElementById('skor-match').textContent = skorMatch;
+    document.getElementById('skor-total').textContent = total;
+
+    // Pindahkan data ke form tersembunyi
+    document.getElementById('f_nama').value = document.getElementById('nama').value;
+    document.getElementById('f_nis').value = document.getElementById('nis').value;
+    document.getElementById('f_kelas').value = document.getElementById('kelas').value;
+    document.getElementById('f_semester').value = document.getElementById('semester').value;
+    document.getElementById('f_tgl').value = document.getElementById('tgl').value;
+    document.getElementById('f_email').value = document.getElementById('email').value;
+
+    for(let i=1;i<=20;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      document.getElementById(`f_pg${i}`).value = el ? el.value.toUpperCase() : '';
+    }
+    for(let i=1;i<=10;i++){
+      const checked = Array.from(document.querySelectorAll(`input[name="pgk${i}"]:checked`)).map(el => el.value.toUpperCase());
+      document.getElementById(`f_pgk${i}`).value = checked.join(', ');
+    }
+    for(let i=1;i<=5;i++){
+      const el = document.querySelector(`input[name="bs${i}"]:checked`);
+      document.getElementById(`f_bs${i}`).value = el ? el.value.toUpperCase() : '';
+    }
+    for(let i=1;i<=5;i++){
+      document.getElementById(`f_match${i}`).value = document.getElementById(`match${i}`).value;
+    }
+
+    document.getElementById('f_skor_pg').value = skorPG + '/40';
+    document.getElementById('f_skor_pgk').value = skorPGK + '/30';
+    document.getElementById('f_skor_bs').value = skorBS + '/10';
+    document.getElementById('f_skor_match').value = skorMatch + '/20';
+    document.getElementById('f_skor_total').value = total + '/100';
+
+    alert(`✅ Jawaban berhasil dikirim!\n\n📊 Skor UTS Anda:\n• Bagian A (PG): ${skorPG}/40\n• Bagian B (PGK): ${skorPGK}/30\n• Bagian C (B/S): ${skorBS}/10\n• Bagian D (Jodoh): ${skorMatch}/20\n━━━━━━━━━━━━━━━━━\n• TOTAL: ${total}/100\n\n📝 PG Kompleks, B/S, dan Menjodohkan akan diverifikasi manual oleh Ustadzah Suci Rahmawati.\n\n📧 Hasil telah dikirim ke email guru.`);
+
+    document.getElementById('formSubmit').submit();
+  }
+
+  function unduhPDF(){
+    alert('📥 Fitur unduh PDF akan segera tersedia.\nSilakan screenshot halaman ini atau gunakan Ctrl+P untuk mencetak.');
+    window.print();
+  }
+
+  function unduhSkor(){
+    const skorPG = document.getElementById('skor-pg').textContent;
+    const skorPGK = document.getElementById('skor-pgk').textContent;
+    const skorBS = document.getElementById('skor-bs').textContent;
+    const skorMatch = document.getElementById('skor-match').textContent;
+    const total = document.getElementById('skor-total').textContent;
+    const nama = document.getElementById('nama').value || 'Siswa';
+    const data = `HASIL UJIAN TENGAH SEMESTER (UTS)\nAKHLAK LIL BANAT JUZ 3\nBab 1-7 (Pertemuan 1-7)\n\nNama: ${nama}\n━━━━━━━━━━━━━━━━━\nBagian A (PG 20 soal): ${skorPG}/40\nBagian B (PGK 10 soal): ${skorPGK}/30\nBagian C (B/S 5 soal): ${skorBS}/10\nBagian D (Jodoh 5 soal): ${skorMatch}/20\n━━━━━━━━━━━━━━━━━\nTOTAL: ${total}/100\n\nTanggal: ${new Date().toLocaleDateString('id-ID')}`;
+    const blob = new Blob([data], {type:'text/plain'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor_UTS_${nama.replace(/\s+/g,'_')}.txt`;
+    a.click();
+  }
+
+  function resetForm(){
+    if(confirm('🔄 Yakin ingin mengulang ujian? Semua jawaban akan dihapus.')){
+      document.querySelectorAll('input[type="radio"], input[type="checkbox"]').forEach(r => r.checked = false);
+      document.querySelectorAll('select').forEach(s => s.value = '');
+      document.getElementById('skor-pg').textContent = '0';
+      document.getElementById('skor-pgk').textContent = 'Dinilai';
+      document.getElementById('skor-bs').textContent = 'Dinilai';
+      document.getElementById('skor-match').textContent = 'Dinilai';
+      document.getElementById('skor-total').textContent = 'Dinilai Manual';
+      window.scrollTo({top:0, behavior:'smooth'});
+    }
+  }
+
+  document.getElementById('tgl').valueAsDate = new Date();
+</script>
+
+</body>
+</html>

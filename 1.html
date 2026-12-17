@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 1: Adab Berjalan — Adab Masuk dan Keluar Rumah | Akhlak Lil Banat Juz 3</title>
+<style>
+  :root{
+    --green:#146b5c; --green-dark:#0d4f43; --gold:#c9a227;
+    --rose:#b76e79; --cream:#fbf7ef; --ink:#22302c; --line:#e5ddd0;
+    --soft:#f4efe4; --soft2:#f7f2e7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.8}
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--green-dark)}
+  a{color:var(--green);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+
+  /* NAVBAR */
+  .topnav{background:#fff;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:50}
+  .topnav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:12px 24px;gap:10px}
+  .brand{font-weight:700;color:var(--green-dark);font-size:1rem}
+  .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}
+  .navlinks a:hover{color:var(--gold)}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;padding:50px 0 40px}
+  .hero .label{display:inline-block;background:var(--gold);color:#3a2c05;font-size:.75rem;font-weight:700;padding:4px 14px;border-radius:20px;letter-spacing:.5px}
+  .hero h1{color:#fff;font-size:2.1rem;margin:14px 0 6px}
+  .hero .sub{font-size:1.1rem;color:#d9efe7;font-style:italic}
+  .hero .nav-bab{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+  .hero .nav-bab a{display:inline-block;padding:9px 18px;border-radius:25px;font-weight:600;font-size:.88rem}
+  .btn-gold{background:var(--gold);color:#3a2c05}
+  .btn-outline{border:2px solid #fff;color:#fff}
+
+  /* SECTIONS */
+  section{padding:40px 0}
+  .sec-label{color:var(--gold);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;margin-bottom:4px}
+  .sec-title{font-size:1.7rem;margin-bottom:20px}
+
+  /* BLOCKS */
+  .block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-bottom:22px;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  .block h3{margin-bottom:12px;font-size:1.2rem}
+  .block p{margin-bottom:12px}
+  .arabic{font-family:'Amiri','Traditional Arabic',serif;font-size:1.5rem;text-align:center;color:var(--green-dark);line-height:2.2;padding:10px;background:var(--soft);border-radius:8px;margin:12px 0}
+  .translation{font-style:italic;color:#555;text-align:center;font-size:.92rem;margin-bottom:14px}
+  .source{font-size:.8rem;color:#888;text-align:center;margin-top:-8px;margin-bottom:14px}
+
+  /* KEY CONCEPTS */
+  .key-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .key-card{background:var(--soft);border-left:4px solid var(--gold);border-radius:8px;padding:18px}
+  .key-card strong{color:var(--green-dark);display:block;margin-bottom:6px}
+
+  /* STUDY CASE */
+  .case{background:#fff8f0;border-left:4px solid var(--rose);border-radius:8px;padding:20px;margin:16px 0}
+  .case strong{color:var(--rose)}
+  .lesson{background:#eef7f2;border-left:4px solid var(--green);border-radius:8px;padding:16px;margin:14px 0;font-size:.95rem}
+  .lesson strong{color:var(--green-dark)}
+
+  /* TABLE */
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;margin:16px 0;box-shadow:0 3px 12px rgba(0,0,0,.04)}
+  th{background:var(--green-dark);color:#fff;padding:12px 14px;text-align:left;font-size:.92rem}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:.92rem;vertical-align:top}
+  tr:hover td{background:var(--soft2)}
+
+  /* TIPS */
+  .tips{background:#f7ecd4;border:1px dashed var(--gold);border-radius:10px;padding:20px;margin:16px 0}
+  .tips strong{color:#8a6d1a}
+  .tips ul{margin-left:20px}
+
+  /* WARNING */
+  .warn{background:#fbe9ec;border-left:4px solid var(--rose);border-radius:8px;padding:16px;margin:16px 0}
+  .warn strong{color:var(--rose)}
+
+  /* VIDEO PLACEHOLDER */
+  .video-box{background:#000;color:#fff;border-radius:10px;padding:40px 20px;text-align:center;margin:16px 0}
+  .video-box .play{font-size:3rem;margin-bottom:10px}
+
+  /* REFERENCES */
+  .refs{background:var(--soft);border-radius:10px;padding:22px;margin:16px 0}
+  .refs ol{margin-left:22px;font-size:.9rem}
+  .refs li{margin-bottom:6px}
+
+  /* NAV BOTTOM */
+  .nav-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:20px 0;border-top:1px solid var(--line);margin-top:20px;font-size:.9rem}
+
+  /* QUIZ */
+  .quiz{background:#fff;border:2px solid var(--green);border-radius:14px;padding:30px;margin-top:30px}
+  .quiz h2{color:var(--green-dark);margin-bottom:6px}
+  .quiz .sub{color:#666;margin-bottom:20px;font-size:.92rem}
+  .quiz .warn-form{background:#fbe9ec;border-left:4px solid var(--rose);padding:12px 16px;border-radius:6px;margin-bottom:18px;font-size:.9rem}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .form-row.full{grid-template-columns:1fr}
+  .form-row label{font-weight:600;font-size:.88rem;color:var(--green-dark);display:block;margin-bottom:4px}
+  .form-row input,.form-row select,.form-row textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;font-size:.92rem;font-family:inherit}
+  .form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--green)}
+
+  .q-block{background:var(--soft);border-radius:10px;padding:18px;margin-bottom:14px}
+  .q-block .q-title{font-weight:700;color:var(--green-dark);margin-bottom:10px}
+  .q-block label{display:block;padding:8px 12px;margin:4px 0;background:#fff;border-radius:6px;cursor:pointer;font-size:.9rem;border:1px solid var(--line)}
+  .q-block label:hover{background:var(--soft2)}
+  .q-block input[type="radio"]{margin-right:8px}
+  .q-block textarea{width:100%;min-height:100px;padding:10px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:.92rem;margin-top:6px}
+
+  .btn-submit{background:var(--green);color:#fff;padding:12px 26px;border:none;border-radius:30px;font-weight:700;cursor:pointer;font-size:.95rem;margin-right:8px}
+  .btn-submit:hover{background:var(--green-dark)}
+  .btn-sec{background:#fff;color:var(--green);border:2px solid var(--green);padding:10px 22px;border-radius:30px;font-weight:700;cursor:pointer;font-size:.9rem}
+
+  .result-box{background:var(--soft);border-radius:10px;padding:18px;margin-top:16px;font-weight:700;color:var(--green-dark)}
+
+  @media(max-width:700px){
+    .form-row{grid-template-columns:1fr}
+    .hero h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="topnav">
+  <div class="wrap">
+    <div class="brand">📗 Akhlak Lil Banat Juz 3</div>
+    <nav class="navlinks">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#about">Tentang</a>
+      <a href="index.html#toc">Daftar Bab</a>
+      <a href="index.html#author">Penulis</a>
+      <a href="index.html#respon">Respon</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <span class="label">BAB 1 • PERTEMUAN 1</span>
+    <h1>Adab Berjalan: Adab Masuk dan Keluar Rumah</h1>
+    <div class="sub">Memahami prinsip, dalil, dan praktik adab seorang muslimah ketika memasuki dan meninggalkan rumah — fondasi akhlak sehari-hari yang bersumber dari Al-Qur'an dan Sunnah.</div>
+    <div class="nav-bab">
+      <a class="btn-outline" href="index.html">← Kembali ke Daftar Bab</a>
+      <a class="btn-gold" href="#mulai">📖 Mulai Membaca</a>
+      <a class="btn-outline" href="2.html">Pertemuan 2 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PENDAHULUAN ================= -->
+<section id="mulai">
+  <div class="wrap">
+    <div class="sec-label">Pendahuluan</div>
+    <h2 class="sec-title">Mengapa Adab Masuk dan Keluar Rumah Penting?</h2>
+    <div class="block">
+      <p>Rumah dalam Islam bukan sekadar tempat berteduh, melainkan <strong>madrasatul ula</strong> (sekolah pertama) bagi seorang muslimah. Dari rumahlah akhlak seorang gadis dibentuk, dan dari rumah pula ia melangkah ke dunia luar. Oleh karena itu, Islam mengajarkan adab yang sangat rinci ketika seorang muslimah <em>memasuki</em> dan <em>keluar</em> dari rumahnya — karena kedua momen tersebut adalah pintu gerbang interaksi sosial yang pertama.</p>
+      <p>Adab masuk rumah mencakup cara meminta izin, mengucapkan salam, menjaga aurat anggota keluarga, serta menghormati privasi. Sementara adab keluar rumah mencakup niat yang lurus, doa perlindungan, penampilan yang sopan, dan langkah kaki yang tawadhu'. Keduanya merupakan cerminan keimanan seorang muslimah, sebagaimana sabda Rasulullah ﷺ:</p>
+      <div class="arabic">الْإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً فَأَفْضَلُهَا قَوْلُ لَا إِلَهَ إِلَّا اللَّهُ وَأَدْنَاهَا إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ</div>
+      <div class="translation">"Iman itu memiliki tujuh puluh lebih cabang. Yang paling utama adalah ucapan La ilaha illallah, dan yang paling rendah adalah menyingkirkan gangguan dari jalan. Dan malu (al-haya') adalah salah satu cabang iman."</div>
+      <div class="source">HR. Muslim no. 35</div>
+      <p>Dalam konteks pendidikan siswi SMP IT, penguasaan adab ini menjadi landasan bagi bab-bab berikutnya: adab duduk, adab berbicara, dan adab makan. Seorang gadis yang terbiasa beradab di rumahnya, insyaAllah akan beradab di mana pun ia berada.</p>
+    </div>
+
+    <!-- VIDEO PLACEHOLDER -->
+    <div class="block">
+      <h3>🎬 Video: Indahnya Adab Masuk dan Keluar Rumah dalam Islam</h3>
+      <p>Simak video berikut untuk memahami mengapa adab masuk dan keluar rumah merupakan bagian dari iman seorang muslimah.</p>
+      <div class="video-box">
+        <div class="play">▶</div>
+        <div>Sumber: Youtube / Kanal Pendidikan Islam</div>
+      </div>
+    </div>
+
+    <!-- KONSEP KUNCI -->
+    <div class="block">
+      <h3>🔑 Konsep Kunci</h3>
+      <div class="key-grid">
+        <div class="key-card"><strong>Adab Masuk Rumah</strong>Serangkaian tata krama islami ketika memasuki rumah sendiri maupun rumah orang lain, meliputi salam, istiadzan (meminta izin), dan menjaga aurat.</div>
+        <div class="key-card"><strong>Adab Keluar Rumah</strong>Tata krama ketika meninggalkan rumah, meliputi niat karena Allah, membaca doa keluar rumah, dan menjaga penampilan serta langkah kaki.</div>
+        <div class="key-card"><strong>Al-Istidzan (استئذان)</strong>Meminta izin sebelum masuk ke ruangan atau rumah orang lain, terutama pada tiga waktu aurat (QS. An-Nur: 58).</div>
+        <div class="key-card"><strong>Al-Haya' (الحياء)</strong>Rasa malu yang merupakan cabang iman — menjadi pondasi seluruh adab seorang muslimah.</div>
+      </div>
+    </div>
+
+    <!-- STUDI KASUS -->
+    <div class="case">
+      <strong>📖 Studi Kasus 1: Lupa Salam Ketika Masuk Rumah</strong>
+      <p>Aisyah, siswi kelas VIII SMP IT ABI Center, pulang sekolah dengan tergesa-gesa. Ia langsung masuk ke kamarnya tanpa mengucapkan salam dan tanpa mengetuk pintu kamar orang tuanya yang sedang beristirahat. Ternyata ibunya sedang berganti pakaian. Sang ibu terkejut dan menasihati Aisyah dengan lembut tentang adab masuk rumah.</p>
+    </div>
+    <div class="lesson">
+      <strong>💡 Pembelajaran:</strong>
+      <p>Kelalaian mengucapkan salam dan meminta izin dapat mengganggu privasi anggota keluarga. Rasulullah ﷺ mengajarkan agar kita mengucapkan salam <em>meskipun</em> masuk ke rumah sendiri, karena salam adalah doa keselamatan dan keberkahan. (QS. An-Nur: 61)</p>
+    </div>
+
+    <!-- REFLEKSI -->
+    <div class="block">
+      <h3>💭 Refleksi untuk Siswi Muslimah</h3>
+      <p>Sebagai siswi SMP yang mulai beranjak remaja, kamu berada pada fase di mana aurat dan privasi menjadi semakin penting untuk dijaga — baik auratmu sendiri maupun aurat anggota keluargamu. Mulailah dari hal kecil: <em>ketuk pintu kamar orang tuamu sebelum masuk, ucapkan salam ketika pulang sekolah, dan bacalah doa ketika keluar rumah.</em> Adab kecil yang konsisten akan membentuk kepribadian muslimah yang mulia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.1 LANDASAN SYAR'I ================= -->
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 1.1</div>
+    <h2 class="sec-title">Landasan Syar'i Adab Masuk dan Keluar Rumah</h2>
+    <div class="block">
+      <p>Setiap adab dalam Islam memiliki landasan yang kuat dari <strong>Al-Qur'an, As-Sunnah, Ijma' Ulama, dan Qiyas</strong>. Memahami landasan ini penting agar seorang muslimah tidak hanya menjalankan adab sebagai kebiasaan, tetapi sebagai bentuk ketaatan kepada Allah ﷻ.</p>
+    </div>
+
+    <!-- AL-QUR'AN -->
+    <div class="block">
+      <h3>1.1.1 Dalil dari Al-Qur'an</h3>
+
+      <h4 style="margin-top:14px">a. QS. An-Nur [24]: 27 — Perintah Meminta Izin & Salam</h4>
+      <div class="arabic">يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَدْخُلُوا بُيُوتًا غَيْرَ بُيُوتِكُمْ حَتَّىٰ تَسْتَأْنِسُوا وَتُسَلِّمُوا عَلَىٰ أَهْلِهَا ۚ ذَٰلِكُمْ خَيْرٌ لَّكُمْ لَعَلَّكُمْ تَذَكَّرُونَ</div>
+      <div class="translation">"Wahai orang-orang yang beriman! Janganlah kamu memasuki rumah yang bukan rumahmu sebelum meminta izin dan memberi salam kepada penghuninya. Yang demikian itu lebih baik bagimu, agar kamu (selalu) ingat."</div>
+      <div class="source">QS. An-Nur [24]: 27</div>
+      <p><strong>Tafsir ringkas (Ibnu Katsir):</strong> Ayat ini memerintahkan dua hal sebelum memasuki rumah orang lain: <em>istidzan</em> (meminta izin) dan <em>salam</em>. Kata <em>tasta'nisu</em> (تستأنسوا) bermakna meminta izin dengan cara yang baik hingga penghuni rumah merasa senang (uns) dengan kehadiranmu.</p>
+
+      <h4 style="margin-top:14px">b. QS. An-Nur [24]: 58 — Tiga Waktu Aurat</h4>
+      <div class="arabic">يَا أَيُّهَا الَّذِينَ آمَنُوا لِيَسْتَأْذِنكُمُ الَّذِينَ مَلَكَتْ أَيْمَانُكُمْ وَالَّذِينَ لَمْ يَبْلُغُوا الْحُلُمَ مِنكُمْ ثَلَاثَ مَرَّاتٍ ۚ مِّن قَبْلِ صَلَاةِ الْفَجْرِ وَحِينَ تَضَعُونَ ثِيَابَكُم مِّنَ الظَّهِيرَةِ وَمِن بَعْدِ صَلَاةِ الْعِشَاءِ ۚ ثَلَاثُ عَوْرَاتٍ لَّكُمْ</div>
+      <div class="translation">"Wahai orang-orang yang beriman! Hendaklah hamba sahaya (laki-laki dan perempuan) yang kamu miliki, dan anak-anak yang belum baligh di antara kamu, meminta izin kepada kamu tiga kali (dalam satu hari) yaitu: sebelum salat Subuh, ketika kamu menanggalkan pakaian (luar)mu di tengah hari, dan sesudah salat Isya. (Itu adalah) tiga aurat bagimu."</div>
+      <div class="source">QS. An-Nur [24]: 58</div>
+      <p><strong>Hikmah:</strong> Tiga waktu tersebut adalah waktu di mana aurat sering terbuka — sebelum Subuh (masih tidur/bangun tidur), tengah hari (istirahat/berganti pakaian), dan sesudah Isya (sudah bersiap tidur). Adab ini berlaku pula bagi anak-anak yang sudah <em>tamyiz</em> (mampu membedakan) terhadap aurat orang tua.</p>
+
+      <h4 style="margin-top:14px">c. QS. An-Nur [24]: 61 — Salam Ketika Masuk Rumah Sendiri</h4>
+      <div class="arabic">فَإِذَا دَخَلْتُم بُيُوتًا فَسَلِّمُوا عَلَىٰ أَنفُسِكُمْ تَحِيَّةً مِّنْ عِندِ اللَّهِ مُبَارَكَةً طَيِّبَةً</div>
+      <div class="translation">"Maka apabila kamu memasuki (suatu rumah dari) rumah-rumah (ini) hendaklah kamu memberi salam kepada (penghuninya yang berarti memberi salam) kepada dirimu sendiri, salam yang ditetapkan dari sisi Allah, yang diberi berkat lagi baik."</div>
+      <div class="source">QS. An-Nur [24]: 61</div>
+    </div>
+
+    <!-- HADITS -->
+    <div class="block">
+      <h3>1.1.2 Dalil dari As-Sunnah</h3>
+
+      <p><strong>① Hadits tentang Salam ketika Masuk Rumah</strong></p>
+      <div class="arabic">يَا بُنَيَّ إِذَا دَخَلْتَ عَلَى أَهْلِكَ فَسَلِّمْ يَكُنْ بَرَكَةً عَلَيْكَ وَعَلَى أَهْلِ بَيْتِكَ</div>
+      <div class="translation">"Wahai anakku, jika kamu memasuki (rumah) keluargamu, ucapkanlah salam, niscaya itu menjadi keberkahan bagimu dan bagi penghuni rumahmu."</div>
+      <div class="source">HR. Tirmidzi no. 2698 — Hasan</div>
+
+      <p><strong>② Hadits tentang Meminta Izin Tiga Kali</strong></p>
+      <div class="arabic">الِاسْتِئْذَانُ ثَلَاثٌ فَإِنْ أُذِنَ لَكَ وَإِلَّا فَارْجِعْ</div>
+      <div class="translation">"Meminta izin itu tiga kali. Jika diizinkan (masuk), (maka masuklah). Jika tidak, maka kembalilah."</div>
+      <div class="source">HR. Bukhari no. 6245 & Muslim no. 2153</div>
+
+      <p><strong>③ Hadits Doa Keluar Rumah</strong></p>
+      <div class="arabic">بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</div>
+      <div class="translation">"Dengan nama Allah, aku bertawakal kepada Allah, dan tidak ada daya dan kekuatan kecuali dengan pertolongan Allah."</div>
+      <div class="source">HR. Abu Dawud no. 5095 — Shahih</div>
+      <p>Rasulullah ﷺ bersabda: <em>"Jika seseorang keluar rumah lalu membaca doa ini, dikatakan kepadanya: 'Engkau telah dicukupi, dicukupi, dan dilindungi.' Maka setan pun menyingkir darinya."</em> (HR. Abu Dawud, Tirmidzi)</p>
+
+      <p><strong>④ Hadits tentang Tidak Mengintip Rumah Orang Lain</strong></p>
+      <div class="arabic">مَنِ اطَّلَعَ فِي بَيْتِ قَوْمٍ بِغَيْرِ إِذْنِهِمْ فَقَدْ حَلَّ لَهُمْ أَنْ يَفْقَؤُوا عَيْنَهُ</div>
+      <div class="translation">"Barangsiapa mengintip ke dalam rumah suatu kaum tanpa izin mereka, maka halal bagi mereka untuk mencungkil matanya."</div>
+      <div class="source">HR. Muslim no. 2158</div>
+    </div>
+
+    <!-- REFERENSI -->
+    <div class="refs">
+      <h3>📚 Referensi Tafsir & Hadits</h3>
+      <ol>
+        <li>Ibnu Katsir, <em>Tafsir Al-Qur'an al-'Azhim</em>, Juz 6, Tafsir QS. An-Nur: 27-29.</li>
+        <li>Al-Qurthubi, <em>Al-Jami' li Ahkam Al-Qur'an</em>, Juz 12.</li>
+        <li>Imam An-Nawawi, <em>Riyadhush Shalihin</em>, Bab Adab Meminta Izin.</li>
+        <li>Ibnu Hajar Al-Asqalani, <em>Fathul Bari</em>, Syarah Shahih Bukhari, Kitab Al-Istidzan.</li>
+        <li>Muhammad bin Shalih Al-Utsaimin, <em>Syarh Riyadhus Shalihin</em>, Bab Adab Masuk Rumah.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.2 ADAB MASUK RUMAH ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 1.2</div>
+    <h2 class="sec-title">Adab Masuk Rumah</h2>
+    <div class="block">
+      <p>Adab masuk rumah terbagi menjadi dua kondisi: <strong>masuk ke rumah sendiri</strong> dan <strong>masuk ke rumah orang lain</strong>. Keduanya memiliki tata krama yang diajarkan Rasulullah ﷺ.</p>
+
+      <h3>1.2.1 Adab Masuk Rumah Sendiri</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab</th><th>Dalil / Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Mengucapkan Salam</strong></td><td>QS. An-Nur: 61. Salam diucapkan meskipun rumah kosong, karena salam adalah doa keberkahan.</td></tr>
+        <tr><td>2</td><td><strong>Masuk dengan Kaki Kanan</strong></td><td>Sunnah Rasulullah ﷺ memulai sesuatu yang baik dengan anggota badan kanan. (HR. Bukhari no. 168)</td></tr>
+        <tr><td>3</td><td><strong>Membaca Doa Masuk Rumah</strong></td><td>"Bismillahi walajna, wa billahi kharajna, wa 'alallahi tawakkalna." (HR. Abu Dawud)</td></tr>
+        <tr><td>4</td><td><strong>Meminta Izin kepada Keluarga</strong></td><td>Sebelum masuk kamar orang tua atau saudara, terutama pada 3 waktu aurat (QS. An-Nur: 58).</td></tr>
+        <tr><td>5</td><td><strong>Mengetuk Pintu Kamar</strong></td><td>Mengikuti adab istidzan 3 kali. Jika tidak diizinkan, kembali dengan lapang dada.</td></tr>
+      </table>
+
+      <h3 style="margin-top:20px">1.2.2 Adab Masuk Rumah Orang Lain</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab</th><th>Dalil / Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Meminta Izin 3 Kali</strong></td><td>HR. Bukhari-Muslim. Jika setelah 3 kali tidak ada jawaban, pulanglah.</td></tr>
+        <tr><td>2</td><td><strong>Mengucapkan Salam dengan Keras</strong></td><td>"Assalamu'alaikum, bolehkah saya masuk?" — cukup didengar penghuni, tidak berteriak.</td></tr>
+        <tr><td>3</td><td><strong>Tidak Mengintip</strong></td><td>HR. Muslim no. 2158. Dilarang mengintip ke dalam rumah sebelum diizinkan.</td></tr>
+        <tr><td>4</td><td><strong>Berdiri di Samping Pintu</strong></td><td>Tidak berdiri tepat di depan pintu agar tidak melihat isi rumah saat pintu dibuka. (HR. Abu Dawud)</td></tr>
+        <tr><td>5</td><td><strong>Menyebutkan Nama & Tujuan</strong></td><td>Contoh: "Assalamu'alaikum, saya Fatimah, teman Aisyah. Boleh saya masuk?"</td></tr>
+        <tr><td>6</td><td><strong>Menerima Penolakan dengan Lapang Dada</strong></td><td>Jika penghuni sedang tidak bisa menerima tamu, pulanglah tanpa marah. (QS. An-Nur: 28)</td></tr>
+      </table>
+
+      <div class="tips">
+        <strong>💡 Tips Praktis untuk Siswi SMP:</strong>
+        <ul>
+          <li>Biasakan mengetuk pintu kamar orang tua <strong>3 kali</strong> dengan jarak waktu yang cukup, bukan mengetuk cepat-cepat.</li>
+          <li>Jika orang tua sedang tidur atau istirahat, tunggulah di luar atau datang kembali nanti.</li>
+          <li>Saat pulang sekolah, ucapkan <strong>"Assalamu'alaikum warahmatullahi wabarakatuh"</strong> sebelum membuka pintu.</li>
+          <li>Jika rumah kosong, tetap ucapkan salam: <em>"Assalamu'alaina wa 'ala 'ibadillahish-shalihin."</em></li>
+        </ul>
+      </div>
+
+      <!-- STUDI KASUS 2 -->
+      <div class="case">
+        <strong>📖 Studi Kasus 2: Tamu yang Beradab</strong>
+        <p>Khadijah diundang belajar kelompok ke rumah Aisyah. Sesampainya di depan pagar, Khadijah mengucapkan salam dengan suara yang cukup didengar. Ia menunggu di samping pintu (tidak mengintip). Setelah diizinkan masuk, ia melepas sandal di tempat yang disediakan dan mengikuti Aisyah ke ruang belajar. Ibu Aisyah memuji Khadijah karena adabnya yang baik.</p>
+      </div>
+      <div class="lesson">
+        <strong>💡 Pembelajaran:</strong>
+        <p>Adab tamu yang baik dimulai sejak di depan pintu. Rasulullah ﷺ bersabda: <em>"Seandainya aku diundang ke kaki (makanan) kambing atau hati, aku akan mendatanginya; dan seandainya aku dihadiahkan kaki atau hati, aku akan menerimanya."</em> (HR. Bukhari) — menunjukkan beliau ﷺ sangat menghargai undangan dan menjaga adab sebagai tamu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.3 ADAB KELUAR RUMAH ================= -->
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 1.3</div>
+    <h2 class="sec-title">Adab Keluar Rumah</h2>
+    <div class="block">
+      <p>Keluar rumah adalah momen seorang muslimah berinteraksi dengan dunia luar. Islam mengajarkan agar setiap langkah keluar rumah dilandasi niat yang benar dan disertai doa perlindungan.</p>
+
+      <h3>1.3.1 Niat yang Lurus</h3>
+      <p>Sebelum keluar rumah, luruskan niat. Rasulullah ﷺ bersabda:</p>
+      <div class="arabic">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ</div>
+      <div class="translation">"Sesungguhnya setiap amal tergantung pada niatnya."</div>
+      <div class="source">HR. Bukhari no. 1 & Muslim no. 1907</div>
+      <p>Niatkan keluar rumah untuk <em>thalabul 'ilmi</em> (menuntut ilmu), silaturahmi, atau keperluan yang bermanfaat. Jika niat karena Allah, setiap langkah akan bernilai pahala.</p>
+
+      <h3>1.3.2 Doa Keluar Rumah</h3>
+      <div class="arabic">بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</div>
+      <div class="translation">"Dengan nama Allah, aku bertawakal kepada Allah, dan tidak ada daya dan kekuatan kecuali dengan pertolongan Allah."</div>
+      <div class="source">HR. Abu Dawud no. 5095 — Shahih</div>
+
+      <h3>1.3.3 Tata Krama Keluar Rumah bagi Muslimah</h3>
+      <table>
+        <tr><th style="width:50px">No</th><th>Adab</th><th>Dalil / Penjelasan</th></tr>
+        <tr><td>1</td><td><strong>Memakai Pakaian Sopan & Menutup Aurat</strong></td><td>QS. Al-Ahzab: 59. Aurat wanita muslimah adalah seluruh tubuh kecuali wajah dan telapak tangan (menurut jumhur ulama).</td></tr>
+        <tr><td>2</td><td><strong>Tidak Berhias Berlebih (Tabarruj)</strong></td><td>QS. Al-Ahzab: 33. Dilarang bertabarruj (berhias berlebihan) seperti wanita jahiliyah.</td></tr>
+        <tr><td>3</td><td><strong>Tidak Memakai Wewangian Menyengat</strong></td><td>"Wanita mana pun yang memakai parfum lalu melewati suatu kaum agar mereka mencium wanginya, maka ia adalah pezina." (HR. An-Nasa'i no. 5126)</td></tr>
+        <tr><td>4</td><td><strong>Izin kepada Orang Tua / Suami</strong></td><td>Ridha orang tua adalah ridha Allah. Mintalah izin dengan sopan sebelum keluar.</td></tr>
+        <tr><td>5</td><td><strong>Keluar dengan Kaki Kiri</strong></td><td>Sunnah memulai keluar (sesuatu yang "keluar" dari tempat) dengan kaki kiri.</td></tr>
+        <tr><td>6</td><td><strong>Menjaga Pandangan (Ghadlul Bashar)</strong></td><td>QS. An-Nur: 31. Muslimah juga diperintahkan menjaga pandangan.</td></tr>
+        <tr><td>7</td><td><strong>Berjalan dengan Tawadhu' (Rendah Hati)</strong></td><td>QS. Al-Furqan: 63 — "Hamba-hamba Allah Yang Maha Pengasih itu berjalan di atas bumi dengan rendah hati."</td></tr>
+      </table>
+
+      <div class="warn">
+        <strong>⚠️ Kesalahan yang Sering Terjadi:</strong>
+        <ul style="margin-left:20px;margin-top:8px">
+          <li>Keluar rumah tanpa izin orang tua, terutama untuk hal yang tidak darurat.</li>
+          <li>Memakai pakaian ketat atau transparan saat keluar rumah.</li>
+          <li>Memakai parfum menyengat saat pergi ke tempat umum.</li>
+          <li>Berjalan dengan berlenggak-lenggok (QS. Luqman: 19).</li>
+          <li>Lupa membaca doa keluar rumah.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.4 PERBANDINGAN ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 1.4</div>
+    <h2 class="sec-title">Perbandingan: Adab Islami vs Kebiasaan Modern</h2>
+    <div class="block">
+      <p>Berikut perbandingan antara adab masuk-keluar rumah menurut Islam dengan kebiasaan yang sering terjadi di masyarakat modern. Tabel ini membantu siswi memahami mana yang sesuai syariat dan mana yang perlu diluruskan.</p>
+      <table>
+        <tr><th>Aspek</th><th>Adab Islami</th><th>Kebiasaan Modern (Sering Keliru)</th></tr>
+        <tr><td><strong>Masuk rumah sendiri</strong></td><td>Ucapkan salam, baca doa, masuk kaki kanan</td><td>Langsung masuk tanpa salam, terutama jika rumah kosong</td></tr>
+        <tr><td><strong>Masuk kamar orang tua</strong></td><td>Ketuk pintu, ucapkan salam, tunggu izin</td><td>Langsung masuk tanpa izin karena "merasa dekat"</td></tr>
+        <tr><td><strong>Mengetuk pintu tamu</strong></td><td>3 kali dengan jarak waktu, berdiri di samping pintu</td><td>Mengetuk cepat berulang-ulang atau langsung mengintip</td></tr>
+        <tr><td><strong>Keluar rumah</strong></td><td>Baca doa, niat karena Allah, pakaian sopan</td><td>Cepat-cepat keluar tanpa doa, pakaian seadanya</td></tr>
+        <tr><td><strong>Penampilan di luar</strong></td><td>Menutup aurat, tidak tabarruj, tidak parfum menyengat</td><td>Berhias berlebihan, parfum menyengat, pakaian ketat</td></tr>
+        <tr><td><strong>Sikap terhadap tetangga</strong></td><td>Ucapkan salam, jaga pandangan, tidak mengintip</td><td>Cuek, tidak kenal tetangga, atau malah kepo urusan tetangga</td></tr>
+        <tr><td><strong>Kembali ke rumah</strong></td><td>Ucapkan salam, lepaskan sandal rapi, segera ganti pakaian</td><td>Melempar sandal, langsung rebahan tanpa ganti pakaian</td></tr>
+      </table>
+      <p>Dari tabel di atas, jelas bahwa Islam mengajarkan adab yang <em>komprehensif</em> — bukan hanya soal sopan santun, tetapi juga perlindungan diri, penghormatan privasi, dan bentuk ketaatan kepada Allah ﷻ.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.5 KISAH TELADAN ================= -->
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Bab 1.5</div>
+    <h2 class="sec-title">Kisah Teladan dari Rumah Rasulullah ﷺ</h2>
+    <div class="block">
+      <h3>🌸 Kisah 1: Rasulullah ﷺ yang Selalu Mengucapkan Salam</h3>
+      <p>Anas bin Malik radhiyallahu 'anhu meriwayatkan bahwa Rasulullah ﷺ bersabda:</p>
+      <div class="arabic">يَا بُنَيَّ إِذَا دَخَلْتَ عَلَى أَهْلِكَ فَسَلِّمْ</div>
+      <div class="translation">"Wahai anakku, jika kamu memasuki keluargamu, ucapkanlah salam."</div>
+      <div class="source">HR. Tirmidzi no. 2698</div>
+      <p>Rasulullah ﷺ sendiri ketika masuk rumah beliau selalu mengucapkan salam, meskipun yang ada di dalam hanya istri atau anak-anak beliau. Ini menunjukkan bahwa salam bukan formalitas, tetapi <strong>doa keberkahan</strong> untuk penghuni rumah.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 2: Adab Aisyah radhiyallahu 'anha</h3>
+      <p>Aisyah radhiyallahu 'anha, istri Rasulullah ﷺ yang dikenal sangat menjaga adab, tidak pernah keluar rumah kecuali dengan izin Rasulullah ﷺ dan dengan pakaian yang menutup aurat sempurna. Beliau adalah teladan bagi muslimah dalam menjaga kehormatan diri di dalam maupun di luar rumah.</p>
+
+      <h3 style="margin-top:20px">🌸 Kisah 3: Fatimah Az-Zahra — Putri yang Beradab</h3>
+      <p>Fatimah radhiyallahu 'anha, putri tercinta Rasulullah ﷺ, dikenal sangat menjaga adab di rumah. Beliau tidak pernah keluar rumah tanpa keperluan mendesak, dan ketika keluar, beliau berjalan dengan tawadhu' — tidak berlenggak-lenggok, tidak menarik perhatian. Rasulullah ﷺ bersabda: <em>"Fatimah adalah bagian dari diriku."</em> (HR. Bukhari-Muslim)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1.6 IMPLEMENTASI ================= -->
+<section>
+  <div class="wrap">
+    <div class="sec-label">Bab 1.6</div>
+    <h2 class="sec-title">Implementasi dalam Kehidupan Siswi SMP IT</h2>
+    <div class="block">
+      <p>Berikut contoh konkret penerapan adab masuk dan keluar rumah dalam keseharian siswi SMP IT ABI Center:</p>
+
+      <table>
+        <tr><th style="width:180px">Situasi</th><th>Adab yang Diterapkan</th><th>Dalil</th></tr>
+        <tr><td><strong>Pulang sekolah</strong></td><td>Ucapkan salam di depan pintu, lepaskan sandal rapi, ganti seragam dengan pakaian rumah yang sopan, cium tangan orang tua.</td><td>QS. An-Nur: 61; Hadits Tirmidzi</td></tr>
+        <tr><td><strong>Masuk kamar orang tua</strong></td><td>Ketuk pintu 3 kali dengan jarak waktu, ucapkan salam, tunggu izin, masuk dengan kaki kanan.</td><td>QS. An-Nur: 58; HR. Bukhari</td></tr>
+        <tr><td><strong>Keluar ke sekolah</strong></td><td>Minta izin orang tua, baca doa keluar rumah, pakai seragam rapi, keluar dengan kaki kiri.</td><td>HR. Abu Dawud</td></tr>
+        <tr><td><strong>Bertamu ke rumah teman</strong></td><td>Ucapkan salam di pagar/pintu, sebut nama & tujuan, tunggu izin, berdiri di samping pintu, tidak mengintip.</td><td>QS. An-Nur: 27; HR. Muslim</td></tr>
+        <tr><td><strong>Keluar ke pasar/mall</strong></td><td>Pakai jilbab syar'i, tidak parfum menyengat, didampingi mahram jika jauh, jaga pandangan.</td><td>QS. Al-Ahzab: 33, 59</td></tr>
+        <tr><td><strong>Malam hari (setelah Isya)</strong></td><td>Tidak keluar rumah tanpa keperluan mendesak, karena ini salah satu waktu aurat (QS. An-Nur: 58).</td><td>QS. An-Nur: 58</td></tr>
+      </table>
+
+      <div class="tips">
+        <strong>💡 Tantangan 7 Hari Adab Masuk-Keluar Rumah:</strong>
+        <ol style="margin-left:20px;margin-top:8px">
+          <li><strong>Hari 1:</strong> Ucapkan salam setiap masuk rumah (meskipun kosong).</li>
+          <li><strong>Hari 2:</strong> Baca doa keluar rumah setiap pagi sebelum sekolah.</li>
+          <li><strong>Hari 3:</strong> Ketuk pintu kamar orang tua sebelum masuk.</li>
+          <li><strong>Hari 4:</strong> Pakai pakaian sopan saat keluar, meskipun hanya ke warung.</li>
+          <li><strong>Hari 5:</strong> Minta izin orang tua sebelum keluar rumah.</li>
+          <li><strong>Hari 6:</strong> Tidak mengintip ke kamar saudara/orang tua.</li>
+          <li><strong>Hari 7:</strong> Evaluasi diri: adab mana yang sudah konsisten, mana yang perlu diperbaiki?</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KESIMPULAN ================= -->
+<section style="background:#fff">
+  <div class="wrap">
+    <div class="sec-label">Kesimpulan</div>
+    <h2 class="sec-title">Rangkuman Pertemuan 1</h2>
+    <div class="block">
+      <p>Adab masuk dan keluar rumah merupakan <strong>pondasi akhlak seorang muslimah</strong> yang bersumber dari Al-Qur'an (terutama QS. An-Nur: 27-29, 58, 61) dan Sunnah Rasulullah ﷺ. Penguasaan adab ini bukan sekadar tata krama sosial, tetapi bentuk ketaatan kepada Allah ﷻ dan cerminan keimanan.</p>
+      <p>Poin-poin penting pertemuan ini:</p>
+      <ul style="margin-left:22px">
+        <li><strong>Adab masuk rumah</strong> meliputi salam, istidzan (meminta izin 3 kali), masuk dengan kaki kanan, dan membaca doa.</li>
+        <li><strong>Adab keluar rumah</strong> meliputi niat karena Allah, membaca doa keluar rumah, memakai pakaian sopan, tidak bertabarruj, dan berjalan dengan tawadhu'.</li>
+        <li><strong>Tiga waktu aurat</strong> (sebelum Subuh, tengah hari, sesudah Isya) adalah momen khusus di mana istidzan sangat ditekankan.</li>
+        <li><strong>Al-Haya' (rasa malu)</strong> adalah cabang iman yang menjadi pondasi seluruh adab muslimah.</li>
+      </ul>
+      <p>Dengan membiasakan adab ini sejak usia SMP, insyaAllah siswi akan tumbuh menjadi muslimah yang berakhlak mulia, dihormati di mana pun ia berada, dan menjadi cahaya bagi keluarganya.</p>
+    </div>
+
+    <!-- DAFTAR PUSTAKA -->
+    <div class="refs">
+      <h3>📚 Daftar Pustaka</h3>
+      <ol>
+        <li>Al-Qur'anul Karim — QS. An-Nur [24]: 27-29, 58, 61; QS. Al-Ahzab [33]: 33, 59; QS. Al-Furqan [25]: 63; QS. Luqman [31]: 19.</li>
+        <li>Imam Al-Bukhari, <em>Shahih Bukhari</em>, Kitab Al-Istidzan.</li>
+        <li>Imam Muslim, <em>Shahih Muslim</em>, Kitab As-Salam & Kitab Al-Luqathah.</li>
+        <li>Imam Abu Dawud, <em>Sunan Abu Dawud</em>, Kitab Al-Adab.</li>
+        <li>Imam At-Tirmidzi, <em>Sunan At-Tirmidzi</em>, Kitab Al-Istidzan.</li>
+        <li>Imam An-Nawawi, <em>Riyadhush Shalihin</em>, Bab Adab Meminta Izin & Bab Doa Keluar Rumah.</li>
+        <li>Ibnu Katsir, <em>Tafsir Al-Qur'an al-'Azhim</em>, Juz 6.</li>
+        <li>Muhammad bin Shalih Al-Utsaimin, <em>Syarh Riyadhus Shalihin</em>.</li>
+        <li>Abdurrahman Al-Jaziri, <em>Al-Fiqh 'ala Al-Madzahib Al-Arba'ah</em>, Bab Adab Masuk Rumah.</li>
+        <li>Suci Rahmawati, <em>Akhlak Lil Banat Juz 3</em>, ABI Center Press, 2026.</li>
+      </ol>
+    </div>
+
+    <!-- NAV BOTTOM -->
+    <div class="nav-bottom">
+      <a href="index.html">← Kembali ke Daftar Bab</a>
+      <a href="#top">↑ Ke Atas</a>
+      <a href="2.html">Pertemuan 2: Larangan Berjalan dengan Satu Sandal →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<section id="ujian" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="quiz">
+      <h2>📋 Uji Formatif Pertemuan 1: Adab Masuk dan Keluar Rumah</h2>
+      <div class="sub">📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) &nbsp;•&nbsp; ✍️ Bagian B: Essay (5 soal, skor 20/soal)<br>📚 Materi: Dalil, adab masuk-keluar rumah, tiga waktu aurat, kisah teladan, implementasi sehari-hari</div>
+
+      <div class="warn-form">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum mengirim!</div>
+
+      <!-- FORM DATA PESERTA -->
+      <h3 style="margin-bottom:14px">📋 Data Peserta Ujian</h3>
+      <div class="form-row">
+        <div><label>* Nama Lengkap</label><input type="text" name="Nama_Lengkap" id="nama" required></div>
+        <div><label>* NIS / Nomor Induk Siswa</label><input type="text" name="NIS" id="nis" required></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Kelas</label>
+          <select name="Kelas" id="kelas" required>
+            <option value="">-- Pilih Kelas --</option>
+            <option>VII-A</option><option>VII-B</option><option>VII-C</option>
+            <option>VIII-A</option><option>VIII-B</option><option>VIII-C</option>
+            <option>IX-A</option><option>IX-B</option><option>IX-C</option>
+          </select>
+        </div>
+        <div><label>* Semester</label>
+          <select name="Semester" id="semester" required>
+            <option value="">-- Pilih Semester --</option>
+            <option>Semester 1 (Ganjil)</option><option>Semester 2 (Genap)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div><label>* Nama Sekolah</label><input type="text" name="Sekolah" value="SMP IT ABI Center" readonly></div>
+        <div><label>* Nama Guru / Ustadzah Pengampu</label><input type="text" name="Guru" value="Suci Rahmawati" readonly></div>
+      </div>
+      <div class="form-row">
+        <div><label>* Tanggal Ujian</label><input type="date" name="Tanggal_Ujian" id="tgl" required></div>
+        <div><label>Email (opsional)</label><input type="email" name="Email" id="email"></div>
+      </div>
+
+      <!-- BAGIAN A: PILIHAN GANDA -->
+      <h3 style="margin:22px 0 14px">📋 Bagian A – Pilihan Ganda</h3>
+      <div class="warn-form" id="warn-pg">⚠️ Mohon lengkapi semua 10 soal pilihan ganda terlebih dahulu!</div>
+
+      <div class="q-block">
+        <div class="q-title">1. Ayat yang memerintahkan meminta izin dan memberi salam sebelum memasuki rumah orang lain adalah...</div>
+        <label><input type="radio" name="pg1" value="a"> a. QS. Al-Baqarah: 183</label>
+        <label><input type="radio" name="pg1" value="b"> b. QS. An-Nur: 27</label>
+        <label><input type="radio" name="pg1" value="c"> c. QS. Al-Ahzab: 59</label>
+        <label><input type="radio" name="pg1" value="d"> d. QS. Al-Furqan: 63</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">2. Tiga waktu aurat yang disebutkan dalam QS. An-Nur: 58 adalah...</div>
+        <label><input type="radio" name="pg2" value="a"> a. Sebelum Subuh, tengah hari, sesudah Isya</label>
+        <label><input type="radio" name="pg2" value="b"> b. Sebelum Dzuhur, sesudah Ashar, malam hari</label>
+        <label><input type="radio" name="pg2" value="c"> c. Pagi, siang, malam</label>
+        <label><input type="radio" name="pg2" value="d"> d. Sebelum Maghrib, sesudah Maghrib, malam hari</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">3. Berdasarkan hadits shahih, meminta izin sebelum masuk rumah dilakukan sebanyak...</div>
+        <label><input type="radio" name="pg3" value="a"> a. 1 kali</label>
+        <label><input type="radio" name="pg3" value="b"> b. 2 kali</label>
+        <label><input type="radio" name="pg3" value="c"> c. 3 kali</label>
+        <label><input type="radio" name="pg3" value="d"> d. 5 kali</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">4. Doa keluar rumah yang diajarkan Rasulullah ﷺ adalah...</div>
+        <label><input type="radio" name="pg4" value="a"> a. "Bismillahi walajna wa billahi kharajna..."</label>
+        <label><input type="radio" name="pg4" value="b"> b. "Bismillahi tawakkaltu 'alallahi wa la haula wa la quwwata illa billah"</label>
+        <label><input type="radio" name="pg4" value="c"> c. "Allahumma inni as-aluka khairan..."</label>
+        <label><input type="radio" name="pg4" value="d"> d. "Subhanallahi wa bihamdihi"</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">5. "Al-Haya'" yang menjadi pondasi adab muslimah bermakna...</div>
+        <label><input type="radio" name="pg5" value="a"> a. Rasa takut</label>
+        <label><input type="radio" name="pg5" value="b"> b. Rasa malu (yang positif)</label>
+        <label><input type="radio" name="pg5" value="c"> c. Rasa sedih</label>
+        <label><input type="radio" name="pg5" value="d"> d. Rasa marah</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">6. Ketika masuk rumah sendiri, seorang muslimah dianjurkan untuk...</div>
+        <label><input type="radio" name="pg6" value="a"> a. Langsung masuk tanpa salam jika rumah kosong</label>
+        <label><input type="radio" name="pg6" value="b"> b. Mengucapkan salam meskipun rumah kosong</label>
+        <label><input type="radio" name="pg6" value="c"> c. Mengetuk pintu sendiri</label>
+        <label><input type="radio" name="pg6" value="d"> d. Berteriak memanggil anggota keluarga</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">7. Larangan bertabarruj (berhias berlebihan) bagi wanita muslimah disebutkan dalam...</div>
+        <label><input type="radio" name="pg7" value="a"> a. QS. Al-Baqarah: 222</label>
+        <label><input type="radio" name="pg7" value="b"> b. QS. An-Nur: 31</label>
+        <label><input type="radio" name="pg7" value="c"> c. QS. Al-Ahzab: 33</label>
+        <label><input type="radio" name="pg7" value="d"> d. QS. Al-Furqan: 63</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">8. Seorang tamu yang beradab ketika datang ke rumah orang lain seharusnya...</div>
+        <label><input type="radio" name="pg8" value="a"> a. Berdiri tepat di depan pintu agar terlihat</label>
+        <label><input type="radio" name="pg8" value="b"> b. Berdiri di samping pintu dan tidak mengintip</label>
+        <label><input type="radio" name="pg8" value="c"> c. Langsung membuka pintu jika tidak ada jawaban</label>
+        <label><input type="radio" name="pg8" value="d"> d. Mengintip melalui jendela untuk memastikan ada orang</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">9. Jika setelah meminta izin 3 kali tidak ada jawaban, maka seorang tamu seharusnya...</div>
+        <label><input type="radio" name="pg9" value="a"> a. Tetap menunggu di depan pintu</label>
+        <label><input type="radio" name="pg9" value="b"> b. Masuk saja karena mungkin penghuni tidur</label>
+        <label><input type="radio" name="pg9" value="c"> c. Pulang dengan lapang dada</label>
+        <label><input type="radio" name="pg9" value="d"> d. Mengetuk lebih keras lagi</label>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">10. Rasulullah ﷺ bersabda bahwa iman memiliki cabang, dan salah satunya adalah...</div>
+        <label><input type="radio" name="pg10" value="a"> a. Kekayaan</label>
+        <label><input type="radio" name="pg10" value="b"> b. Al-Haya' (rasa malu)</label>
+        <label><input type="radio" name="pg10" value="c"> c. Keturunan</label>
+        <label><input type="radio" name="pg10" value="d"> d. Jabatan</label>
+      </div>
+
+      <!-- BAGIAN B: ESSAY -->
+      <h3 style="margin:22px 0 14px">✍️ Bagian B – Essay</h3>
+      <div class="warn-form" id="warn-essay">⚠️ Mohon isi semua 5 soal essay!</div>
+
+      <div class="q-block">
+        <div class="q-title">1. Jelaskan kandungan QS. An-Nur: 27 dan QS. An-Nur: 58 terkait adab masuk rumah! Apa hikmah dari "tiga waktu aurat" yang disebutkan dalam ayat tersebut?</div>
+        <textarea name="Essay_1" id="essay1" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">2. Sebutkan dan jelaskan minimal 5 adab masuk rumah orang lain berdasarkan hadits Rasulullah ﷺ! Berikan contoh konkret dalam kehidupan sehari-hari!</div>
+        <textarea name="Essay_2" id="essay2" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">3. Bandingkan adab keluar rumah seorang muslimah menurut syariat Islam dengan kebiasaan yang sering terjadi di masyarakat modern! Apa dampak dari perbedaan tersebut?</div>
+        <textarea name="Essay_3" id="essay3" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">4. Analisis Studi Kasus 1 (Aisyah yang lupa salam)! Identifikasi kesalahan yang dilakukan, dalil yang dilanggar, dan solusi praktis agar tidak terulang!</div>
+        <textarea name="Essay_4" id="essay4" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <div class="q-block">
+        <div class="q-title">5. Rancang "Tantangan 7 Hari Adab Masuk-Keluar Rumah" versi Anda sendiri! Jelaskan target harian, cara mengukur keberhasilan, dan doa yang dibaca setiap hari!</div>
+        <textarea name="Essay_5" id="essay5" placeholder="Tulis jawaban Anda di sini..."></textarea>
+      </div>
+
+      <!-- HASIL & TOMBOL -->
+      <div class="result-box" id="hasil">
+        📊 Hasil Uji Formatif: Bagian A (PG): <span id="skor-pg">0</span>/100 | Bagian B (Essay): <span id="skor-essay">Dinilai Guru</span>/100
+      </div>
+
+      <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px">
+        <button type="button" class="btn-submit" onclick="hitungDanKirim()">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button type="button" class="btn-sec" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+        <button type="button" class="btn-sec" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+        <button type="button" class="btn-sec" onclick="resetForm()">🔄 MULAI ULANG</button>
+      </div>
+
+      <!-- FORM TERSEMBUNYI UNTUK FORMSUBMIT.CO -->
+      <form id="formSubmit" action="https://formsubmit.co/Rsuci1620@gmail.com" method="POST" style="display:none">
+        <input type="hidden" name="_subject" value="📝 Uji Formatif Pertemuan 1 — Akhlak Lil Banat Juz 3">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="">
+        <input type="text" name="_honey" style="display:none">
+
+        <!-- Data Peserta -->
+        <input type="hidden" name="Nama_Lengkap" id="f_nama">
+        <input type="hidden" name="NIS" id="f_nis">
+        <input type="hidden" name="Kelas" id="f_kelas">
+        <input type="hidden" name="Semester" id="f_semester">
+        <input type="hidden" name="Sekolah" id="f_sekolah">
+        <input type="hidden" name="Guru_Pengampu" id="f_guru">
+        <input type="hidden" name="Tanggal_Ujian" id="f_tgl">
+        <input type="hidden" name="Email_Siswa" id="f_email">
+
+        <!-- Jawaban PG -->
+        <input type="hidden" name="PG_1" id="f_pg1">
+        <input type="hidden" name="PG_2" id="f_pg2">
+        <input type="hidden" name="PG_3" id="f_pg3">
+        <input type="hidden" name="PG_4" id="f_pg4">
+        <input type="hidden" name="PG_5" id="f_pg5">
+        <input type="hidden" name="PG_6" id="f_pg6">
+        <input type="hidden" name="PG_7" id="f_pg7">
+        <input type="hidden" name="PG_8" id="f_pg8">
+        <input type="hidden" name="PG_9" id="f_pg9">
+        <input type="hidden" name="PG_10" id="f_pg10">
+
+        <!-- Jawaban Essay -->
+        <input type="hidden" name="Essay_1" id="f_essay1">
+        <input type="hidden" name="Essay_2" id="f_essay2">
+        <input type="hidden" name="Essay_3" id="f_essay3">
+        <input type="hidden" name="Essay_4" id="f_essay4">
+        <input type="hidden" name="Essay_5" id="f_essay5">
+
+        <!-- Skor -->
+        <input type="hidden" name="Skor_Pilihan_Ganda" id="f_skor_pg">
+        <input type="hidden" name="Skor_Essay" value="Dinilai Manual oleh Guru">
+        <input type="hidden" name="Mata_Pelajaran" value="Akhlak Lil Banat Juz 3">
+        <input type="hidden" name="Pertemuan" value="1 — Adab Masuk dan Keluar Rumah">
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer style="background:var(--green-dark);color:#b9d6cd;text-align:center;padding:24px;font-size:.85rem">
+  <div>© 2026 Suci Rahmawati — SMP IT ABI Center &nbsp;|&nbsp; 📧 <a href="mailto:Rsuci1620@gmail.com" style="color:#cfe6df">Rsuci1620@gmail.com</a></div>
+  <div style="font-style:italic;color:var(--gold);margin-top:8px">"Hiasilah dirimu dengan akhlak, sebelum hiasan yang lain."</div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  // Kunci Jawaban PG
+  const KUNCI = {pg1:'b', pg2:'a', pg3:'c', pg4:'b', pg5:'b', pg6:'b', pg7:'c', pg8:'b', pg9:'c', pg10:'b'};
+
+  function hitungSkorPG(){
+    let skor = 0;
+    for(let i=1;i<=10;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      if(el && el.value === KUNCI[`pg${i}`]) skor += 10;
+    }
+    return skor;
+  }
+
+  function validasiForm(){
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const semester = document.getElementById('semester').value;
+    const tgl = document.getElementById('tgl').value;
+
+    if(!nama || !nis || !kelas || !semester || !tgl){
+      alert('⚠️ Mohon lengkapi data peserta ujian terlebih dahulu!');
+      return false;
+    }
+
+    // Cek semua PG terjawab
+    for(let i=1;i<=10;i++){
+      if(!document.querySelector(`input[name="pg${i}"]:checked`)){
+        alert(`⚠️ Soal PG nomor ${i} belum dijawab!`);
+        return false;
+      }
+    }
+
+    // Cek semua essay terisi
+    for(let i=1;i<=5;i++){
+      if(document.getElementById(`essay${i}`).value.trim().length < 20){
+        alert(`⚠️ Essay nomor ${i} belum diisi dengan lengkap (minimal 20 karakter)!`);
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hitungDanKirim(){
+    if(!validasiForm()) return;
+
+    const skorPG = hitungSkorPG();
+    document.getElementById('skor-pg').textContent = skorPG;
+
+    // Pindahkan data ke form tersembunyi
+    document.getElementById('f_nama').value = document.getElementById('nama').value;
+    document.getElementById('f_nis').value = document.getElementById('nis').value;
+    document.getElementById('f_kelas').value = document.getElementById('kelas').value;
+    document.getElementById('f_semester').value = document.getElementById('semester').value;
+    document.getElementById('f_sekolah').value = 'SMP IT ABI Center';
+    document.getElementById('f_guru').value = 'Suci Rahmawati';
+    document.getElementById('f_tgl').value = document.getElementById('tgl').value;
+    document.getElementById('f_email').value = document.getElementById('email').value;
+
+    for(let i=1;i<=10;i++){
+      const el = document.querySelector(`input[name="pg${i}"]:checked`);
+      document.getElementById(`f_pg${i}`).value = el ? el.value.toUpperCase() : '';
+    }
+    for(let i=1;i<=5;i++){
+      document.getElementById(`f_essay${i}`).value = document.getElementById(`essay${i}`).value;
+    }
+    document.getElementById('f_skor_pg').value = skorPG + '/100';
+
+    // Tampilkan hasil
+    alert(`✅ Jawaban berhasil dikirim!\n\n📊 Skor Pilihan Ganda Anda: ${skorPG}/100\n📝 Essay akan dinilai manual oleh Ustadzah Suci Rahmawati.\n\n📧 Hasil telah dikirim ke email guru.`);
+
+    // Submit ke formSubmit.co
+    document.getElementById('formSubmit').submit();
+  }
+
+  function unduhPDF(){
+    alert('📥 Fitur unduh PDF akan segera tersedia.\nSilakan screenshot halaman ini atau gunakan Ctrl+P untuk mencetak.');
+    window.print();
+  }
+
+  function unduhSkor(){
+    const skor = document.getElementById('skor-pg').textContent;
+    const nama = document.getElementById('nama').value || 'Siswa';
+    const data = `HASIL UJI FORMATIF — AKHLAK LIL BANAT JUZ 3\nPertemuan 1: Adab Masuk dan Keluar Rumah\n\nNama: ${nama}\nSkor Pilihan Ganda: ${skor}/100\nSkor Essay: Dinilai Guru\n\nTanggal: ${new Date().toLocaleDateString('id-ID')}`;
+    const blob = new Blob([data], {type:'text/plain'});
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor_Ujian_Pertemuan1_${nama.replace(/\s+/g,'_')}.txt`;
+    a.click();
+  }
+
+  function resetForm(){
+    if(confirm('🔄 Yakin ingin mengulang ujian? Semua jawaban akan dihapus.')){
+      document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+      document.querySelectorAll('textarea').forEach(t => t.value = '');
+      document.getElementById('skor-pg').textContent = '0';
+      window.scrollTo({top:0, behavior:'smooth'});
+    }
+  }
+
+  // Set tanggal hari ini otomatis
+  document.getElementById('tgl').valueAsDate = new Date();
+</script>
+
+</body>
+</html>
